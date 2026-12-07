@@ -1,264 +1,264 @@
 {
-  "atualizadoEm": "2026-12-06T20:55:27.694Z",
+  "atualizadoEm": "2026-12-07T08:56:29.938Z",
   "categorias": {
     "tecnologia": [
       {
-        "id": "29c4325b405b44f506642db84bf9d066",
-        "titulo": "Cansado de robôs te ligando? Saiba como fazer seu celular atender sozinho e filtrar chamadas",
-        "resumo": "Que tal atender ao telefone sem precisar atender? Hoje em dia, usamos o celular para tudo — menos para atender ligações. Na maioria das vezes, é golpe ou alguém ligando por engano. Mas dá para atender as ligações sem…",
-        "link": "https://g1.globo.com/guia/guia-de-compras/tecnologia/celulares/cansado-de-robos-te-ligando-saiba-como-fazer-seu-celular-atender-sozinho-e-filtrar-chamadas.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/RPbQIOHM8vRo8r5J3GcgKeKlN50=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/u/ILQHDaTV6cCNlYiqbDuQ/image.jpg",
-        "fonte": "G1 - O Portal",
+        "id": "b1e6ae1b5d43ad130e89caabac8e1776",
+        "titulo": "Desbloquear celular sem senha pelo modo de recuperação do Android",
+        "resumo": "Quem esquece a senha de bloqueio da tela pode liberar o aparelho pela redefinição das configurações de fábrica. O procedimento apaga todas as informações da memória, por isso exige cuidado antes de ser iniciado. O…",
+        "link": "https://www.mixvale.com.br/2026/12/06/desbloquear-celular-sem-senha-pelo-modo-de-recuperacao-do-android/",
+        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2018/09/manchete-bloqueio-celular-1.jpg",
+        "fonte": "Mix Vale",
         "data": "2026-12-06"
       },
       {
-        "id": "befba3166c8f952d8e0ea83fc469c922",
-        "titulo": "Celular Xiaomi com tela atrás: veja 4 modelos com o display secundário",
-        "resumo": "Existem apenas quatro celulares Xiaomi com telas secundárias, na parte de trás do corpo do smartphone. Todos os modelos pertencem à série de flagships Xiaomi Pro, que estreou em setembro de 2025 com a linha Xiaomi 17…",
-        "link": "https://www.techtudo.com.br/listas/2026/12/celular-xiaomi-com-tela-atras-veja-4-modelos-com-o-display-secundario-edmobile.ghtml",
-        "imagem": "https://s2-techtudo.glbimg.com/9Zqo6it_R-buqE0ecL1vRx-V9Ao=/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/J/J/tcRuztTDG6LfD9SH8Ihw/imgi-220-bg-screen01.jpeg",
-        "fonte": "Techtudo",
+        "id": "a6e36f0737bb284ebc006146481d79f7",
+        "titulo": "Escolas públicas usam inteligência artificial em projetos pedagógicos",
+        "resumo": "Estados investem em formação docente e soluções adaptadas ao território para integrar tecnologia ao ensino de forma mais efetiva",
+        "link": "https://www.jb.com.br/brasil/educacao/2026/12/1061764-para-bahia-e-piaui-levam-tecnologia-e-ia-as-escolas-publicas.html",
+        "imagem": "https://midias.jb.com.br/_midias/jpg/2021/10/06/16888952-634164.jpg",
+        "fonte": "Jornal Do Brasil",
         "data": "2026-12-06"
       },
       {
-        "id": "e98b01b884915bc1be5eaaa0f981ec16",
-        "titulo": "Onde fica a lixeira das senhas apagadas do Google Chrome? Veja o que fazer",
-        "resumo": "O Gerenciador de Senhas do Google Chrome não possui uma lixeira para recuperar credenciais excluídas. Quem apagou uma senha por engano ou percebeu que os dados de login desapareceram do navegador, porém, pode…",
-        "link": "https://www.techtudo.com.br/dicas-e-tutoriais/2026/12/onde-fica-a-lixeira-das-senhas-apagadas-do-google-chrome-veja-o-que-fazer-edsoftwares.ghtml",
-        "imagem": "https://s2-techtudo.glbimg.com/eOb-Bocm6shja_-54t03aUiobPY=/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2024/A/W/Kv5A4ARQ2S4KPpH5ua5Q/tt-chrome-01.jpg",
-        "fonte": "Techtudo",
+        "id": "8bc40cd8d24f5e843ad987798f6aaad4",
+        "titulo": "Inteligência artificial no currículo: como usar a tecnologia para conseguir emprego?",
+        "resumo": "Ferramentas de inteligência artificial podem ajudar candidatos a melhorar o currículo, preparar entrevistas e encontrar oportunidades de trabalho, mas especialistas recomendam atenção para evitar informações falsas e…",
+        "link": "https://www.folhabv.com.br/concursos-e-emprego/inteligencia-artificial-no-curriculo-como-usar-a-tecnologia-para-conseguir-emprego/",
+        "imagem": "https://uploads.folhabv.com.br/2026/12/925c172d-5101-4336-8509-66d28e933419.png",
+        "fonte": "Folha Bv",
         "data": "2026-12-06"
       },
       {
-        "id": "20c7966610efb831ea164b082a06ff42",
-        "titulo": "Google e Mozilla aceleram abandono de padrão de criptografia após alerta de agência dos EUA",
-        "resumo": "Google e Mozilla anunciaram medidas para acelerar a substituição de padrões de criptografia utilizados na proteção de conexões na internet. As iniciativas das companhias ocorrem após um alerta emitido pela Agência de…",
-        "link": "https://valor.globo.com/empresas/noticia/2026/12/05/google-e-mozilla-aceleram-abandono-de-padro-de-criptografia-aps-alerta-de-agncia-dos-eua.ghtml",
-        "imagem": "https://s2-valor.glbimg.com/kK8AbZDFUZGXl4DlXsH2Fb_UpAg=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2021/A/n/Lw4yEBSbmmUWCc58iftA/security-2168233-1920.jpg",
-        "fonte": "Valor Globo",
+        "id": "4a78c567e399a2b6ff27466f1424a855",
+        "titulo": "Google lança Gemini 4 Live com sotaque brasileiro, tradução em 70 idiomas e resposta 3x mais rápida",
+        "resumo": "O Google lançou em 2 de dezembro de 2026 os modelos de inteligência artificial Gemini 4 Live e Gemini 4 Live Translate, voltados para conversas por voz e tradução simultânea. A nova geração desenvolvida pelo Google…",
+        "link": "https://www.mixvale.com.br/2026/12/06/google-lanca-gemini-4-live-com-sotaque-brasileiro-traducao-em-70-idiomas-e-resposta-3x-mais-rapida/",
+        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/06/Google-Gemini.jpg",
+        "fonte": "Mix Vale",
         "data": "2026-12-06"
       },
       {
-        "id": "859dbc182b147b413424fb60d209d0e2",
-        "titulo": "Google libera primeira versão do Android 18 para testes",
-        "resumo": "O Google começou a preparar os usuários para a próxima geração de seu sistema operacional. Mesmo ...",
-        "link": "https://www.terra.com.br/byte/google-libera-primeira-versao-do-android-18-para-testes,2e76587e0c034f389c371383f0eed2eazpvrx231.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/06/939930262-google-logo.jpg",
+        "id": "c22a06ffbf5572ecb9be32d85c590ef7",
+        "titulo": "O Google passou de uma posição de desvantagem para a liderança nos modelos de IA por um motivo: a \"autoaprimoramento\" recursivo",
+        "resumo": "Os novos modelos do Google deram um salto enorme em termos de capacidades. É o que se espera: ...",
+        "link": "https://www.terra.com.br/byte/ciencia/o-google-passou-de-uma-posicao-de-desvantagem-para-a-lideranca-nos-modelos-de-ia-por-um-motivo-a-autoaprimoramento-recursivo,47c6f75c1e7dc1ff6c275ab2e1597695zbqx3kf3.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/06/1733959996-13662000.jpeg",
         "fonte": "Terra",
         "data": "2026-12-06"
       },
       {
-        "id": "539ac47ffbc11aa5319cd6c181612c15",
-        "titulo": "Comprou celular? Saiba como migrar os dados do antigo para o novo smartphone",
-        "resumo": "Aproveitou as ofertas de Black Friday, comprou um um celular e precisa transferir os dados para o novo aparelho? O processo...",
-        "link": "https://www.osul.com.br/comprou-celular-como-migrar-os-dados-do-antigo-para-o-novo-smartphone/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/10/celular.png",
-        "fonte": "O Sul",
+        "id": "4434ac73b1a881d6e15ff82c933acc31",
+        "titulo": "Golpe usa extensão falsa do Planilhas Google para roubar mensagens do Gmail",
+        "resumo": "O programa malicioso Remus está usando uma extensão falsa do Planilhas Google para roubar e-mails do Gmail navegador Chrome. A descoberta, publicada em um relatório técnico da Gen Digital na terça-feira (24), derruba…",
+        "link": "https://jornal24horas.com.br/?p=76109",
+        "imagem": "https://jornal24horas.com.br/wp-content/uploads/2026/12/5NBYELAVYRDUVKIKFQUQ5SXUFY-Ms24It.jpg",
+        "fonte": "Jornal24horas",
         "data": "2026-12-06"
       },
       {
-        "id": "1dc9d30cc0a319d7ad225211084f031f",
-        "titulo": "Inteligência artificial está acelerando guerras, diz chefe da inteligência britânica",
-        "resumo": "A chefe do serviço de inteligência britânico MI6 alertou, neste sábado (5), para “tempos difíceis pela frente”, afirmando que a Rússia...",
-        "link": "https://www.osul.com.br/inteligencia-artificial-esta-acelerando-guerras-diz-chefe-da-inteligencia-britanica/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/10/jiasskfg.jpg",
-        "fonte": "O Sul",
+        "id": "cbc055f420f3d95671ae2dad4c44c679",
+        "titulo": "Candidato é preso suspeito de usar inteligência artificial em prova de concurso da Polícia Civil do MA",
+        "resumo": "Candidato é preso suspeito de usar inteligência artificial em prova de concurso no MA Um candidato de 25 anos foi preso em flagrante pela Polícia Civil do Maranhão (PC-MA), suspeito de usar um celular e uma…",
+        "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/06/candidato-e-preso-suspeito-de-usar-inteligencia-artificial-em-prova-de-concurso-da-policia-civil-do-ma.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/kVwqYa966m7zj4icjgUdYy2KaOQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/k/nphGWkR9K1eX3CmQSv4w/montagens-1920-x-1080-px-6-.png",
+        "fonte": "G1 - O Portal",
         "data": "2026-12-06"
       }
     ],
     "filmes": [
       {
-        "id": "379f20fa2dab7aae9aacb51a4cb0bd0d",
-        "titulo": "Novo filme de comédia romântica da Netflix para seu domingo (06/12)",
-        "resumo": "O domingo, 6, é uma boa oportunidade para deixar as preocupações da semana de lado e aproveitar uma história divertida no sofá. Para quem procura uma comédia romântica com clima natalino, romance e uma pitada de…",
-        "link": "https://atarde.com.br/cineinsite/novo-filme-de-comedia-romantica-da-netflix-para-seu-domingo-0612-1411216",
-        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/novo-filme-de-comedia-romantica-da-netflix-para-se0141121600202611301948.jpg?xid=7438206",
-        "fonte": "A Tarde",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "a87267999e1aff5066c5e507fb1f92f3",
-        "titulo": "Fest Aruanda tem mostras competitivas, lançamento de livro e cinema neste domingo, em João Pessoa",
-        "resumo": "Foto: Francisco França/Secom-PB. O Fest Aruanda 2026 tem uma programação com sessões de cinema, lançamento de livro e abertura de mostras competitivas neste domingo (6), em João Pessoa. As atividades acontecem no…",
-        "link": "https://jornaldaparaiba.com.br/qualaboa/fest-aruanda-2026-tem-mostras-competitivas-e-lancamento-de-livro-neste-domingo-em-joao-pessoa",
-        "imagem": "https://cdn.jornaldaparaiba.com.br/img/inline/210000/Fest-Aruanda-2025-tera-programacao-no-Busto-de-Tam0021359600202510091236.jpg?xid=1245546",
-        "fonte": "Jornal Da Paraíba",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "1ac3f919b846b1d9aeb721ecbb2cb0b1",
-        "titulo": "Oscar: 'Tudo pode ser visto' pode se tornar o primeiro documentário indicado a melhor filme",
-        "resumo": "O documentário \"Tudo Pode Ser Visto\", sobre a empresária Elizabeth Holmes, pode entrar para a história do Oscar. O longa aparece entre as dez apostas do portal especializado Filmotomy para a categoria de \"Melhor…",
-        "link": "https://oglobo.globo.com/cultura/noticia/2026/12/06/oscar-tudo-pode-ser-visto-pode-se-tornar-o-primeiro-documentario-indicado-a-melhor-filme.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/GInQEdQUBijXptzlJPmoKgTUzOw=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/D/h/uLusjWRpA0Kb4rwtoHBQ/a24-youcanseeeverything-photo-screengrab-1920x1080.jpg",
-        "fonte": "O Globo",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "adda95b1abca510b3ccb83a54364783b",
-        "titulo": "No streaming com 'Tirésia', em que mito grego vira trans brasileiro, Bertrand Bonello se diz deslocado no cinema francês",
-        "resumo": "Terceiro filme de Bertrand Bonello, “Tirésia” (2003) entra no catálogo da plataforma Reserva Imovision como parte de uma seleção de clássicos contemporâneos. É uma oportunidade de conhecer o início da carreira do…",
-        "link": "https://oglobo.globo.com/cultura/noticia/2026/12/06/no-streaming-com-tiresia-em-que-mito-grego-vira-trans-brasileiro-bertrand-bonello-se-diz-deslocado-no-cinema-frances.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/W3qVnBjvrqeg9RnUJNzhYyDsCVc=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/c/V/ZVCD6bSAWPAPBgK2gkQA/tiresia-2.jpg",
-        "fonte": "O Globo",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "1bfc66e0b438e142b608db4fdbc89fa6",
-        "titulo": "Novo trailer de gameplay do novo herói Hudson de Overwatch",
-        "resumo": "A Blizzard divulgou um novo trailer de gameplay de Overwatch, desta vez focado no novo herói Hudson. Veja uma descrição: O caso dos Ômnicos desaparecidos acaba de encontrar seu detetive principal. Conheça nosso mais…",
-        "link": "https://psxbrasil.com.br/novo-trailer-de-gameplay-do-novo-heroi-hudson-de-overwatch/",
-        "imagem": "https://psxbrasil.com.br/wp-content/uploads/2026/12/XfKANGcZTtw_maxres.jpg",
-        "fonte": "Psx Br",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "b6a96addcd081f5aa22e1d6e46926c5c",
-        "titulo": "Tudo Pode ser Visto estreia nos cinemas do Brasil com foco em Elizabeth Holmes",
-        "resumo": "O documentário “Tudo Pode Ser Visto”, dirigido por Nathan Fielder, humorista conhecido pelo programa Nathan For You, e codirigido por Lance Oppenheim, estreou nos cinemas brasileiros em 26 de novembro de 2026, com…",
-        "link": "https://www.mixvale.com.br/2026/12/06/tudo-pode-ser-visto-estreia-nos-cinemas-do-brasil-com-foco-em-elizabeth-holmes/",
-        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/11/mixvale-imagem-padrao-1200x675-1.jpg",
+        "id": "75cf5db8511eed3afcdf63f1983d85fe",
+        "titulo": "Paraíso Perdido do Globoplay ganha primeiro trailer na CCXP26 e confirma estreia em 2027",
+        "resumo": "O Globoplay divulgou no sábado (5) o primeiro trailer da novela original Paraíso Perdido durante um painel no Palco Thunder da CCXP26, no São Paulo Expo, em São Paulo (SP). A plataforma de streaming também confirmou…",
+        "link": "https://www.mixvale.com.br/2026/12/06/paraiso-perdido-do-globoplay-ganha-primeiro-trailer-na-ccxp26-e-confirma-estreia-em-2027/",
+        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/12/paraiso-perdido-novela-do-globoplay-reproducao.jpg",
         "fonte": "Mix Vale",
         "data": "2026-12-06"
       },
       {
-        "id": "2a40127dabda9bcccf8d61a8bac9a6ab",
-        "titulo": "Temperatura Máxima hoje (06/12/26); filme de domingo na TV Globo",
-        "resumo": "O filme \"Cidade Perdida\" será exibido neste domingo, 06 de dezembro de 2026, às 13h30 horas, na Temperatura Máxima da TV Globo",
-        "link": "https://www.opovo.com.br/vidaearte/2026/12/06/temperatura-maxima-hoje-06-12-26-filme-de-domingo-na-tv-globo.html",
-        "imagem": "https://www.opovo.com.br/_midias/jpg/2026/12/04/cidade_perdida-43271761.jpg",
-        "fonte": "O Povo",
+        "id": "64ddafb6e0b0ad340a5f66035710f2c6",
+        "titulo": "Enfeitiçadas: Bem-vindos a Hexe sofre queda brutal na bilheteria",
+        "resumo": "Nova animação da Disney já não havia tido uma estreia tão positiva O post Enfeitiçadas: Bem-vindos a Hexe sofre queda brutal na bilheteria apareceu primeiro em O Vício.",
+        "link": "https://ovicio.com.br/enfeiticadas-bem-vindos-a-hexe-sofre-queda-brutal-na-bilheteria/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261206-billie-looking-at-her-mother-alice-who-has-her-hands-on-her-daughter-s-shoulders-in-hexed-scaled.webp",
+        "fonte": "O Vício",
+        "data": "2026-12-06"
+      },
+      {
+        "id": "0f2bdbe149c0540ec9ea72237398c419",
+        "titulo": "CCXP26: ‘Não é para sentir pena’, dispara Marta sobre seu filme biográfico",
+        "resumo": "Jogadora se emocionou ao falar da cinebiografia, que contará sua trajetória de superação, e apresentou ao público a mascote da Copa do Mundo Feminina de 2027",
+        "link": "https://ofuxico.com.br/cinema-e-serie/ccxp26-nao-e-para-sentir-pena-dispara-marta-sobre-seu-filme-biografico/",
+        "imagem": "https://ofuxico.com.br/wp-content/uploads/2026/12/marta-leo-franco-agnews.jpg?resize=1200,1080",
+        "fonte": "Ofuxico",
+        "data": "2026-12-06"
+      },
+      {
+        "id": "9fe9393750f40671ad58eebbb6e9ce03",
+        "titulo": "‘Noite Ainda mais Infeliz’: Sequência perde para ‘Jogos Vorazes’ e FRACASSA em estreia nos cinemas",
+        "resumo": "Com ‘Jogos Vorazes: Amanhecer na Colheita‘ ainda dominando as bilheterias, a sequência ‘Noite Ainda mais Infeliz‘ fracassou em sua estreia nos cinemas. Nos EUA, o longa estrelado por David Harbour (‘Stranger Things’)…",
+        "link": "https://cinepop.com.br/noite-ainda-mais-infeliz-sequencia-perde-para-jogos-vorazes-e-fracassa-em-estreia-nos-cinemas-778638/",
+        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/08/noite-ainda-mais-infeliz.jpg",
+        "fonte": "Cinepop",
+        "data": "2026-12-06"
+      },
+      {
+        "id": "8cb83a7162263400b644a9eb6ee3a119",
+        "titulo": "CCXP26 honra legado de Carolina Maria de Jesus com novidades do filme de ‘Quarto de Despejo’",
+        "resumo": "Maria Gal, elenco e equipe revelaram detalhes da produção, que está em fase finalização e conquistou reconhecimento em Cannes",
+        "link": "https://ofuxico.com.br/cinema-e-serie/ccxp26-honra-legado-de-carolina-maria-de-jesus-com-novidades-do-filme-de-quarto-de-despejo/",
+        "imagem": "https://ofuxico.com.br/wp-content/uploads/2026/12/maria-gal-filme-quarto-de-despejo-divulgacao-mariana-vianna.jpg?resize=1200,1080",
+        "fonte": "Ofuxico",
+        "data": "2026-12-06"
+      },
+      {
+        "id": "ef8d53077c65af13bccd3c0ec23c5fd2",
+        "titulo": "Jogos Vorazes: Amanhecer na Colheita supera US$ 500 milhões na bilheteria global",
+        "resumo": "Se consolidando ainda mais como um grande sucesso O post Jogos Vorazes: Amanhecer na Colheita supera US$ 500 milhões na bilheteria global apareceu primeiro em O Vício.",
+        "link": "https://ovicio.com.br/jogos-vorazes-amanhecer-na-colheita-supera-us-500-milhoes-na-bilheteria-global/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261206-solstice-final-feature-grab-260807-00032rc-the20hunger20games_20sunrise20on20the20reaping-lionsgate20publicity-pr.webp",
+        "fonte": "O Vício",
+        "data": "2026-12-06"
+      },
+      {
+        "id": "476e6d89d6850311844173f886fe1dac",
+        "titulo": "Jogos Vorazes: Amanhecer na Colheita | Bilheteria mundial chega a US$ 500 milhões",
+        "resumo": "Jogos Vorazes: Amanhecer na Colheita chega a US$ 500 milhões em bilheteria mundial; leia",
+        "link": "https://www.omelete.com.br/filmes/jogos-vorazes-amanhecer-na-colheita-bilheteria-mundial-500-milhoes",
+        "imagem": "https://cdn.ome.lt/hVBGKh-Hj-AQjZEJMul_UEnDUCg=/970x0/smart/filters:format(webp)/extras/conteudos/MCDHUGA_LG068.webp",
+        "fonte": "Omelete",
         "data": "2026-12-06"
       }
     ],
     "series": [
       {
-        "id": "5dd169869f61a415d797602ae62d596f",
-        "titulo": "15 séries de espionagem muito boas para maratonar",
-        "resumo": "As séries de espionagem reúnem histórias marcadas por missões secretas e personagens com identidades falsas que precisam lidar com conspirações políticas e conflitos pessoais que se intensificam a cada episódio. Nos…",
-        "link": "https://www.techtudo.com.br/noticias/2026/12/15-series-de-espionagem-muito-boas-para-maratonar-streaming.ghtml",
-        "imagem": "https://s2-techtudo.glbimg.com/AGLkkYJ6kAn3cQeFoLYL7fDwnHU=/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/p/T/I7bareS3ivBpOHqFhj9Q/captura-de-tela-2026-11-09-160019.png",
-        "fonte": "Techtudo",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "8f44ae6d6e08ca93e3a10e6202c1cb73",
-        "titulo": "Jensen Ackles revela novidades de série de The Boys na CCXP26",
-        "resumo": "O Prime Video revelou novidades de Vought: A Origem durante seu painel na CCXP26, realizado neste sábado, 5, no palco Thunder. Com a participação dos atores Jensen Ackles e Aya Cash, a apresentação trouxe um novo…",
-        "link": "https://atarde.com.br/cineinsite/jensen-ackles-revela-novidades-de-serie-de-the-boys-na-ccxp26-1411821",
-        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/jensen-ackles-revela-novidades-de-serie-de-the-boy0141182100202612052309.jpg?xid=7448483",
-        "fonte": "A Tarde",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "30f7e4992e0229aec4f66600a57913db",
-        "titulo": "Globoplay apresenta cenas inéditas de 'Arcanjo Renegado', 'Emergência 53' e 'Paraíso Perdido' na CCXP26",
-        "resumo": "Foto: Globo/Bob PaulinoSurpresas e cenas inéditas marcaram a presença do Globoplay no Palco Thunder da CCXP26 na tarde deste sábado, dia 5 de dezembro, para apresentar ao público os grandes destaques do seu catálogo…",
-        "link": "https://www.ouniversodatv.com/2026/12/globoplay-apresenta-cenas-ineditas-de.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi0r256jnhIcO5mN_STlJbN0jzFHEFDeJGW7-GWhiZUpG6A1JJIl9M7TaQOn_aNdMfkAikuhgJO6Srr6qLAzRSthL5RB_px4h_NUv2y6RvZNFMc023ia0eSx6_kBl9MyI5R14naFCbejXcUf2aAMKO5Nob7jeNdJ5TJSEC0Anrj7xymukO-pSzALkCw03g1/s72-w640-h426-c/5e604e37c3d84767bf0a4627b66be375_WhatsApp_Image_2026-12-05_at_19_08_56.jpeg",
-        "fonte": "O Universo Da Tv",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "991862906f021dd3c7936dc55f297db8",
-        "titulo": "\"Lutas maiores e menos roupa\": Jake Gyllenhaal agita painel da Prime Video na CCXP 26 e revela data de estreia e cenas inéditas de Matador de Aluguel 2",
-        "resumo": "Após o sucesso estrondoso desta releitura de um clássico cult dos anos 80, a continuação de ...",
-        "link": "https://www.terra.com.br/diversao/entre-telas/lutas-maiores-e-menos-roupa-jake-gyllenhaal-agita-painel-da-prime-video-na-ccxp-26-e-revela-data-de-estreia-e-cenas-ineditas-de-matador-de-aluguel-2,62467164d1e69f4416df814cc92e2a3cj89hg0zt.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/06/388673967-19abf14e4c4160be7f2f80c5b3b8faa8.jpg",
+        "id": "dee80e6c6fa55d3c6a0462172b986c39",
+        "titulo": "Rede Massa estreia sua primeira novela em 7 de dezembro e leva os cinco capítulos de A Gente Se Vira da TV paranaense ao YouTube",
+        "resumo": "A Rede Massa, afiliada do SBT no Paraná, estreia A Gente Se Vira em 7 de dezembro . A primeira ...",
+        "link": "https://www.terra.com.br/diversao/tv/rede-massa-estreia-sua-primeira-novela-em-7-de-dezembro-e-leva-os-cinco-capitulos-de-a-gente-se-vira-da-tv-paranaense-ao-youtube,69dd00583ca778c04634639fb1f606cb1dai9z4b.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/06/684343037-20230906-ancora-rede-massa-ratinho1.jpg",
         "fonte": "Terra",
         "data": "2026-12-06"
       },
       {
-        "id": "70235dae532c205d4af2ee9edbf94d4c",
-        "titulo": "Assinantes de Netflix, Disney+ e Prime Video podem receber cobrança adicional",
-        "resumo": "Os assinantes de plataformas de streaming podem ter que lidar com uma despesa adicional nos ...",
-        "link": "https://www.terra.com.br/byte/assinantes-de-netflix-disney-e-prime-video-podem-receber-cobranca-adicional,62473e651a8a7e6e9e87c0fd5c54bc0co4n88fn4.html",
-        "imagem": "https://s1.trrsf.com/update-1698692222/fe/zaz-mod-t360-icons/svg/logos/terra-16x9-borda.png",
+        "id": "291ffbb2307b14b894d82a337b6c7596",
+        "titulo": "\"Prefiro fazer isso\": Ator mirim quase entrou para nova série de Harry Potter, mas comemora rejeição e alfineta J.K. Rowling",
+        "resumo": "Fazer parte do elenco da série de Harry Potter produzida pela HBO Max é o sonho de muitos atores ...",
+        "link": "https://www.terra.com.br/diversao/entre-telas/prefiro-fazer-isso-ator-mirim-quase-entrou-para-nova-serie-de-harry-potter-mas-comemora-rejeicao-e-alfineta-jk-rowling,c202c1ec674e03522fab4fdf05e224b11vc9pi8v.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/06/1125769740-06165bdc653f2da25aa36ab74c0249c0.png",
         "fonte": "Terra",
         "data": "2026-12-06"
       },
       {
-        "id": "dea750672eb20f6d37164b3061945b92",
-        "titulo": "Paraíso Perdido rouba a atenção do painel do Globoplay na CCXP 2026, que trouxe prévias inéditas de Emergência 53 e Arcanjo Renegado",
-        "resumo": "Noveleiros e maratonistas de plantão, uni-vos! A Globoplay preparou uma agenda recheada de ...",
-        "link": "https://www.terra.com.br/diversao/entre-telas/paraiso-perdido-rouba-a-atencao-do-painel-do-globoplay-na-ccxp-2026-que-trouxe-previas-ineditas-de-emergencia-53-e-arcanjo-renegado,0b30647c3b69ed4769c933538bc841aflc64kcn1.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/06/1332534640-d7498eac40cbc826062704098aa25499.jpg",
-        "fonte": "Terra",
+        "id": "54a0a85aa1d9c2115080925e10352526",
+        "titulo": "Viola Davis deixa série e adia encontro com Selton Mello",
+        "resumo": "Atriz deixou elenco de 'Ascent', produção do Paramount+ em que seria a protagonista. Ator brasileiro está escalado para um papel no suspense",
+        "link": "https://www.em.com.br/cultura/2026/12/7550003-viola-davis-deixa-serie-e-adia-encontro-com-selton-mello.html",
+        "imagem": "https://midias.em.com.br/_midias/jpg/2026/12/06/resized-560-afp-c7un23p-68377097.jpg",
+        "fonte": "Jornal Estado De Minas",
         "data": "2026-12-06"
       },
       {
-        "id": "fe8da9ddc65909b0cbc5507ce022163c",
-        "titulo": "‘Vought Rising’: Nova série derivada de ‘The Boys’ ganha data de estreia",
-        "resumo": "O universo de ‘The Boys’ continua em franca expansão no Prime Video – e, muito em breve, um novo spin-off chegará ao catálogo do Prime Video: ‘Vought Rising’. A série derivada funciona como prelúdio da original,…",
-        "link": "https://cinepop.com.br/vought-rising-nova-serie-derivada-de-the-boys-ganha-data-de-estreia-778598/",
-        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/05/Vought-rising-soldier-boy.webp",
+        "id": "9703b8441e6d21aa3a245fb62c76a3f8",
+        "titulo": "Viola Davis desiste de fazer série americana com Selton Mello no Paramount+",
+        "resumo": "Viola Davis desiste de fazer série americana com Selton Mello no Paramount+",
+        "link": "https://noticiasdatv.uol.com.br/noticia/series/viola-davis-desiste-de-fazer-serie-americana-com-selton-mello-no-paramount-160446",
+        "imagem": "https://imguol.com/c/parceiros/3e/2026/12/06/viola-davis-e-selton-mello-atriz-norte-americana-havia-sido-anunciada-junto-de-elenco-estelar-1796563850137_v2_300x225.jpg",
+        "fonte": "Uol",
+        "data": "2026-12-06"
+      },
+      {
+        "id": "32bb255f1382ca7c8a56bf11f78ba8f7",
+        "titulo": "Giovanna Ewbank lança podcast solo 40 Perguntas aos 40 anos, revê a carreira e volta a atuar em série",
+        "resumo": "Giovanna Ewbank completou 40 anos em setembro de 2026, estreou o podcast solo 40 Perguntas no canal Gioh no YouTube em novembro e retomou o trabalho como atriz após três anos fora dos sets de gravação. A…",
+        "link": "https://www.mixvale.com.br/2026/12/06/giovanna-ewbank-lanca-podcast-solo-40-perguntas-aos-40-anos-reve-a-carreira-e-volta-a-atuar-em-serie/",
+        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/12/giovanna-ewbank-reproducao-instagram.jpg",
+        "fonte": "Mix Vale",
+        "data": "2026-12-06"
+      },
+      {
+        "id": "c97affe31f6d07c617caa75acc215e58",
+        "titulo": "Courteney Cox viverá SERIAL KILLER em ‘Dorothea’, nova minissérie da Netflix baseada em crimes REAIS",
+        "resumo": "De acordo com o Deadline, Courteney Cox (‘Pânico’) será a protagonista de ‘Dorothea‘, nova minissérie de suspense que está sendo desenvolvida pela Netflix. Baseada em uma história real, a atriz interpretará a…",
+        "link": "https://cinepop.com.br/courteney-cox-vivera-serial-killer-em-dorothea-nova-minisserie-da-netflix-baseada-em-crimes-reais-778625/",
+        "imagem": "https://cinepop.com.br/wp-content/uploads/2022/06/courteney-cox-1646163962270_v2_4x3.jpg",
+        "fonte": "Cinepop",
+        "data": "2026-12-06"
+      },
+      {
+        "id": "7bb356b96b6913d88568c07f371ff4c2",
+        "titulo": "‘Premonições’: Suspense estrelado por Sandra Bullock vai virar série de TV",
+        "resumo": "De acordo com o Deadline, a ABC está desenvolvendo uma série baseada em ‘Premonições‘, suspense sobrenatural estrelado pela Sandra Bullock (‘Da Magia à Sedução’). A nova versão promete “expandir a premissa” do longa…",
+        "link": "https://cinepop.com.br/premonicoes-suspense-estrelado-por-sandra-bullock-vai-virar-serie-de-tv-778621/",
+        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/12/premonicoes.webp",
         "fonte": "Cinepop",
         "data": "2026-12-06"
       }
     ],
     "shows": [
       {
-        "id": "378fe54620d420e6bcd4fc02f25e3056",
-        "titulo": "The Strokes puxa coro 'Viva Lula!' e faz show de hits no Primavera Sound SP",
-        "resumo": "The Strokes puxa coro 'Viva Lula!' e faz show de hits no Primavera Sound",
-        "link": "https://www.uol.com.br/toca/noticias/2026/12/06/the-strokes-puxa-coro-de-viva-lula-e-dedica-musica-no-primavera-sound.ghtm",
-        "imagem": "https://imguol.com/c/toca/1c/2026/12/06/show-da-banda-the-strokes-no-primavera-sound-sp-na-noite-de-sabado-no-autodromo-de-interlagos-1796533471935_v2_300x225.jpg",
-        "fonte": "Uol",
+        "id": "0f0775c59fe89b7ebee0f1247d2bef18",
+        "titulo": "Show de MC Poze do Rodo na Grande Recife é cancelado após ameaças de morte de faccionados",
+        "resumo": "MC Poze do Rodo cancelou show na Região Metropolitana do Recife após receber ameaças de morte de supostos integrantes de facção criminosa.",
+        "link": "https://www.bahianoticias.com.br/holofote/noticia/86469-show-de-mc-poze-do-rodo-na-grande-recife-e-cancelado-apos-ameacas-de-morte-de-faccionados",
+        "imagem": "https://www.bahianoticias.com.br/fotos/holofote_noticias/86469/IMAGEM_NOTICIA_original.jpg",
+        "fonte": "Bahia Notícias",
         "data": "2026-12-06"
       },
       {
-        "id": "bee6c6ffb0fec652dfd095a333ba34cf",
-        "titulo": "Ed Sheeran faz show em São Paulo após crise na turnê com ato pró-Palestina",
-        "resumo": "O cantor britânico Ed Sheeran estreou a Loop Tour em São Paulo neste sábado (5), no Nubank Parque, com ingressos esgotados. O repertório foi um compilado dos grandes sucessos do artista e de algumas músicas do disco…",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/ed-sheeran-faz-show-em-sao-paulo-apos-crise-na-turne-com-ato-pro-palestina.shtml",
-        "imagem": "https://f.i.uol.com.br/fotografia/2026/12/05/17965229876b14c3eb7d611_1796522987_3x2_md.jpg",
+        "id": "abff4c58648993a451d496b5c13edd19",
+        "titulo": "Influenciador denuncia agressão e homofobia em show de Lauana Prado",
+        "resumo": "Adriano Lemos gravou vídeo após ter sido atacado ao lado do companheiro em Belo Horizonte",
+        "link": "https://veja.abril.com.br/cultura/influenciador-denuncia-agressao-e-homofobia-em-show-de-lauana-prado/",
+        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/Design-sem-nome-21-1.jpg",
+        "fonte": "Veja",
+        "data": "2026-12-06"
+      },
+      {
+        "id": "fdadf3ada52dec48295f62dd1f62b466",
+        "titulo": "Shows de MC Poze do Rodo são cancelados em Pernambuco após ameaças atribuídas ao PCC",
+        "resumo": "O cantor carioca MC Poze do Rodo teve dois shows cancelados neste final de semana na região metropolitana do Recife após a circulação de um vídeo em que homens encapuzados que dizem ser integrantes do PCC (Primeiro…",
+        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/shows-de-mc-poze-do-rodo-sao-cancelados-em-pernambuco-apos-ameacas-atribuidas-ao-pcc.shtml",
+        "imagem": "https://f.i.uol.com.br/fotografia/2026/03/31/177496346869cbcb0ced531_1774963468_3x2_md.jpg",
         "fonte": "Folha",
         "data": "2026-12-06"
       },
       {
-        "id": "bc81608dec15c4ea221e392345d97022",
-        "titulo": "Sandy e Junior anunciam novas apresentações após esgotar seis shows em São Paulo",
-        "resumo": "Sandy e Junior anunciaram seis novas apresentações em São Paulo após esgotarem, em aproximadamente uma hora, os ingressos para os seis...",
-        "link": "https://www.osul.com.br/sandy-e-junior-anunciam-novas-apresentacoes-apos-esgotar-seis-shows-em-sao-paulo/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/12/sandy-e-junior.png",
-        "fonte": "O Sul",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "90b53a35abe212b7af97d9ef3121efc3",
-        "titulo": "Festival Elos valoriza música cearense no Aterrinho",
-        "resumo": "8ª edição do Festival Elos reúne artistas locais e nacionais na Praia de Iracema, em Fortaleza",
-        "link": "https://www.opovo.com.br/vidaearte/2026/12/05/festival-elos-valoriza-musica-cearense-no-aterrinho.html",
-        "imagem": "https://www.opovo.com.br/_midias/jpg/2026/12/05/pam_4807-43279715.jpg",
-        "fonte": "O Povo",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "37306e8045e5145e20148d27c6ffd2d8",
-        "titulo": "ABC das Artes reúne música, teatro e oficinas culturais no segundo dia de festival",
-        "resumo": "Programação deste sábado (5) ocupou diferentes espaços da cidade com atrações dos sete municípios do Grande ABC; evento reúne mais de 200 artistas e segue até domingo (6)",
-        "link": "https://www.dgabc.com.br/Noticia/4372645/abc-das-artes-reune-musica-teatro-e-oficinas-culturais-no-segundo-dia-de-festival-",
-        "imagem": "https://www.dgabc.com.br/Imagens/Home/Index/2026125205037.jpg?altura=100",
-        "fonte": "Diário Do Grande Abc",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "aef0fbcb6546b4ba15b0ed5b6640bbe0",
-        "titulo": "Letícia Spiller reencontra Xuxa, confirma presença em turnê e se emociona",
-        "resumo": "Letícia Spiller reencontra Xuxa, confirma presença em turnê e se emociona",
-        "link": "https://natelinha.uol.com.br/famosos/2026/12/05/leticia-spiller-reencontra-xuxa-confirma-presenca-em-turne-e-se-emociona-251427.php",
-        "imagem": "https://imguol.com/c/tvefamosos/natelinha/06/2026/12/05/leticia-spiller-reencontrou-xuxa---foto-reproducaoinstagram-1796504750229_956x500.jpg",
+        "id": "39d477fc5aedba6605a1d4755d3e5fea",
+        "titulo": "Chico, Caetano e Gil gravam juntos 'Soy Loco por Ti, América' para novo álbum",
+        "resumo": "Chico, Caetano e Gil gravam juntos 'Soy Loco por Ti, América' para novo álbum",
+        "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/chico-caetano-e-gil-gravam-juntos-soy-loco-por-ti-america-para-novo-album.shtml",
+        "imagem": "https://imguol.com/c/noticias/1d/2026/12/06/chico-caetano-e-gil-gravam-juntos-soy-loco-por-ti-america-para-novo-album-1796578219580_v2_450x337.png",
         "fonte": "Uol",
-        "data": "2026-12-05"
+        "data": "2026-12-06"
       },
       {
-        "id": "068ecedef22c8f012ca9fcbdd2ab7ef2",
-        "titulo": "Festival transforma casas de Nova Iguaçu em palcos para contar histórias de moradores",
-        "resumo": "Na calçada da casa de Tia Bete, em Inhaúma, os vizinhos faziam fila e se cumprimentavam com abraços. Lá dentro, as cadeiras da sala estavam enfileiradas para a apresentação de “As mãos que constroem Inhaúma”, uma das…",
-        "link": "https://oglobo.globo.com/rio/noticia/2026/12/05/festival-transforma-casas-de-nova-iguacu-em-palcos-para-contar-historias-de-moradores.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/o29N1ZykXY4_3Ii1Q_aNPNjGxa0=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/w/m/WJJ0KTQZ6MXpBplonR5A/eec10f70-d474-4ea4-bcbd-b5a2374ef10f.jpg",
-        "fonte": "O Globo",
-        "data": "2026-12-05"
+        "id": "706e61568962d09f8480c5f12a2cbade",
+        "titulo": "MC Poze do Rodo tem shows cancelados no Grande Recife após ameaças de morte nas redes sociais; polícia investiga",
+        "resumo": "MC Poze do Rodo explica shows cancelados em Jaboatão e Camaragibe, no Grande Recife O cantor MC Poze do Rodo teve dois shows cancelados no Grande Recife após sofrer ameaças de criminosos na internet. O artista gravou…",
+        "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/06/mc-poze-do-rodo-tem-shows-cancelados-no-grande-recife-apos-ameacas.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/WUJRAIqw6i8pb2O7SfJ9VqV_4UI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/B/SegVpvQPWIvtWJhIpmGw/artes-g1-84-.jpg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-06"
+      },
+      {
+        "id": "5c114cbe71d5680e074f4fc1cac438e4",
+        "titulo": "Maricá estreia desfile natalino e show de drones",
+        "resumo": "Atrações gratuitas na Orla de Araçatiba incluem cortejo temático e Balé das Águas; programação segue até janeiro",
+        "link": "https://odia.ig.com.br/marica/2026/12/7329153-marica-estreia-desfile-natalino-e-show-de-drones.html",
+        "imagem": "https://odia.ig.com.br/_midias/jpg/2026/12/06/1200x750/1_whatsapp_image_2026_12_06_at_11_57_57-39816801.jpeg",
+        "fonte": "Odia Ig Br",
+        "data": "2026-12-06"
+      },
+      {
+        "id": "f07628d700c79a877b09cd4c0c91610d",
+        "titulo": "Show de Drake em Fortnite atinge 19 milhões de jogadores e se torna maior da história",
+        "resumo": "Show de Drake em Fortnite atinge 19 milhões de jogadores e se torna maior da história",
+        "link": "https://www.omelete.com.br/games/show-de-drake-em-fortnite-atinge-19-milhoes-de-jogadores-e-se-torna-maior-da-historia",
+        "imagem": "https://cdn.ome.lt/DGwOll_Rx6uJ5Um5ot2IfJ6tVac=/970x0/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-06_115825432.png",
+        "fonte": "Omelete",
+        "data": "2026-12-06"
       }
     ]
   }
