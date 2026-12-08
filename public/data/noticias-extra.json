@@ -1,264 +1,264 @@
 {
-  "atualizadoEm": "2026-12-07T08:56:29.938Z",
+  "atualizadoEm": "2026-12-08T02:34:36.968Z",
   "categorias": {
     "tecnologia": [
       {
-        "id": "b1e6ae1b5d43ad130e89caabac8e1776",
-        "titulo": "Desbloquear celular sem senha pelo modo de recuperação do Android",
-        "resumo": "Quem esquece a senha de bloqueio da tela pode liberar o aparelho pela redefinição das configurações de fábrica. O procedimento apaga todas as informações da memória, por isso exige cuidado antes de ser iniciado. O…",
-        "link": "https://www.mixvale.com.br/2026/12/06/desbloquear-celular-sem-senha-pelo-modo-de-recuperacao-do-android/",
-        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2018/09/manchete-bloqueio-celular-1.jpg",
+        "id": "b5c2b0fc2cdd0046a059c66265674a66",
+        "titulo": "“Manda R$ 50 para a Ana”: saiba como enviar um Pix por áudio no celular",
+        "resumo": "O Pix por áudio ou texto só é concluído após o cliente confirmar os dados exibidos e digitar a própria senha de quatro dígitos.",
+        "link": "https://tribunaonline.com.br/variedades/manda-r-50-para-a-ana-saiba-como-enviar-um-pix-por-audio-no-celular/",
+        "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/manda-r-50-para-a-ana-saiba-como-enviar-um-pix-por-audi.jpg",
+        "fonte": "Tribuna Online",
+        "data": "2026-12-07"
+      },
+      {
+        "id": "6b5923bcabe5baa987651fa8cc1115fc",
+        "titulo": "Centro de Tecnologia da Firjan SENAI SESI une pesquisa e serviços tecnológicos para gerar soluções e competitividade",
+        "resumo": "Uma indústria cada vez mais competitiva exige soluções integradas. É sob essa perspectiva que funciona o Centro de Tecnologia da Firjan SENAI SESI, que reúne pesquisa aplicada, serviços tecnológicos, laboratórios…",
+        "link": "https://oglobo.globo.com/conteudo-de-marca/firjan-senai-sesi/noticia/2026/12/07/centro-de-tecnologia-da-firjan-senai-sesi-une-pesquisa-e-servicos-tecnologicos-para-gerar-solucoes-e-competitividade.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/lMlw3JRgpTEsoC2KxxIaimkITqA=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/O/C/6AreAoQzeYHVCp5IkRZA/valendo-fachada-firjan-senai-sesi.jpeg",
+        "fonte": "O Globo",
+        "data": "2026-12-07"
+      },
+      {
+        "id": "495954474567c1382d0eb5b4eda0be04",
+        "titulo": "\"AirTag com tela de Kindle\" custa menos que original da Apple e tem USB-C",
+        "resumo": "A UGREEN lançou uma alternativa ao AirTag da Apple que aposta em recursos pouco comuns entre rastreadores Bluetooth. O Finder Pro tem tela E-Ink colorida personalizável e bateria recarregável via USB-C com autonomia…",
+        "link": "https://canaltech.com.br/produtos/airtag-com-tela-de-kindle-custa-menos-que-original-da-apple-e-tem-usb-c/",
+        "imagem": "https://tl.ctcdn.com.br/vO7OHYooyWJTLEPMz_R7FBAg_Qk=/1200x675/smart/filters:format(webp):quality(85)/a1c74be0-7cae-4cc3-9f8c-a21aad635f26.jpg",
+        "fonte": "Canaltech",
+        "data": "2026-12-07"
+      },
+      {
+        "id": "dbb2b0dde0121f7b610f0a006569514f",
+        "titulo": "China propõe regra para exportação de tecnologia de memória",
+        "resumo": "Governo busca controle sobre transferência de design, incluindo 3D NAND",
+        "link": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/china-propoe-regra-para-exportacao-de-tecnologia-de-memoria/",
+        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/07100812/byfotos-01a1cbaa-6371-70c5-a670-1f242338b2d2-2.png",
+        "fonte": "Jornal De Brasília",
+        "data": "2026-12-07"
+      },
+      {
+        "id": "fee614a028f3a78c8b9dfbdacf1b37ca",
+        "titulo": "Backup pelo WhatsApp Web não está disponível para computador e exige uso do celular Android ou iPhone",
+        "resumo": "O WhatsApp Web não permite criar nem restaurar backups completos do histórico de conversas no computador. Segundo a Central de Ajuda do WhatsApp, a cópia de segurança precisa ser feita diretamente no celular…",
+        "link": "https://www.mixvale.com.br/2026/12/07/backup-pelo-whatsapp-web-nao-esta-disponivel-para-computador-e-exige-uso-do-celular-android-ou-iphone/",
+        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/12/whatsapp-web-daniel-megias-shutterstock-com.jpg",
         "fonte": "Mix Vale",
-        "data": "2026-12-06"
+        "data": "2026-12-07"
       },
       {
-        "id": "a6e36f0737bb284ebc006146481d79f7",
-        "titulo": "Escolas públicas usam inteligência artificial em projetos pedagógicos",
-        "resumo": "Estados investem em formação docente e soluções adaptadas ao território para integrar tecnologia ao ensino de forma mais efetiva",
-        "link": "https://www.jb.com.br/brasil/educacao/2026/12/1061764-para-bahia-e-piaui-levam-tecnologia-e-ia-as-escolas-publicas.html",
-        "imagem": "https://midias.jb.com.br/_midias/jpg/2021/10/06/16888952-634164.jpg",
-        "fonte": "Jornal Do Brasil",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "8bc40cd8d24f5e843ad987798f6aaad4",
-        "titulo": "Inteligência artificial no currículo: como usar a tecnologia para conseguir emprego?",
-        "resumo": "Ferramentas de inteligência artificial podem ajudar candidatos a melhorar o currículo, preparar entrevistas e encontrar oportunidades de trabalho, mas especialistas recomendam atenção para evitar informações falsas e…",
-        "link": "https://www.folhabv.com.br/concursos-e-emprego/inteligencia-artificial-no-curriculo-como-usar-a-tecnologia-para-conseguir-emprego/",
-        "imagem": "https://uploads.folhabv.com.br/2026/12/925c172d-5101-4336-8509-66d28e933419.png",
-        "fonte": "Folha Bv",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "4a78c567e399a2b6ff27466f1424a855",
-        "titulo": "Google lança Gemini 4 Live com sotaque brasileiro, tradução em 70 idiomas e resposta 3x mais rápida",
-        "resumo": "O Google lançou em 2 de dezembro de 2026 os modelos de inteligência artificial Gemini 4 Live e Gemini 4 Live Translate, voltados para conversas por voz e tradução simultânea. A nova geração desenvolvida pelo Google…",
-        "link": "https://www.mixvale.com.br/2026/12/06/google-lanca-gemini-4-live-com-sotaque-brasileiro-traducao-em-70-idiomas-e-resposta-3x-mais-rapida/",
-        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/06/Google-Gemini.jpg",
+        "id": "f3143cf2b3448bf2c16e08dc2b43efb9",
+        "titulo": "Preço de notebook em 2027 deve subir 15,7% na média global e até 30% em eletrônicos por crise de RAM",
+        "resumo": "A consultoria International Data Corporation (IDC) projetou em 2 de dezembro de 2026 que o preço médio global de computadores e notebooks subirá 15,7% em 2027, com reajustes que podem alcançar 30% em dispositivos…",
+        "link": "https://www.mixvale.com.br/2026/12/07/preco-de-notebook-em-2027-deve-subir-157-na-media-global-e-ate-30-em-eletronicos-por-crise-de-ram/",
+        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2025/04/Notebook.jpg",
         "fonte": "Mix Vale",
-        "data": "2026-12-06"
+        "data": "2026-12-07"
       },
       {
-        "id": "c22a06ffbf5572ecb9be32d85c590ef7",
-        "titulo": "O Google passou de uma posição de desvantagem para a liderança nos modelos de IA por um motivo: a \"autoaprimoramento\" recursivo",
-        "resumo": "Os novos modelos do Google deram um salto enorme em termos de capacidades. É o que se espera: ...",
-        "link": "https://www.terra.com.br/byte/ciencia/o-google-passou-de-uma-posicao-de-desvantagem-para-a-lideranca-nos-modelos-de-ia-por-um-motivo-a-autoaprimoramento-recursivo,47c6f75c1e7dc1ff6c275ab2e1597695zbqx3kf3.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/06/1733959996-13662000.jpeg",
-        "fonte": "Terra",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "4434ac73b1a881d6e15ff82c933acc31",
-        "titulo": "Golpe usa extensão falsa do Planilhas Google para roubar mensagens do Gmail",
-        "resumo": "O programa malicioso Remus está usando uma extensão falsa do Planilhas Google para roubar e-mails do Gmail navegador Chrome. A descoberta, publicada em um relatório técnico da Gen Digital na terça-feira (24), derruba…",
-        "link": "https://jornal24horas.com.br/?p=76109",
-        "imagem": "https://jornal24horas.com.br/wp-content/uploads/2026/12/5NBYELAVYRDUVKIKFQUQ5SXUFY-Ms24It.jpg",
-        "fonte": "Jornal24horas",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "cbc055f420f3d95671ae2dad4c44c679",
-        "titulo": "Candidato é preso suspeito de usar inteligência artificial em prova de concurso da Polícia Civil do MA",
-        "resumo": "Candidato é preso suspeito de usar inteligência artificial em prova de concurso no MA Um candidato de 25 anos foi preso em flagrante pela Polícia Civil do Maranhão (PC-MA), suspeito de usar um celular e uma…",
-        "link": "https://g1.globo.com/ma/maranhao/noticia/2026/12/06/candidato-e-preso-suspeito-de-usar-inteligencia-artificial-em-prova-de-concurso-da-policia-civil-do-ma.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/kVwqYa966m7zj4icjgUdYy2KaOQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/D/k/nphGWkR9K1eX3CmQSv4w/montagens-1920-x-1080-px-6-.png",
-        "fonte": "G1 - O Portal",
-        "data": "2026-12-06"
+        "id": "8edff22e61cfd9065a199494c010485b",
+        "titulo": "Chrome libera recurso de navegação autônoma com IA no plano mais barato Google AI Plus",
+        "resumo": "O Google anunciou a chegada do recurso Auto Browse para assinantes do plano AI Plus , o nível mais barato da empresa. A função usa agentes de IA para navegar de forma autônoma na web, preencher formulários e reservar…",
+        "link": "https://canaltech.com.br/inteligencia-artificial/chrome-libera-recurso-de-navegacao-autonoma-com-ia-no-plano-mais-barato-google-ai-plus/",
+        "imagem": "https://tl.ctcdn.com.br/Ol7NTboX_3qWL-DbvuQWh9RNjjQ=/1200x675/smart/filters:format(webp):quality(85)/95f3d8f0-7955-4831-a626-abcdbe6b2600.jpeg",
+        "fonte": "Canaltech",
+        "data": "2026-12-07"
       }
     ],
     "filmes": [
       {
-        "id": "75cf5db8511eed3afcdf63f1983d85fe",
-        "titulo": "Paraíso Perdido do Globoplay ganha primeiro trailer na CCXP26 e confirma estreia em 2027",
-        "resumo": "O Globoplay divulgou no sábado (5) o primeiro trailer da novela original Paraíso Perdido durante um painel no Palco Thunder da CCXP26, no São Paulo Expo, em São Paulo (SP). A plataforma de streaming também confirmou…",
-        "link": "https://www.mixvale.com.br/2026/12/06/paraiso-perdido-do-globoplay-ganha-primeiro-trailer-na-ccxp26-e-confirma-estreia-em-2027/",
-        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/12/paraiso-perdido-novela-do-globoplay-reproducao.jpg",
-        "fonte": "Mix Vale",
-        "data": "2026-12-06"
+        "id": "2ac7970f9ebd265ec4a117a84fa7bbd2",
+        "titulo": "A prisão dos famosos voltou! Tremembé anuncia estreia da 2ª temporada; veja trailer",
+        "resumo": "Série do Prime Video retorna em 26 de março de 2027; nova fase terá Giovanna Antonelli, Ícaro Silva e João Vicente de Castro no elenco O post A prisão dos famosos voltou! Tremembé anuncia estreia da 2ª temporada;…",
+        "link": "https://diariodopara.com.br/entretenimento/a-prisao-dos-famosos-voltou-tremembe-anuncia-estreia-da-2a-temporada-veja-trailer/",
+        "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/Tremembe.webp",
+        "fonte": "Diário Do Pará",
+        "data": "2026-12-07"
       },
       {
-        "id": "64ddafb6e0b0ad340a5f66035710f2c6",
-        "titulo": "Enfeitiçadas: Bem-vindos a Hexe sofre queda brutal na bilheteria",
-        "resumo": "Nova animação da Disney já não havia tido uma estreia tão positiva O post Enfeitiçadas: Bem-vindos a Hexe sofre queda brutal na bilheteria apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/enfeiticadas-bem-vindos-a-hexe-sofre-queda-brutal-na-bilheteria/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261206-billie-looking-at-her-mother-alice-who-has-her-hands-on-her-daughter-s-shoulders-in-hexed-scaled.webp",
+        "id": "2c2af99c482d1cd8e0759513d6941e68",
+        "titulo": "Matador de Aluguel 2: Jake Gyllenhaal volta à ação em primeiro trailer",
+        "resumo": "Sequência coloca Elwood Dalton no centro de um torneio clandestino O post Matador de Aluguel 2: Jake Gyllenhaal volta à ação em primeiro trailer apareceu primeiro em O Vício.",
+        "link": "https://ovicio.com.br/matador-de-aluguel-2-jake-gyllenhaal-volta-a-acao-em-primeiro-trailer/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261207-20261207--bnu44jxkfbw.jpg",
         "fonte": "O Vício",
-        "data": "2026-12-06"
+        "data": "2026-12-07"
       },
       {
-        "id": "0f2bdbe149c0540ec9ea72237398c419",
-        "titulo": "CCXP26: ‘Não é para sentir pena’, dispara Marta sobre seu filme biográfico",
-        "resumo": "Jogadora se emocionou ao falar da cinebiografia, que contará sua trajetória de superação, e apresentou ao público a mascote da Copa do Mundo Feminina de 2027",
-        "link": "https://ofuxico.com.br/cinema-e-serie/ccxp26-nao-e-para-sentir-pena-dispara-marta-sobre-seu-filme-biografico/",
-        "imagem": "https://ofuxico.com.br/wp-content/uploads/2026/12/marta-leo-franco-agnews.jpg?resize=1200,1080",
-        "fonte": "Ofuxico",
-        "data": "2026-12-06"
+        "id": "ba73583c0a1e10e7c87693ba4a143b18",
+        "titulo": "The New York Times compra rede social de filmes Letterboxd por R$1,8 bilhão",
+        "resumo": "Aquisição da rede social é a maior realizada pela empresa desde 2022, com a compra do site esportivo The Athletic",
+        "link": "https://www.em.com.br/cultura/2026/12/7550402-the-new-york-times-compra-rede-social-de-filmes-letterboxd-por-rs18-bilhao.html",
+        "imagem": "https://midias.em.com.br/_midias/png/2026/12/07/1600x900/1_letterboxd-68382415.png",
+        "fonte": "Jornal Estado De Minas",
+        "data": "2026-12-07"
       },
       {
-        "id": "9fe9393750f40671ad58eebbb6e9ce03",
-        "titulo": "‘Noite Ainda mais Infeliz’: Sequência perde para ‘Jogos Vorazes’ e FRACASSA em estreia nos cinemas",
-        "resumo": "Com ‘Jogos Vorazes: Amanhecer na Colheita‘ ainda dominando as bilheterias, a sequência ‘Noite Ainda mais Infeliz‘ fracassou em sua estreia nos cinemas. Nos EUA, o longa estrelado por David Harbour (‘Stranger Things’)…",
-        "link": "https://cinepop.com.br/noite-ainda-mais-infeliz-sequencia-perde-para-jogos-vorazes-e-fracassa-em-estreia-nos-cinemas-778638/",
-        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/08/noite-ainda-mais-infeliz.jpg",
-        "fonte": "Cinepop",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "8cb83a7162263400b644a9eb6ee3a119",
-        "titulo": "CCXP26 honra legado de Carolina Maria de Jesus com novidades do filme de ‘Quarto de Despejo’",
-        "resumo": "Maria Gal, elenco e equipe revelaram detalhes da produção, que está em fase finalização e conquistou reconhecimento em Cannes",
-        "link": "https://ofuxico.com.br/cinema-e-serie/ccxp26-honra-legado-de-carolina-maria-de-jesus-com-novidades-do-filme-de-quarto-de-despejo/",
-        "imagem": "https://ofuxico.com.br/wp-content/uploads/2026/12/maria-gal-filme-quarto-de-despejo-divulgacao-mariana-vianna.jpg?resize=1200,1080",
-        "fonte": "Ofuxico",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "ef8d53077c65af13bccd3c0ec23c5fd2",
-        "titulo": "Jogos Vorazes: Amanhecer na Colheita supera US$ 500 milhões na bilheteria global",
-        "resumo": "Se consolidando ainda mais como um grande sucesso O post Jogos Vorazes: Amanhecer na Colheita supera US$ 500 milhões na bilheteria global apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/jogos-vorazes-amanhecer-na-colheita-supera-us-500-milhoes-na-bilheteria-global/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261206-solstice-final-feature-grab-260807-00032rc-the20hunger20games_20sunrise20on20the20reaping-lionsgate20publicity-pr.webp",
-        "fonte": "O Vício",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "476e6d89d6850311844173f886fe1dac",
-        "titulo": "Jogos Vorazes: Amanhecer na Colheita | Bilheteria mundial chega a US$ 500 milhões",
-        "resumo": "Jogos Vorazes: Amanhecer na Colheita chega a US$ 500 milhões em bilheteria mundial; leia",
-        "link": "https://www.omelete.com.br/filmes/jogos-vorazes-amanhecer-na-colheita-bilheteria-mundial-500-milhoes",
-        "imagem": "https://cdn.ome.lt/hVBGKh-Hj-AQjZEJMul_UEnDUCg=/970x0/smart/filters:format(webp)/extras/conteudos/MCDHUGA_LG068.webp",
+        "id": "4d705ed403e27197f1c11b566ac92521",
+        "titulo": "Globo de Ouro 2027 | Saiba onde assistir aos filmes mais indicados",
+        "resumo": "Globo de Ouro 2027 | Saiba onde assistir aos filmes indicados",
+        "link": "https://www.omelete.com.br/filmes/globo-de-ouro-2027-saiba-onde-assistir-filmes-indicados",
+        "imagem": "https://cdn.ome.lt/mggeRQ3RonAh53yMmpvXVS_EY-o=/970x0/smart/filters:format(webp)/extras/conteudos/image_Wcge2o3.png",
         "fonte": "Omelete",
-        "data": "2026-12-06"
+        "data": "2026-12-07"
+      },
+      {
+        "id": "1391dad979b291bc00893444cc218aea",
+        "titulo": "Com Ícaro Silva como Robinho, Tremembé ganha trailer e data de estreia",
+        "resumo": "Com Ícaro Silva como Robinho, 'Tremembé' ganha trailer e data de estreia; assista",
+        "link": "https://www.uol.com.br/splash/noticias/2026/12/07/nova-temporada-de-tremembe-tera-robinho-e-estreia-em-marco.ghtm",
+        "imagem": "https://imguol.com/c/entretenimento/37/2026/08/22/icaro-silva-como-robinho-em-tremembe-2-1787397063508_v2_300x225.png",
+        "fonte": "Uol",
+        "data": "2026-12-07"
+      },
+      {
+        "id": "a16039217639b215cb604e7a0577371b",
+        "titulo": "‘O Convite’: ACLAMADO filme de Olivia Wilde conquista SETE indicações ao Globo de Ouro",
+        "resumo": "A comédia dramática ‘O Convite‘ se tornou um dos filmes mais elogiados do ano – e já está marcando presença na temporada de premiações. O longa conquistou nada menos que sete indicações à 84ª edição do Globo de Ouro,…",
+        "link": "https://cinepop.com.br/o-convite-aclamado-filme-de-olivia-wilde-conquista-sete-indicacoes-ao-globo-de-ouro-778681/",
+        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/07/o-convite-1.jpg",
+        "fonte": "Cinepop",
+        "data": "2026-12-07"
+      },
+      {
+        "id": "0d675d452bfe69904dba2cbfeef80852",
+        "titulo": "Brasil fica de fora da corrida por filme estrangeiro no Globo de Ouro 2027; veja os indicados",
+        "resumo": "Filme de Christopher Nolan, \"A Odisseia\" está entre os mais lembrados, com indicações para Matt Damon, Robert Pattinson e Anne Hathaway; cerimônia será em 10 de janeiro",
+        "link": "https://jornaldebrasilia.com.br/viva/brasil-fica-de-fora-da-corrida-por-filme-estrangeiro-no-globo-de-ouro-2027-veja-os-indicados/",
+        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/01/22112510/wagner-moura-2-1-1.jpeg",
+        "fonte": "Jornal De Brasília",
+        "data": "2026-12-07"
       }
     ],
     "series": [
       {
-        "id": "dee80e6c6fa55d3c6a0462172b986c39",
-        "titulo": "Rede Massa estreia sua primeira novela em 7 de dezembro e leva os cinco capítulos de A Gente Se Vira da TV paranaense ao YouTube",
-        "resumo": "A Rede Massa, afiliada do SBT no Paraná, estreia A Gente Se Vira em 7 de dezembro . A primeira ...",
-        "link": "https://www.terra.com.br/diversao/tv/rede-massa-estreia-sua-primeira-novela-em-7-de-dezembro-e-leva-os-cinco-capitulos-de-a-gente-se-vira-da-tv-paranaense-ao-youtube,69dd00583ca778c04634639fb1f606cb1dai9z4b.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/06/684343037-20230906-ancora-rede-massa-ratinho1.jpg",
-        "fonte": "Terra",
-        "data": "2026-12-06"
+        "id": "36ae89917be37ae982913bc00a7a8363",
+        "titulo": "Atriz expõe lado exaustivo de cenas de sexo em série",
+        "resumo": "Florence Pugh relatou desgaste provocado por rotina",
+        "link": "https://veja.abril.com.br/cultura/atriz-expoe-lado-exaustivo-de-cenas-de-sexo-em-serie/",
+        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/11/GettyImages-2305489149.jpg",
+        "fonte": "Veja",
+        "data": "2026-12-07"
       },
       {
-        "id": "291ffbb2307b14b894d82a337b6c7596",
-        "titulo": "\"Prefiro fazer isso\": Ator mirim quase entrou para nova série de Harry Potter, mas comemora rejeição e alfineta J.K. Rowling",
-        "resumo": "Fazer parte do elenco da série de Harry Potter produzida pela HBO Max é o sonho de muitos atores ...",
-        "link": "https://www.terra.com.br/diversao/entre-telas/prefiro-fazer-isso-ator-mirim-quase-entrou-para-nova-serie-de-harry-potter-mas-comemora-rejeicao-e-alfineta-jk-rowling,c202c1ec674e03522fab4fdf05e224b11vc9pi8v.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/06/1125769740-06165bdc653f2da25aa36ab74c0249c0.png",
-        "fonte": "Terra",
-        "data": "2026-12-06"
+        "id": "6b766baab5e30b62af4522f449d8cfa7",
+        "titulo": "TV no Globo de Ouro 2027: Confira as séries indicadas ao prêmio",
+        "resumo": "As indicações do Globo de Ouro 2027, divulgadas nesta segunda-feira, coroaram \"Treta\", da Netfix, como a produção de TV mais indicada da temporada, em cinco categorias. A série de antologia, cuja segunda temporada…",
+        "link": "https://oglobo.globo.com/cultura/streaming/noticia/2026/12/07/tv-no-globo-de-ouro-2027-confira-as-series-indicadas-ao-premio.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/vaa9iRKnohN3hd8xB9VJnx-yIj4=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/E/9/AoAE7YSpaz7EjMm36vAQ/arte-55-.png",
+        "fonte": "O Globo",
+        "data": "2026-12-07"
       },
       {
-        "id": "54a0a85aa1d9c2115080925e10352526",
-        "titulo": "Viola Davis deixa série e adia encontro com Selton Mello",
-        "resumo": "Atriz deixou elenco de 'Ascent', produção do Paramount+ em que seria a protagonista. Ator brasileiro está escalado para um papel no suspense",
-        "link": "https://www.em.com.br/cultura/2026/12/7550003-viola-davis-deixa-serie-e-adia-encontro-com-selton-mello.html",
-        "imagem": "https://midias.em.com.br/_midias/jpg/2026/12/06/resized-560-afp-c7un23p-68377097.jpg",
-        "fonte": "Jornal Estado De Minas",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "9703b8441e6d21aa3a245fb62c76a3f8",
-        "titulo": "Viola Davis desiste de fazer série americana com Selton Mello no Paramount+",
-        "resumo": "Viola Davis desiste de fazer série americana com Selton Mello no Paramount+",
-        "link": "https://noticiasdatv.uol.com.br/noticia/series/viola-davis-desiste-de-fazer-serie-americana-com-selton-mello-no-paramount-160446",
-        "imagem": "https://imguol.com/c/parceiros/3e/2026/12/06/viola-davis-e-selton-mello-atriz-norte-americana-havia-sido-anunciada-junto-de-elenco-estelar-1796563850137_v2_300x225.jpg",
-        "fonte": "Uol",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "32bb255f1382ca7c8a56bf11f78ba8f7",
-        "titulo": "Giovanna Ewbank lança podcast solo 40 Perguntas aos 40 anos, revê a carreira e volta a atuar em série",
-        "resumo": "Giovanna Ewbank completou 40 anos em setembro de 2026, estreou o podcast solo 40 Perguntas no canal Gioh no YouTube em novembro e retomou o trabalho como atriz após três anos fora dos sets de gravação. A…",
-        "link": "https://www.mixvale.com.br/2026/12/06/giovanna-ewbank-lanca-podcast-solo-40-perguntas-aos-40-anos-reve-a-carreira-e-volta-a-atuar-em-serie/",
-        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/12/giovanna-ewbank-reproducao-instagram.jpg",
-        "fonte": "Mix Vale",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "c97affe31f6d07c617caa75acc215e58",
-        "titulo": "Courteney Cox viverá SERIAL KILLER em ‘Dorothea’, nova minissérie da Netflix baseada em crimes REAIS",
-        "resumo": "De acordo com o Deadline, Courteney Cox (‘Pânico’) será a protagonista de ‘Dorothea‘, nova minissérie de suspense que está sendo desenvolvida pela Netflix. Baseada em uma história real, a atriz interpretará a…",
-        "link": "https://cinepop.com.br/courteney-cox-vivera-serial-killer-em-dorothea-nova-minisserie-da-netflix-baseada-em-crimes-reais-778625/",
-        "imagem": "https://cinepop.com.br/wp-content/uploads/2022/06/courteney-cox-1646163962270_v2_4x3.jpg",
+        "id": "048e1fb0a731dd1941a11479b91c5674",
+        "titulo": "‘O Segredo de Widow’s Bay’ conquista TRÊS indicações ao Globo de Ouro, incluindo Melhor Série de Comédia",
+        "resumo": "‘O Segredo de Widow’s Bay‘, série de mistério e suspense estrelada por Matthew Rhys (‘Perry Mason’), se tornou uma das produções mais aclamadas do Apple TV neste ano – e continua a colher frutos na temporada de…",
+        "link": "https://cinepop.com.br/o-segredo-de-widows-bay-conquista-tres-indicacoes-ao-globo-de-ouro-incluindo-melhor-serie-de-comedia-778695/",
+        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/05/widows-bay-2.jpg",
         "fonte": "Cinepop",
-        "data": "2026-12-06"
+        "data": "2026-12-07"
       },
       {
-        "id": "7bb356b96b6913d88568c07f371ff4c2",
-        "titulo": "‘Premonições’: Suspense estrelado por Sandra Bullock vai virar série de TV",
-        "resumo": "De acordo com o Deadline, a ABC está desenvolvendo uma série baseada em ‘Premonições‘, suspense sobrenatural estrelado pela Sandra Bullock (‘Da Magia à Sedução’). A nova versão promete “expandir a premissa” do longa…",
-        "link": "https://cinepop.com.br/premonicoes-suspense-estrelado-por-sandra-bullock-vai-virar-serie-de-tv-778621/",
-        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/12/premonicoes.webp",
+        "id": "0d26da37afaf6f335ad69d2199e764c5",
+        "titulo": "‘Todo mundo chorou!’: Floresta Proibida viva, trasgo de verdade e mais segredos da série de ‘Harry Potter’ revelados na CCXP",
+        "resumo": "O painel da série de ‘Harry Potter‘ agitou a CCXP 2026,no fim de tarde do último dia do evento. No palco, a criadora e showrunner Francesca Gardiner e os atores Nick Frost, o novo Hagrid, e Daniel Rigby, o tio Válter…",
+        "link": "https://cinepop.com.br/todo-mundo-chorou-floresta-proibida-viva-trasgo-de-verdade-e-mais-segredos-da-serie-de-harry-potter-revelados-na-ccxp-778651/",
+        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/03/harry-potter-8.jpg",
         "fonte": "Cinepop",
-        "data": "2026-12-06"
+        "data": "2026-12-07"
+      },
+      {
+        "id": "1a55f487ac930e45eae61e646e2e7e0f",
+        "titulo": "Rauls: nova série da Netflix mistura golpes, ambição e ostentação",
+        "resumo": "O universo dos golpes digitais, a busca por dinheiro fácil e o desejo de ascensão social são alguns dos elementos que movimentam Rauls, nova série brasileira da Netflix que estreia nesta quarta-feira, 9 de dezembro.…",
+        "link": "https://atarde.com.br/cineinsite/rauls-nova-serie-da-netflix-mistura-golpes-ambicao-e-ostentacao-1410906",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/rauls-nova-serie-da-netflix-mistura-golpes-ambicao0141090600202611271623.jpg?xid=7432597",
+        "fonte": "A Tarde",
+        "data": "2026-12-07"
+      },
+      {
+        "id": "a24a8082b2b06e56b1ff3aa61ae1c26b",
+        "titulo": "Nota 10: Dira Paes brilha na série 'Pablo & Luisão' e na novela 'Lá na minha terra'",
+        "resumo": "Para Dira Paes, uma grande atriz que sempre se destaca. Ela vai muito bem como a Rosenda de 'Lá na minha terra e está sensacional na nova temporada de \"Pablo & Luisão\".",
+        "link": "https://oglobo.globo.com/play/series/noticia/2026/12/07/nota-10-dira-paes-brilha-na-serie-pablo-and-luisao-e-na-novela-la-na-minha-terra.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/PtuFBeey0w-3jmtDRL9iNEpS_Y8=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/w/r/rr8LUMQBAVHqR9blZTjA/play-notas-0-e-10-5-1-.png",
+        "fonte": "O Globo",
+        "data": "2026-12-07"
+      },
+      {
+        "id": "edb13ab7cd6402a6987e939be3b1bc57",
+        "titulo": "Britney em 'A dona do pedaço', Glamour Garcia fala da reprise da novela, da carreira artística e do novo trabalho como confeiteira",
+        "resumo": "Sete anos após estrear nas novelas como a Britney, de “A dona do pedaço”, Glamour Garcia hoje concilia a carreira de atriz com outra profissão, a de confeiteira. Ela trabalha no projeto social Pão do Povo da Rua, em…",
+        "link": "https://oglobo.globo.com/play/entrevistas/noticia/2026/12/07/britney-em-a-dona-do-pedaco-glamour-garcia-fala-da-reprise-da-novela-da-carreira-artistica-e-do-novo-trabalho-como-confeiteira.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/REyU-cz29b74SzTKYziIim4Tz2E=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/S/f/A4nSSWQqOudc9YJOsXGg/whatsapp-image-2026-12-04-at-14.03.35.jpeg",
+        "fonte": "O Globo",
+        "data": "2026-12-07"
       }
     ],
     "shows": [
       {
-        "id": "0f0775c59fe89b7ebee0f1247d2bef18",
-        "titulo": "Show de MC Poze do Rodo na Grande Recife é cancelado após ameaças de morte de faccionados",
-        "resumo": "MC Poze do Rodo cancelou show na Região Metropolitana do Recife após receber ameaças de morte de supostos integrantes de facção criminosa.",
-        "link": "https://www.bahianoticias.com.br/holofote/noticia/86469-show-de-mc-poze-do-rodo-na-grande-recife-e-cancelado-apos-ameacas-de-morte-de-faccionados",
-        "imagem": "https://www.bahianoticias.com.br/fotos/holofote_noticias/86469/IMAGEM_NOTICIA_original.jpg",
-        "fonte": "Bahia Notícias",
-        "data": "2026-12-06"
+        "id": "fca9d4bf6aaaf7ce1e2a8d553cae37a9",
+        "titulo": "Por que Edu Falaschi não aluga mais espaços do Governo para shows, segundo o próprio",
+        "resumo": "\"Você tem a opção de não pagar, mas eles vão derrubar o teu show\", ouviu o cantor de um amigo ao relatar o problema que enfrentou antes de um show esgotado.",
+        "link": "https://whiplash.net/materias/news_664/385660-edufalaschi.html",
+        "imagem": "https://whiplash.net/imagens_promo_22/edufalaschi_gustavomaiato.jpg",
+        "fonte": "Whiplash",
+        "data": "2026-12-07"
       },
       {
-        "id": "abff4c58648993a451d496b5c13edd19",
-        "titulo": "Influenciador denuncia agressão e homofobia em show de Lauana Prado",
-        "resumo": "Adriano Lemos gravou vídeo após ter sido atacado ao lado do companheiro em Belo Horizonte",
-        "link": "https://veja.abril.com.br/cultura/influenciador-denuncia-agressao-e-homofobia-em-show-de-lauana-prado/",
-        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/Design-sem-nome-21-1.jpg",
-        "fonte": "Veja",
-        "data": "2026-12-06"
+        "id": "24b6c6a6ae9309290afc7243cd361978",
+        "titulo": "Bailinho de Quinta anuncia três shows de verão na Caixa Cultural",
+        "resumo": "O grupo Bailinho de Quinta realiza temporada de verão na Caixa Cultural Salvador, na unidade Carlos Gomes. A programação começa nesta quarta-feira, 9 às 20h, e continua nos dias 21 e 22 de janeiro de 2027, no mesmo…",
+        "link": "https://atarde.com.br/cultura/bailinho-de-quinta-anuncia-tres-shows-de-verao-na-caixa-cultural-1411911",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/bailinho-de-quinta-anuncia-tres-shows-de-verao-na-0141191100202612071105.jpg?xid=7450895",
+        "fonte": "A Tarde",
+        "data": "2026-12-07"
       },
       {
-        "id": "fdadf3ada52dec48295f62dd1f62b466",
-        "titulo": "Shows de MC Poze do Rodo são cancelados em Pernambuco após ameaças atribuídas ao PCC",
-        "resumo": "O cantor carioca MC Poze do Rodo teve dois shows cancelados neste final de semana na região metropolitana do Recife após a circulação de um vídeo em que homens encapuzados que dizem ser integrantes do PCC (Primeiro…",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/cotidiano/2026/12/shows-de-mc-poze-do-rodo-sao-cancelados-em-pernambuco-apos-ameacas-atribuidas-ao-pcc.shtml",
-        "imagem": "https://f.i.uol.com.br/fotografia/2026/03/31/177496346869cbcb0ced531_1774963468_3x2_md.jpg",
+        "id": "18411f62aa769956df64b25d008a3971",
+        "titulo": "Banda escocesa de metalcore influenciou novo álbum de Floor Jansen",
+        "resumo": "Uma banda escocesa, super pesada, mais pesada do que eu ambiciono ser. Mas, sonoramente, um exemplo do que eu gostaria de incluir no álbum.",
+        "link": "https://whiplash.net/materias/news_664/385658-floorjansen.html",
+        "imagem": "https://whiplash.net/imagens_promo_22/floorjansen_daydream2.jpg",
+        "fonte": "Whiplash",
+        "data": "2026-12-07"
+      },
+      {
+        "id": "3bfe5d9389f3028891b67877bc30d65c",
+        "titulo": "Festival no Rio percorre o universo musical de Radamés Gnattali",
+        "resumo": "Em 1936, Radamés Gnattali (1906-1988) ingressou na Rádio Nacional e compôs seu segundo concerto para piano e orquestra. Os dois acontecimentos ajudam a compreender uma trajetória em que o trabalho com a música…",
+        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/musica-em-letras/2026/12/festival-no-rio-percorre-o-universo-musical-de-radames-gnattali.shtml",
+        "imagem": "https://f.i.uol.com.br/fotografia/2026/12/07/17966475706b16aa925683e_1796647570_3x2_md.jpg",
         "fonte": "Folha",
-        "data": "2026-12-06"
+        "data": "2026-12-07"
       },
       {
-        "id": "39d477fc5aedba6605a1d4755d3e5fea",
-        "titulo": "Chico, Caetano e Gil gravam juntos 'Soy Loco por Ti, América' para novo álbum",
-        "resumo": "Chico, Caetano e Gil gravam juntos 'Soy Loco por Ti, América' para novo álbum",
-        "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/chico-caetano-e-gil-gravam-juntos-soy-loco-por-ti-america-para-novo-album.shtml",
-        "imagem": "https://imguol.com/c/noticias/1d/2026/12/06/chico-caetano-e-gil-gravam-juntos-soy-loco-por-ti-america-para-novo-album-1796578219580_v2_450x337.png",
-        "fonte": "Uol",
-        "data": "2026-12-06"
+        "id": "23cbbcef087edb9874a451a474cd8e82",
+        "titulo": "Sesc PR tem inscrições prorrogadas até 28 de dezembro para edital de shows e oficinas",
+        "resumo": "O Sesc Paraná prorrogou até 28 de dezembro de 2026 o prazo de inscrições para o Edital Sesc Música 2027. Artistas, grupos e profissionais da música de todo o Brasil podem inscrever propostas para compor a programação…",
+        "link": "https://omaringa.com.br/noticias/cultura/sesc-pr-tem-inscricoes-prorrogadas-ate-28-de-dezembro-para-edital-de-shows-e-oficinas/",
+        "imagem": "https://omaringa.com.br/wp-content/uploads/2026/12/IMG_3042.jpg",
+        "fonte": "O Maringá",
+        "data": "2026-12-07"
       },
       {
-        "id": "706e61568962d09f8480c5f12a2cbade",
-        "titulo": "MC Poze do Rodo tem shows cancelados no Grande Recife após ameaças de morte nas redes sociais; polícia investiga",
-        "resumo": "MC Poze do Rodo explica shows cancelados em Jaboatão e Camaragibe, no Grande Recife O cantor MC Poze do Rodo teve dois shows cancelados no Grande Recife após sofrer ameaças de criminosos na internet. O artista gravou…",
-        "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/06/mc-poze-do-rodo-tem-shows-cancelados-no-grande-recife-apos-ameacas.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/WUJRAIqw6i8pb2O7SfJ9VqV_4UI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/B/SegVpvQPWIvtWJhIpmGw/artes-g1-84-.jpg",
-        "fonte": "G1 - O Portal",
-        "data": "2026-12-06"
+        "id": "9e4ab19c6287a8882ec1930f6a21274e",
+        "titulo": "Show de Roger Waters na posse de Lula é mais um tijolo no muro das polêmicas do ex-Pink Floyd",
+        "resumo": "A posse de Lula em seu quarto mandato como presidente do Brasil, no dia 5 de janeiro, terá o show de um dos maiores astros de rock do mundo: o inglês Roger Waters, de 83 anos, conforme antecipou o colunista do GLOBO…",
+        "link": "https://oglobo.globo.com/cultura/musica/noticia/2026/12/07/show-de-roger-waters-na-posse-de-lula-e-mais-um-tijolo-no-muro-das-polemicas-do-ex-pink-floyd.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/6s7YisDwqTpmxhrAIq_1RK9MSRE=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2023/u/Q/u4OJLzRYmwQFAOltIXLg/104849368-sc-rio-de-janeiro-rj-28-10-2023-show-de-roger-waters-no-rio-de-janeiro-engenhao-na-noit.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-07"
       },
       {
-        "id": "5c114cbe71d5680e074f4fc1cac438e4",
-        "titulo": "Maricá estreia desfile natalino e show de drones",
-        "resumo": "Atrações gratuitas na Orla de Araçatiba incluem cortejo temático e Balé das Águas; programação segue até janeiro",
-        "link": "https://odia.ig.com.br/marica/2026/12/7329153-marica-estreia-desfile-natalino-e-show-de-drones.html",
-        "imagem": "https://odia.ig.com.br/_midias/jpg/2026/12/06/1200x750/1_whatsapp_image_2026_12_06_at_11_57_57-39816801.jpeg",
-        "fonte": "Odia Ig Br",
-        "data": "2026-12-06"
-      },
-      {
-        "id": "f07628d700c79a877b09cd4c0c91610d",
-        "titulo": "Show de Drake em Fortnite atinge 19 milhões de jogadores e se torna maior da história",
-        "resumo": "Show de Drake em Fortnite atinge 19 milhões de jogadores e se torna maior da história",
-        "link": "https://www.omelete.com.br/games/show-de-drake-em-fortnite-atinge-19-milhoes-de-jogadores-e-se-torna-maior-da-historia",
-        "imagem": "https://cdn.ome.lt/DGwOll_Rx6uJ5Um5ot2IfJ6tVac=/970x0/smart/filters:format(webp)/extras/conteudos/imagem_2026-12-06_115825432.png",
-        "fonte": "Omelete",
-        "data": "2026-12-06"
+        "id": "5cea6c4b559cbd7acd150004eaeb2392",
+        "titulo": "Lula, Janja, Alckmin e Janones vão a festa do Prerrogativas com show de Zeca Pagodinho",
+        "resumo": "O presidente Lula (PT), a primeira-dama Janja, o vice-presidente Geraldo Alckmin (PSB) e o deputado federal André Janones (Rede-MG) marcaram presença na festa de final de ano do grupo Prerrogativas, que teve um show…",
+        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/lula-janja-alckmin-e-janones-vao-a-festa-do-prerrogativas-com-show-de-zeca-pagodinho.shtml",
+        "imagem": "https://f.i.uol.com.br/fotografia/2026/12/07/17966421406b16955c33589_1796642140_3x2_md.jpg",
+        "fonte": "Folha",
+        "data": "2026-12-07"
       }
     ]
   }
