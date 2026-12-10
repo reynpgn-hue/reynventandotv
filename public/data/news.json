@@ -1,22 +1,50 @@
 [
   {
+    "id": "1989426",
+    "titulo": "Ninguém conte ao Jensen Huang que este espião chinês desbloqueia o carro do Jurassic Park no GTA 6",
+    "resumo": "Enfrentamos muitos problemas em todo o mundo à medida que nos tornamos mais dependentes da tecnologia e da interconectividade. Há uma preocupação crescente sobre como perdemos a privacidade dos nossos dados e como eles são vendidos ao maior lance. Grand Theft Au",
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
+    "data": "2026-12-10",
+    "link": "https://www.gamespot.com/articles/gta-6-jurassic-park-vehicles/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-chinese-spy-jurassic-park-.jpg?w=300",
+    "destaque": true,
+    "sigla": "NT",
+    "tema": "tema-a"
+  },
+  {
+    "id": "1988912",
+    "titulo": "A matemática oculta que mede o nível de relacionamento de Jason e Lucia no GTA 6",
+    "resumo": "Jason e Lucia são parceiros inseparáveis em Grand Theft Auto 6. Mas isso não significa que eles seriam inseparáveis durante toda a campanha. Há momentos em que você precisa seguir em frente sozinho e, nesses casos,",
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
+    "data": "2026-12-09",
+    "link": "https://www.gamespot.com/articles/gta-6-how-to-keep-max-relationship-level/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-6-relationship-level-maximum-hot-together-.jpg?w=300",
+    "destaque": false,
+    "sigla": "TH",
+    "tema": "tema-b"
+  },
+  {
     "id": "1988831",
-    "titulo": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "resumo": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+    "titulo": "Promoções de Black Friday de 2026 para consoles: qual plataforma se saiu melhor?",
+    "resumo": "O período de compras da Black Friday já passou, mas quais consoles venderam mais durante esse período? A Circana publicou novos dados que mostram que o Nintendo Switch 2 foi o número 1 na semana que terminou em 28 de novembro.\nComo",
     "categoria": "atualizacao",
     "categoriaLabel": "Atualização",
     "fonte": "GameSpot",
     "data": "2026-12-09",
     "link": "https://www.gamespot.com/articles/black-friday-2026-console-sales-which-platform-did-the-best/",
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Switch2.png?w=300",
-    "destaque": true,
+    "destaque": false,
     "sigla": "BF",
-    "tema": "tema-a"
+    "tema": "tema-c"
   },
   {
     "id": "1988716",
-    "titulo": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "resumo": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+    "titulo": "O Cyberpunk 2077 não terá outra expansão, dizem os desenvolvedores, mas o estúdio também disse isso sobre o Witcher 3",
+    "resumo": "A CD Projekt Red reforçou sua posição de que não lançará mais expansões para o Cyberpunk 2077. No entanto, algumas pessoas ainda têm esperança, porque a empresa disse a mesma coisa sobre The Witcher 3.",
     "categoria": "atualizacao",
     "categoriaLabel": "Atualização",
     "fonte": "GameSpot",
@@ -25,12 +53,12 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/songsofthepast-Large.jpeg?w=300",
     "destaque": false,
     "sigla": "C2",
-    "tema": "tema-b"
+    "tema": "tema-d"
   },
   {
     "id": "1987289",
-    "titulo": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "resumo": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
+    "titulo": "Day of the Devs: Apresentação do The Game Awards 2026 – Todos os lançamentos",
+    "resumo": "Antes do The Game Awards, o Day of the Devs realizou outra apresentação para destacar alguns dos jogos independentes mais promissores que chegarão ao PC e aos consoles. O evento deste ano contou com 21 anúncios, que abrangeram desde as surpresas",
     "categoria": "atualizacao",
     "categoriaLabel": "Atualização",
     "fonte": "GameSpot",
@@ -39,34 +67,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/DOTD26_TGAs_Key-Art.png?w=300",
     "destaque": false,
     "sigla": "DT",
-    "tema": "tema-c"
-  },
-  {
-    "id": "1988549",
-    "titulo": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "resumo": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-09",
-    "link": "https://www.gamespot.com/articles/how-to-get-all-secret-romance-scenes-in-gta-6/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Jason_and_Lucia_13.0q.hw42xbhptg.jpg?w=300",
-    "destaque": false,
-    "sigla": "HG",
-    "tema": "tema-d"
-  },
-  {
-    "id": "1987283",
-    "titulo": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "resumo": "MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE TRANSLATIONS FOR TODAY. NEXT AVAILABLE IN  24 HOURS 00 MINUTES 00 SECONDS VISIT HTTPS://MYMEMORY.TRANSLATED.NET/DOC/USAGELIMITS.PHP TO TRANSLATE MORE",
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-09",
-    "link": "https://www.gamespot.com/articles/twin-peaks-the-game-is-a-damn-fine-retro-horror-announcement/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Key-Art.png?w=300",
-    "destaque": false,
-    "sigla": "TP",
     "tema": "tema-e"
   }
 ]
