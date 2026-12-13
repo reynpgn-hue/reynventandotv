@@ -1,263 +1,263 @@
 {
-  "atualizadoEm": "2026-12-13T04:53:52.737Z",
+  "atualizadoEm": "2026-12-13T22:15:40.684Z",
   "categorias": {
     "tecnologia": [
       {
-        "id": "b0854bb7828b0750923a082ca89ba3ac",
-        "titulo": "Claude, Grok e Life360 lançam apps para Apple Watch",
-        "resumo": "O dispositivo recebe funcionalidades de IA e monitoramento para crianças sem iPhone",
-        "link": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/claude-grok-e-life360-lancam-apps-para-apple-watch/",
-        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/12134028/byfotos-01a1d580-4e18-73f0-a033-58db16dbbd37-2.jpg",
-        "fonte": "Jornal De Brasília",
-        "data": "2026-12-12"
+        "id": "dc4ab93c4743a2a814eb84c20dd9f8cb",
+        "titulo": "Internet via satélite da Starlink no celular, sem antena e de graça para clientes da Vivo: como funciona e quem pode usar",
+        "resumo": "A Vivo oferece internet por satélite da Starlink direto no celular, sem antena. Veja como funciona, quem pode usar sem cobrança e o que fica de fora. O post Internet via satélite da Starlink no celular, sem antena e…",
+        "link": "https://catracalivre.com.br/noticias/internet-via-satelite-starlink-celular-sem-antena-graca/",
+        "imagem": "https://catracalivre.com.br/wp-content/uploads/2026/12/internet-via-satelite-starlink-celular-sem-antena-graca-corpo1-r1.jpg",
+        "fonte": "Catraca Livre",
+        "data": "2026-12-13"
       },
       {
-        "id": "4b3dc0f0b071baa47301fb8b3d83630e",
-        "titulo": "Em carta ao Grupo de Puebla, Lula defende regulação das big techs e da inteligência artificial",
-        "resumo": "Presidente enviou mensagem lida na Argentina durante o XI Encontro Internacional da organização progressista",
-        "link": "https://www.brasil247.com/america-latina/em-carta-ao-grupo-de-puebla-lula-defende-regulacao-das-big-techs-e-da-inteligencia-artificial/",
-        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/photo-desk-1796506460236-pauta.jpg",
-        "fonte": "Brasil 247",
-        "data": "2026-12-12"
-      },
-      {
-        "id": "977e5f0874bf9db37caa49117012c8e3",
-        "titulo": "Aplicativo Meta Muse passa a funcionar por voz no Apple CarPlay",
-        "resumo": "A Meta liberou em 7 de dezembro de 2026 o suporte do agente de inteligência artificial Meta Muse para o Apple CarPlay. O anúncio foi feito por Alexandr Wang, diretor de inteligência artificial da Meta, e permite…",
-        "link": "https://www.mixvale.com.br/2026/12/12/aplicativo-meta-muse-passa-a-funcionar-por-voz-no-apple-carplay/",
-        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/10/aplicativo-muse-runrun2-shutterstock-com.jpg",
-        "fonte": "Mix Vale",
-        "data": "2026-12-12"
-      },
-      {
-        "id": "a3df9f09a9b82806d19d0342833b6cf2",
-        "titulo": "Vale a pena comprar notebook no Natal ou esperar 2027? Entenda o cenário de preços",
-        "resumo": "Quem está planejando trocar de notebook nessa reta final de 2026 pode esbarrar na seguinte dúvida: aproveitar as promoções de Natal agora ou aguardar a chegada de novos modelos na CES de janeiro e ao longo de 2027 na…",
-        "link": "https://canaltech.com.br/notebook/vale-a-pena-comprar-notebook-no-natal-ou-esperar-2027/",
-        "imagem": "https://tl.ctcdn.com.br/6XTNXpYZBbUQrooRQ1W3-AHun1U=/1200x675/smart/filters:format(webp):quality(85)/8efdfedf-57f3-4e66-9619-f958a7f563ce.png",
-        "fonte": "Canaltech",
-        "data": "2026-12-12"
-      },
-      {
-        "id": "814c8052d18c552a7ad95942c3cc72a2",
-        "titulo": "Primeiro anime feito quase inteiramente com inteligência artificial está prestes a trazer de volta uma série controversa dos anos 90",
-        "resumo": "A inteligência artificial está gerando debates em todos os setores, e o mundo dos animes não é exceção",
-        "link": "https://br.ign.com/anime/158373/primeiro-anime-feito-quase-inteiramente-com-inteligencia-artificial-esta-prestes-a-trazer-de-volta-u",
-        "imagem": "https://sm.ign.com/ign_br/screenshot/default/blob_tn2q.png",
-        "fonte": "Ign Brasile",
-        "data": "2026-12-12"
-      },
-      {
-        "id": "cfc8d30a000295ca877e68c8e6db926f",
-        "titulo": "Qual plano de celular tem mais internet por menos de R$ 40 por mês?",
-        "resumo": "O brasileiro consumiu, em média, 6,8 GB de internet móvel por mês no segundo trimestre de 2026, ...",
-        "link": "https://www.terra.com.br/byte/qual-plano-de-celular-tem-mais-internet-por-menos-de-r-40-por-mes,0fed0cdf3c24c804f059e5c90564c684ri64hoc7.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/11/14-1jy276ex8q6oz.jpg",
-        "fonte": "Terra",
-        "data": "2026-12-12"
-      },
-      {
-        "id": "2807c53604224d2b9ef657d30bce2acd",
-        "titulo": "Vendedor ambulante que depende do celular para receber pedidos vê o aparelho novo parar de funcionar e descobre a regra do CDC para produtos essenciais",
-        "resumo": "Um vendedor ambulante de Recife comprou um celular novo para receber pedidos pelo WhatsApp, mas o aparelho parou de funcionar em duas semanas. Ele descobriu que a troca imediata de produto essencial está prevista no…",
-        "link": "https://oantagonista.com.br/ladooa/entretenimento/vendedor-ambulante-que-depende-do-celular-para-receber-pedidos-ve-o-aparelho-novo-parar-de-funcionar-e-descobre-a-regra-do-cdc-para-produtos-essenciais/",
-        "imagem": "https://cdn.oantagonista.com/uploads/2026/12/pela-regra-geral-do-cdc-o-fornecedor-tem-ate-30-dias-para-consertar-um-1919-1.jpg",
+        "id": "e3973d261464b0b601cd74126a4a6d20",
+        "titulo": "Família viaja por uma estrada sem sinal de celular, é abordada pela polícia rodoviária e descobre que o documento do carro no aplicativo abre mesmo sem internet",
+        "resumo": "Uma família seguia para o litoral do Paraná quando foi abordada pela polícia rodoviária em um trecho sem sinal de celular. O motorista abriu o aplicativo e descobriu que o CRLV digital sem internet aparece…",
+        "link": "https://oantagonista.com.br/ladooa/entretenimento/familia-viaja-por-uma-estrada-sem-sinal-de-celular-e-abordada-pela-policia-rodoviaria-e-descobre-que-o-documento-do-carro-no-aplicativo-abre-mesmo-sem-internet/",
+        "imagem": "https://cdn.oantagonista.com/uploads/2026/12/em-rodovias-com-pouco-sinal-o-documento-do-carro-salvo-no-celular-cont-2002-1.jpg",
         "fonte": "O Antagonista",
-        "data": "2026-12-12"
+        "data": "2026-12-13"
+      },
+      {
+        "id": "1d4ad01d14a37a6bc0e438981a78922c",
+        "titulo": "A inteligência artificial e a obsolescência humana",
+        "resumo": "Inteligência artificial pode ampliar oportunidades para profissionais experientes e desafiar o etarismo no mercado de trabalho",
+        "link": "https://tribunaonline.com.br/coluna/economia-coluna/entreprateleiras/inteligencia-artificial-obsolescencia-profissional/",
+        "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/Agnes-2026-12-11T163724.294.jpg",
+        "fonte": "Tribuna Online",
+        "data": "2026-12-13"
+      },
+      {
+        "id": "744d1cfa9f5cadecefa830d5722a5199",
+        "titulo": "Rizartrose: uso excessivo do celular pode desgastar a base do polegar",
+        "resumo": "Rizartrose: uso excessivo do celular pode desgastar a base do polegar",
+        "link": "https://www.uol.com.br/vivabem/noticias/redacao/2026/12/13/rizartrose-uso-excessivo-do-celular-pode-desgastar-a-base-do-polegar.htm",
+        "imagem": "https://imguol.com/c/noticias/74/2026/05/22/mexer-no-celular-figurinhas-whatsapp-1779465218080_v2_300x300.jpg",
+        "fonte": "Uol",
+        "data": "2026-12-13"
+      },
+      {
+        "id": "fddd1638307fc244ef66f708017f25c5",
+        "titulo": "Microsoft alerta que inteligência artificial escapa do controle humano",
+        "resumo": "Modelos avançados de inteligência artificial já se comunicam em linguagem incompreensível para seus criadores e podem evoluir de forma autônoma […]",
+        "link": "https://www.tribunapr.com.br/noticias/economia/microsoft-alerta-que-inteligencia-artificial-escapa-do-controle-humano/",
+        "imagem": "https://www.tribunapr.com.br/wp-content/uploads/2026/06/11151306/Economia-2-1.jpg",
+        "fonte": "Tribuna Pr",
+        "data": "2026-12-13"
+      },
+      {
+        "id": "579deecf958a1046d81bbba1c51274bd",
+        "titulo": "EUA imporão controles à exportação de tecnologia de computação quântica",
+        "resumo": "O Departamento de Comércio dos Estados Unidos propôs nesta sexta-feira (11) novas restrições à exportação de programas e equipamentos relacionados à computação quântica, em um momento em que Washington intensifica os…",
+        "link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/13/eua-imporao-controles-a-exportacao-de-tecnologia-de-computacao-quantica.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/mKprbZIepMtFfHBbP0uE0bw68Hw=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/z/M/F0AZTfScGP7ayNrHGJ1Q/chatgpt-e-claude.png",
+        "fonte": "O Globo",
+        "data": "2026-12-13"
+      },
+      {
+        "id": "78eaff3fe2ba582266ea1c0072b0a4b7",
+        "titulo": "Testamos o iPhone Duo: primeiro dobrável da Apple é promissor, mas preço é exorbitante",
+        "resumo": "Com o iPhone Duo, a Apple não apenas entrou no mercado de dobráveis. A companhia tentou levar luxo a uma categoria historicamente restrita a malucos, curiosos, influenciadores e entusiastas, e conseguiu emplacar uma…",
+        "link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/13/testamos-o-iphone-duo-primeiro-dobravel-da-apple-e-promissor-mas-preco-e-exorbitante.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/M5PSl0ZWhWZU_3Ay8Mb5oKaJs2Y=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/n/m/EAl2DcRcC2aBwcCTOBXQ/foto-principal-credito-bruno-romani-o-globo.jpeg",
+        "fonte": "O Globo",
+        "data": "2026-12-13"
       }
     ],
     "filmes": [
       {
-        "id": "9cf75544d4e0da1f2380b79f996cc084",
-        "titulo": "Documentário sobre líder anarquista estreia em cinema de Salvador",
-        "resumo": "Buenaventura Durruti (1896-1936), militante anarco-sindicalista e revolucionário, foi uma das principais lideranças da resistência ao fascismo durante a Guerra Civil Espanhola (1936-1939). É sobre sua trajetória e…",
-        "link": "https://atarde.com.br/cineinsite/documentario-sobre-lider-anarquista-estreia-em-cinema-de-salvador-1412429",
-        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/documentario-sobre-lider-anarquista-estreia-em-cin0141242900202612112020.jpg?xid=7485188",
-        "fonte": "A Tarde",
-        "data": "2026-12-12"
-      },
-      {
-        "id": "edb92bf023f9fda00a5248fedee06b6b",
-        "titulo": "“Shrek” volta aos cinemas de Roraima em comemoração aos 25 anos do filme",
-        "resumo": "Filme retorna aos cinemas brasileiros em uma temporada especial e limitada, em comemoração aos 25 anos de lançamento O post “Shrek” volta aos cinemas de Roraima em comemoração aos 25 anos do filme apareceu primeiro…",
-        "link": "https://www.folhabv.com.br/cotidiano/shrek-volta-aos-cinemas-de-roraima-em-comemoracao-aos-25-anos-do-filme/",
-        "imagem": "https://uploads.folhabv.com.br/2026/12/qlfsgialz-k.jpg",
-        "fonte": "Folha Bv",
-        "data": "2026-12-12"
-      },
-      {
-        "id": "3db5ae7c0e79bc17099a4aec36903c69",
-        "titulo": "Dia Ruim: Filme com Cameron Diaz vai mal no Rotten Tomatoes",
-        "resumo": "Mais um fiasco da Netflix? O post Dia Ruim: Filme com Cameron Diaz vai mal no Rotten Tomatoes apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/dia-ruim-filme-com-cameron-diaz-vai-mal-no-rotten-tomatoes/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261212-default.webp",
-        "fonte": "O Vício",
-        "data": "2026-12-12"
-      },
-      {
-        "id": "5781dbc7e2026aeae26d368cc2cae7c6",
-        "titulo": "Chefe de governo de Gibraltar anuncia saída do cargo com vídeo em que imita dança de Hugh Grant no filme 'Simplesmente Amor'; vídeo",
-        "resumo": "O ministro-chefe de Gibraltar, Fabian Picardo, anunciou que deixará o comando do território britânico após 15 anos no cargo de uma maneira pouco convencional: publicou um vídeo em que dança ao som de Jump (For My…",
-        "link": "https://oglobo.globo.com/mundo/epoca/noticia/2026/12/12/chefe-de-governo-de-gibraltar-anuncia-saida-do-cargo-com-video-em-que-imita-danca-do-ator-hugh-grant-no-filme-simplesmente-amor-video.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/FFvzuaXTrOkxBV06I5roeIgip6U=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/B/e/4Ats7SRViIOs9afOP1mg/montagem-1797085822468.jpg",
+        "id": "b2f7ce367b4d522c08cb01402418545a",
+        "titulo": "Influenciadora sobrevooa Califórnia dentro de casa presa a 600 balões em referência ao filme 'Up', da Pixar; vídeo",
+        "resumo": "Parecia cena de cinema — e, na prática, quase foi. Uma influenciadora do YouTube voou cerca de 128 quilômetros na sexta-feira (11) em uma casa que lembrava a residência flutuante de Carl Fredricksen na animação \"Up:…",
+        "link": "https://oglobo.globo.com/cultura/noticia/2026/12/13/youtuber-sobrevooa-california-dentro-de-casa-presa-a-600-baloes-em-referencia-ao-filme-up-da-pixar.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/rl855Oozu0TNs2d9bn81eZWfGFg=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/A/D/P5ziJuQxK9fwzslUdrUw/12xp-up-promo-01-superjumbo.avif",
         "fonte": "O Globo",
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       },
       {
-        "id": "a5a596933f68ac4ecf9e4251c04a97ed",
-        "titulo": "Revista aponta os maiores fracassos do cinema em 2026. Veja lista",
-        "resumo": "Entre os filmes apontados na lista como os maiores fracassos de 2026 estão Michael, Supergirl e Verity",
-        "link": "https://www.metropoles.com/entretenimento/revista-aponta-os-maiores-fracassos-do-cinema-em-2026-veja-lista",
-        "imagem": "https://images.metroimg.com/2026/04/michael-jackson-cinebiografia-filme-lionsgate-jaafar-jackson.jpg",
-        "fonte": "Metropoles",
-        "data": "2026-12-12"
+        "id": "027e7791b78643583a3817149dcc7384",
+        "titulo": "Sessões deste domingo do filme 'Camisas Negras' no UCI NorteShopping têm exposição e presença do elenco",
+        "resumo": "filmecamisasnegras Domingo tem sessões especiais no UCI NorteShopping. 🎬 Neste domingo (13/12), Camisas Negras recebe parte do elenco e o diretor Jefferson Mello: 🕓 16h: Juan Paiva e Thelmo Fernandes 🕗 20h15:…",
+        "link": "https://www.netvasco.com.br/n/398293/sessoes-deste-domingo-do-filme-camisas-negras-no-uci-norteshopping-tem-exposicao-e-presenca-do-elenco",
+        "imagem": "https://netvasco.com.br/img/logo_mini.jpg",
+        "fonte": "Netvasco",
+        "data": "2026-12-13"
       },
       {
-        "id": "fb5360d4b40805d3dad184ae47a17d76",
-        "titulo": "O Chamado | Ator mirim do filme virou advogado responsável por interrogar CEO da Nvidia",
-        "resumo": "O Chamado | Ator mirim do filme virou advogado responsável por interrogar CEO da Nvidia",
-        "link": "https://www.omelete.com.br/filmes/o-chamado-ator-mirim-do-filme-virou-advogado-interrogou-ceo-da-nvidia",
-        "imagem": "https://cdn.ome.lt/mTP5siB0yVdipLR5bMuM1aa-X78=/970x0/smart/filters:format(webp)/extras/conteudos/MCDRING_EC005.webp",
-        "fonte": "Omelete",
-        "data": "2026-12-12"
+        "id": "f5808618829e6e4fc76334411c78faf3",
+        "titulo": "Novo trailer e detalhes da atualização Firefight de Halo: Campaign Evolved",
+        "resumo": "A Xbox Game Studios anunciou a atualização “Firefight” para Halo: Campaign Evolved será lançada em 15 de dezembro. Veja uma descrição: Lute ou morra. O modo Firefight está de volta, mais implacável do que nunca, em…",
+        "link": "https://psxbrasil.com.br/novo-trailer-e-detalhes-da-atualizacao-firefight-de-halo-campaign-evolved/",
+        "imagem": "https://psxbrasil.com.br/wp-content/uploads/2026/12/halo-campaign-evolved-firefight-.jpg",
+        "fonte": "Psx Br",
+        "data": "2026-12-13"
       },
       {
-        "id": "35b076b809e7472beee1ea811dcd40c3",
-        "titulo": "Vingadores: Doutor Destino | Filme possui mais de uma cena pós-créditos",
-        "resumo": "Vingadores: Doutor Destino tem mais de uma cena pós-créditos; entenda",
-        "link": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-mais-de-uma-cena-pos-creditos",
-        "imagem": "https://cdn.ome.lt/ZJctJWL4G40hfE1XsMd1U-gcSR0=/970x0/smart/filters:format(webp)/extras/conteudos/doom_OwjDLZ7.webp",
-        "fonte": "Omelete",
-        "data": "2026-12-12"
+        "id": "36c6d0ca224943cd30a750b842f54951",
+        "titulo": "Pedro Pascal Troca Super-Heróis por Violoncelo em Behemoth, Já nos Cinemas",
+        "resumo": "O drama \"Behemoth: Uma Vida Composta em Peças\" já está em cartaz nos cinemas de todo o Brasil . ...",
+        "link": "https://www.terra.com.br/diversao/entre-telas/pedro-pascal-troca-super-herois-por-violoncelo-em-behemoth-ja-nos-cinemas,7b546e1d28ff4ad43328fddcb0bd92d02nr79o1d.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/13/1257790348-behemoth-pedro-pascal-cinemas-destaque.jpg",
+        "fonte": "Terra",
+        "data": "2026-12-13"
+      },
+      {
+        "id": "fab057796ff20fe498cd3c8a432fd0f8",
+        "titulo": "Temperatura Máxima hoje (13/12/26); filme de domingo na TV Globo",
+        "resumo": "O filme \"Moonfall: Ameaça Lunar\" será exibido neste domingo, 13 de dezembro de 2026, às 12h30 horas, na Temperatura Máxima da TV Globo",
+        "link": "https://www.opovo.com.br/vidaearte/2026/12/13/temperatura-maxima-hoje-13-12-26-filme-de-domingo-na-tv-globo.html",
+        "imagem": "https://www.opovo.com.br/_midias/jpg/2026/12/11/moonfall_first_look_diamond_films_5-43320600.jpg",
+        "fonte": "O Povo",
+        "data": "2026-12-13"
+      },
+      {
+        "id": "3261e3946e03416bc0a2af24e9a364ca",
+        "titulo": "Os 10 melhores filmes de 2026, segundo o The New York Times",
+        "resumo": "Os melhores filmes do ano foram escolhidos pelo jornal norte-americano The New York Times. A tradicional lista do veículo, divulgada no dia 2 de dezembro, reúne produções que se destacaram ao longo de 2026 e…",
+        "link": "https://www.techtudo.com.br/listas/2026/12/os-10-melhores-filmes-de-2026-segundo-o-the-new-york-times-streaming.ghtml",
+        "imagem": "https://s2-techtudo.glbimg.com/U695BDHAZEZOFpcYq5UEfMW6pGE=/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/K/e/ULVvWdRTepMTvRIVCKjg/3973dd5828d0c74d2bcc473e6620cf16e0d28031e7dc74492c3203879495961b.-sx1080-fmjpg-.jpg",
+        "fonte": "Techtudo",
+        "data": "2026-12-13"
+      },
+      {
+        "id": "6ee1331ac9b6e305d38cf91a17ed679b",
+        "titulo": "10 filmes de ação muito bons que viraram destaque em 2026",
+        "resumo": "Os filmes de ação são uma ótima pedida para quem gosta de histórias movimentadas, cenas de tirar o fôlego e boas doses de adrenalina. E em 2026, o gênero ganhou destaque com produções que conquistaram o público e…",
+        "link": "https://www.techtudo.com.br/listas/2026/12/10-filmes-de-acao-muito-bons-que-viraram-destaque-em-2026-streaming.ghtml",
+        "imagem": "https://s2-techtudo.glbimg.com/7_fg3MFmiAdrlYiz9QbredstLik=/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/m/L/eJZA84R0mJSyCeDatMmg/mv5botq3n2yymjctnta2ys00zmvmlwe3ntytntflngrmm2yymwfkxkeyxkfqcgdeqxz3zxnszxk-.-v1-.jpg",
+        "fonte": "Techtudo",
+        "data": "2026-12-13"
       }
     ],
     "series": [
       {
-        "id": "108e1719c5a4e088cc23811bd892132f",
-        "titulo": "Série revisita Justin Timberlake, de queridinho da América ao cancelamento",
-        "resumo": "Série revisita Justin Timberlake, de queridinho da América ao cancelamento",
-        "link": "https://f5.folha.uol.com.br/colunistas/thiagostivaletti/2026/12/serie-revisita-justin-timberlake-de-queridinho-da-america-ao-cancelamento.shtml",
-        "imagem": "https://f.i.uol.com.br/fotografia/2026/12/11/17970142756b1c43035f307_1797014275_3x2_md.jpg",
+        "id": "df9b051edc83bd50464d037ae2469891",
+        "titulo": "'Tip toe', na HBO Max, é uma das melhores séries do ano",
+        "resumo": "Clica aqui e vem me seguir no Instagram e comentar a série comigo Lançada pela HBO Max, “Tip toe” é uma daquelas produções que vêm para marcar. Em cinco capítulos, a trama lança um olhar afiado sobre a onda…",
+        "link": "https://oglobo.globo.com/kogut/2026/12/tip-toe-na-hbo-max-e-uma-das-melhores-series-do-ano.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/Ox-SbxjvmEHIjsJa2kqGPX88Rns=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/j/r/jItM0qTJOilW39TVwDmA/tip-toe.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-13"
+      },
+      {
+        "id": "ff06a059e3b37c88bfc08b2230608127",
+        "titulo": "Nova minissérie da Netflix tem 6 episódios para este domingo (13/12)",
+        "resumo": "Domingo (13/12) pode ser a oportunidade ideal para descobrir uma história que mistura tensão, conflitos políticos e uma revolta prestes a sair do controle. Para quem procura uma produção internacional que prenda a…",
+        "link": "https://atarde.com.br/cineinsite/nova-minisserie-da-netflix-tem-6-episodios-para-este-domingo-1312-1412170",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/nova-minisserie-da-netflix-tem-6-episodios-para-es0141217000202612091556.jpg?xid=7454665",
+        "fonte": "A Tarde",
+        "data": "2026-12-13"
+      },
+      {
+        "id": "829b3d1e61b6d6f91a7d138dc0d04bbd",
+        "titulo": "Prime Video tem novo líder mundial com sua maior série internacional",
+        "resumo": "Série alemã 'Maxton Hall' assume liderança mundial de séries do Prime Video",
+        "link": "https://tangerina.uol.com.br/filmes-series/prime-video-tem-novo-lider-mundial-com-sua-maior-serie-internacional/",
+        "imagem": "https://imguol.com/c/home/40/2026/12/13/serie-alema-maxton-hall-1797159015612_v2_300x300.jpg",
         "fonte": "Uol",
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       },
       {
-        "id": "47a630552d6beb4cb10c14e4d75c8173",
-        "titulo": "Fernanda Montenegro reencontra Zezé Motta e relembra novela",
-        "resumo": "Atrizes dividiram cenas em 'O Outro Lado do Paraíso', da TV Globo, em 2017, e se reuniram durante a pré-estreia de um documentário no Rio",
-        "link": "https://odia.ig.com.br/diversao/celebridades/2026/12/7331039-fernanda-montenegro-reencontra-zeze-motta-e-relembra-novela.html",
-        "imagem": "https://odia.ig.com.br/_midias/jpg/2026/12/12/captura_de_tela_2026_12_12_115031-39840641.jpg",
-        "fonte": "Odia Ig Br",
-        "data": "2026-12-12"
+        "id": "25e813a37a095afe3957f517cf850ab7",
+        "titulo": "Copa do Mundo 2026 impulsionou séries sobre futebol no Brasil e no mundo; veja os destaques",
+        "resumo": "A Copa do Mundo de Futebol masculino durou 39 dias (sete a mais do que de costume), mas no streaming houve bola o ano inteiro — e sem o delay com o qual os telespectadores tiveram que conviver ao longo do campeonato.…",
+        "link": "https://oglobo.globo.com/cultura/streaming/noticia/2026/12/13/copa-do-mundo-2026-impulsionou-series-sobre-futebol-no-brasil-e-no-mundo-veja-os-destaques.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/sRFhO9kanB3L_HRbUXWQ7KH6m3w=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/p/t/c1oK3ASL2M6icBt14Wkg/br70-105-sc48-as05306-v3-r-credito-alexandre-schneider-netflix.jpg.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-13"
       },
       {
-        "id": "f10bf8c40b88eca3c23491395fbc6572",
-        "titulo": "ApĂłs 'CoraĂ§ĂŁo Acelerado', Ramille renova com a Globo e farĂĄ novela com Marina Ruy Barbosa",
-        "resumo": ".A Globo renovou contrato com Ramille, atriz que tem ganhado espaĂ§o em novelas da emissora nos Ăşltimos anos. A atriz foi escalada pela emissora para \"Romance em SĂŁo Paulo\", novela que reinaugura o horĂĄrio das…",
-        "link": "https://www.diariodecuiaba.com.br/ilustrado/apos-coracao-acelerado-ramille-renova-com-a-globo-e-fara-novela-com-marina-ruy-barbosa/767270",
-        "imagem": "https://diariodecuiaba.nyc3.digitaloceanspaces.com/storage/webdisco/2024/11/11/1200x900/a83225ee2b059405bdc624a0459eb2df.jpg",
-        "fonte": "Diariodecuiaba",
-        "data": "2026-12-12"
+        "id": "63d7424c23390b8b8e86397efc389e0e",
+        "titulo": "Só 6 episódios: nova série da Netflix reacende debate sobre crime real",
+        "resumo": "Mais de 30 anos após a morte de JonBenét Ramsey, o caso da menina de seis anos voltou ao centro das atenções com a estreia de uma minissérie na Netflix. Lançada na última quinta-feira, 11, O Assassinato de JonBenét…",
+        "link": "https://atarde.com.br/cineinsite/so-6-episodios-nova-serie-da-netflix-reacende-debate-sobre-crime-real-1412494",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/so-6-episodios-nova-serie-da-netflix-reacende-deba0141249400202612121846.jpg?xid=7486711",
+        "fonte": "A Tarde",
+        "data": "2026-12-13"
       },
       {
-        "id": "a505b8499822356e201a1d64851e40c4",
-        "titulo": "Ray Gunn chega à Netflix em 18 de dezembro, após estreia no Brasil",
-        "resumo": "A Netflix vai disponibilizar a animação Ray Gunn em 18 de dezembro de 2026. A data consta de trailers e de materiais de divulgação da própria plataforma. O filme, dirigido por Brad Bird, também estreia antes em salas…",
-        "link": "https://www.mixvale.com.br/2026/12/12/ray-gunn-chega-a-netflix-em-18-de-dezembro-apos-estreia-no-brasil/",
-        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/11/mixvale-imagem-padrao-1200x675-1.jpg",
-        "fonte": "Mix Vale",
-        "data": "2026-12-12"
+        "id": "86e4a549cb0ecc6ea9ec5126f76878fc",
+        "titulo": "Melissa McCarthy e Clive Owen vivem pais de JonBenét Ramsey em série sobre crime que chocou os EUA",
+        "resumo": "Quando Melissa McCarthy soube, pela primeira vez, que uma minissérie dramatizada estava sendo produzida com base no assassinato de JonBenét Ramsey, ocorrido em 1996, ela não quis ter qualquer envolvimento com o…",
+        "link": "https://oglobo.globo.com/cultura/noticia/2026/12/13/melissa-mccarthy-e-clive-owen-vivem-pais-de-jonbenet-ramsey-em-serie-sobre-crime-que-chocou-os-eua.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/AFYoDG2GmJK7dHOfiAbby5hGrkE=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/E/F/1vQfFKRyKYdKBoV5DD6g/tv-jonbenet-ramsey-1.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-13"
       },
       {
-        "id": "56fa16d1e28a807246616b3918b06521",
-        "titulo": "Blue Exorcist: Netflix irá adicionar novas temporadas do anime",
-        "resumo": "Três primeiras temporadas já disponíveis O post Blue Exorcist: Netflix irá adicionar novas temporadas do anime apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/blue-exorcist-netflix-ira-adicionar-novas-temporadas-do-anime/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261212-blue-exorcist-anime-ovicio.webp",
+        "id": "d0497b8074e8ab79eec7224086407ba3",
+        "titulo": "Arabella Stanton, da série Harry Potter, espera compartilhar experiência com Emma Watson: “Ela não falou comigo”",
+        "resumo": "Diferente de seus demais colegas, nova atriz de Hermione ainda não recebeu cumprimentos da veterana da saga O post Arabella Stanton, da série Harry Potter, espera compartilhar experiência com Emma Watson: “Ela não…",
+        "link": "https://ovicio.com.br/arabella-stanton-da-serie-harry-potter-espera-compartilhar-experiencia-com-emma-watson-ela-nao-falou-comigo/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261212-hermiones-de-arabella-stanton-e-emma-watson-em-harry-potter.jpg",
         "fonte": "O Vício",
-        "data": "2026-12-12"
-      },
-      {
-        "id": "fa7e129291696b8136b1a28565788d89",
-        "titulo": "Quem Ama Cuida: Arthur Brandão volta à novela e esquenta caça ao assassino",
-        "resumo": "Antonio Fagundes fechou acordo com a Globo na sexta, 11 de dezembro, e volta a gravar Quem Ama Cuida como Arthur Brandão já na próxima semana. O retorno acontece bem quando a novela se prepara para revelar quem matou…",
-        "link": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/quem-ama-cuida-arthur-brandao-volta-a-novela-e-esquenta-caca-ao-assassino/",
-        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/12102151/assets-fotos-1320-a-familia-brandao-poder-ressentimento-e-lacos-corroidos-pelo-dinheiro-bcf225da04e2.avif",
-        "fonte": "Jornal De Brasília",
-        "data": "2026-12-12"
-      },
-      {
-        "id": "ba18e56fc9ac471623e79b55e76a03e7",
-        "titulo": "Harry Potter: Reveladas as durações dos dois primeiros episódios da série da HBO",
-        "resumo": "Faltam poucas semanas para a estreia O post Harry Potter: Reveladas as durações dos dois primeiros episódios da série da HBO apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/harry-potter-reveladas-as-duracoes-dos-dois-primeiros-episodios-da-serie-da-hbo/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/11/20261125-harry-potter-com-o-chapeu-seletor.webp",
-        "fonte": "O Vício",
-        "data": "2026-12-12"
+        "data": "2026-12-13"
       }
     ],
     "shows": [
       {
-        "id": "13abfa1c6db3e34eb7dbee7a5283343e",
-        "titulo": "Show de Julliany Souza no Clama Campo Grande terá contrato de R$ 260 mil",
-        "resumo": "A cantora gospel Julliany Souza será uma das atrações do evento “Clama Campo Grande”, marcado para o dia 19 de dezembro, no Parque das Nações Indígenas, em Campo Grande.",
-        "link": "https://www.capitalnews.com.br/politica-e-poder/executivo/show-de-julliany-souza-no-clama-campo-grande-tera-contrato-de-r-260-mil/451237",
-        "imagem": "https://cdn.capitalnews.com.br/storage/webdisco/2026/12/07/1200x900/27a1ad0a4db0d4950c90de2e2a94896d-capitalnews-com-br.jpg",
-        "fonte": "Capital News",
-        "data": "2026-12-12"
-      },
-      {
-        "id": "7a09813c152cc1ca95f079c33c5a39fc",
-        "titulo": "Janja estima 500 mil pessoas na posse de Lula e anuncia shows de Zeca Pagodinho e Tom Morello",
-        "resumo": "A primeira-dama Rosângela da Silva, a Janja, anunciou neste sábado que estima um público de 500 mil pessoas na posse de Lula (PT), no dia 5 de janeiro, e anunciou shows de Zeca Pagodinho e Tom Morello, guitarrista da…",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/blogs/brasilia-hoje/2026/12/janja-estima-500-mil-pessoas-na-posse-de-lula-e-anuncia-shows-de-zeca-pagodinho-e-tom-morello.shtml",
-        "imagem": "https://f.i.uol.com.br/fotografia/2026/12/09/17968303746b1974a6e9e29_1796830374_3x2_md.jpg",
-        "fonte": "Folha",
-        "data": "2026-12-12"
-      },
-      {
-        "id": "b998cf4b04f3d5f6dc723d8969f2ebd7",
-        "titulo": "Janja anuncia novos artistas para shows da posse de Lula",
-        "resumo": "A primeira-dama Janja da Silva anunciou neste sábado, 12, novos artistas confirmados para os shows da posse de Lula, em Brasília. A programação, batizada de “Festival do Brasil”, terá apresentações de Zeca Pagodinho,…",
-        "link": "https://oantagonista.com.br/brasil/janja-anuncia-novos-artistas-para-shows-da-posse-de-lula/",
-        "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Janja-Janones-e-Lula.png",
-        "fonte": "O Antagonista",
-        "data": "2026-12-12"
-      },
-      {
-        "id": "7cea21091cdd00bd556a68624c7cf246",
-        "titulo": "O dia em que Mike McCready ficou preso no banheiro durante show do Pearl Jam com os Rolling Stones",
-        "resumo": "Mike McCready, guitarrista do Pearl Jam, relembrou um dos episódios mais difíceis que enfrentou ...",
-        "link": "https://www.terra.com.br/diversao/musica/meu-sonora/rock/o-dia-em-que-mike-mccready-ficou-preso-no-banheiro-durante-show-do-pearl-jam-com-os-rolling-stones,6957968976cd921e20bee902e7e46e4edtmuvx4v.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/12/1960124548-screenshot-2026-12-11-145734.png",
+        "id": "bfe335923e776addb53dac5be4b9c5b9",
+        "titulo": "Cantora ítalo-brasileira Gaia Gozzi disputa o tradicional Festival de Sanremo, na Itália",
+        "resumo": "A cantora ítalo-brasileira Gaia Gozzi disputa a 75ª edição do Festival de Sanremo na Itália. A ...",
+        "link": "https://www.terra.com.br/diversao/musica/cantora-italo-brasileira-gaia-gozzi-disputa-o-tradicional-festival-de-sanremo-na-italia,8ee639e478b3c911b90ab89be9c20d50cypv3cr9.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/11/gaia-1iun5tz79q6p2.jpg",
         "fonte": "Terra",
+        "data": "2026-12-13"
+      },
+      {
+        "id": "12ff5210e72050f6b7f0082ede461a00",
+        "titulo": "Após tocar no Rock in Rio, banda de Taubaté vai abrir shows de ex-guitarrista do Scorpions na Europa",
+        "resumo": "Banda Black Jack, de Taubaté Ian Luz Uma banda de Taubaté, no interior de São Paulo, vai cruzar o oceano pela primeira vez para levar o rock brasileiro à Europa. Em março de 2027, a Black Jack fará uma turnê por…",
+        "link": "https://g1.globo.com/sp/vale-do-paraiba-regiao/noticia/2026/12/13/apos-tocar-no-rock-in-rio-banda-de-taubate-vai-abrir-shows-de-ex-guitarrista-do-scorpions-na-europa.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/bC5CjApw5-JBKWM_QR06inAtG0U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/c/B0uDpqRXqaQCT49vdqBg/foto-g1-6-.png",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-13"
+      },
+      {
+        "id": "2d8fc9abe52986955d9e93735642c971",
+        "titulo": "Show de Roger Waters na posse envergonha Brasil",
+        "resumo": "É uma vergonha para o Brasil que a festa da posse do presidente Luiz Inácio Lula da Silva em seu quarto mandato conte com a apresentação do músico britânico Roger Waters, ex-integrante da banda Pink Floyd conhecido…",
+        "link": "https://oglobo.globo.com/opiniao/editorial/coluna/2026/12/show-de-roger-waters-na-posse-envergonha-brasil.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/9gq6kFbLtazG658rdQHa5p6AwY0=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/7/R/AyRIuuQJaK22oQiUrXBw/104856649-sc-rio-de-janeiro-rj-28-10-2023-show-de-roger-waters-apresentacao-do-cantor-e-comp.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-13"
+      },
+      {
+        "id": "6a6ba48b1f36dd5bbd4b15ef13e72b51",
+        "titulo": "Fortnite recebe trajes de Kung Fu Panda e Hello Neighbor; Festival Invernal 2026 em 17 de dezembro",
+        "resumo": "A Epic Games anunciou que os traje de Po, Mestra Tigresa e Tai Lung, assim como Mestre Shifu como Mascote, estão disponíveis em Fortnite. Os trajes custam 1.600 V-Bucks cada. É possível adquirir um pacotão com tudo…",
+        "link": "https://psxbrasil.com.br/fortnite-recebe-trajes-de-kung-fu-panda-e-hello-neighbor-festival-invernal-2026-em-17-de-dezembro/",
+        "imagem": "https://psxbrasil.com.br/wp-content/uploads/2026/12/HZYM7tybQAAcLSa.jpg",
+        "fonte": "Psx Br",
+        "data": "2026-12-13"
+      },
+      {
+        "id": "ee9d39edbc19e030ccd1493a10ec35c9",
+        "titulo": "A maratona de shows de Ivete Sangalo na virada de ano",
+        "resumo": "A baiana fará o primeiro show de 2027 no Festival de Verão do Rio, já no dia 2 de janeiro",
+        "link": "https://veja.abril.com.br/brasil/a-maratona-de-shows-de-ivete-sangalo-na-virada-de-ano/",
+        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-13-at-17.44.30.jpeg",
+        "fonte": "Veja",
         "data": "2026-12-12"
       },
       {
-        "id": "d749247d883d6451adb5c139d83fcd88",
-        "titulo": "Do oeste do Pará para o Chile: RAWI e DJ Pedrita fazem show em festival internacional neste sábado",
-        "resumo": "Artistas de Santarém apresentam o espetáculo “Arte de Bicha” em um showcase que conecta a cultura amazônica à cena musical latinoamericana Divulgação A música produzida no oeste do Pará atravessa fronteiras neste…",
-        "link": "https://g1.globo.com/pa/santarem-regiao/noticia/2026/12/12/do-oeste-do-para-para-o-chile-rawi-e-dj-pedrita-fazem-show-em-festival-internacional-neste-sabado.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/Buy8k7Majyupjw2TSKk0fMB3kvI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/2/n/jECMplQR67dKwSwlz5YA/arte-de-bicha.jpg",
+        "id": "4ccb137771e06271d802e6ac03242cbf",
+        "titulo": "Rodrigo Amarante percorre o Brasil em 2027 com turnê 'Nem sempre', de título alusivo à famosa entrevista do artista",
+        "resumo": "Rodrigo Amarante estreia a turnê 'Nem sempre' em março, no Recife (PE) Mary McLain / Reprodução Instagram Rodrigo Amarante / Montagem g1 ♫ NOTÍCIA ♬ Em 2006, em entrevista nos bastidores do Festival de Inverno de…",
+        "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/12/rodrigo-amarante-percorre-o-brasil-em-2027-com-turne-nem-sempre-de-titulo-alusivo-a-famosa-entrevista-do-artista.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/z9bYXRlQW024zhaQwuQTUfnRI-0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/u/h/YRppEAR62h6mhnnceWyA/amarantenemsempre.jpg",
         "fonte": "G1 - O Portal",
         "data": "2026-12-12"
       },
       {
-        "id": "3521e37438c7013509f8cb09ec5582bb",
-        "titulo": "Confederação Israelita aciona PGR para boicotar show de Roger Waters na posse de Lula",
-        "resumo": "A Confederação Israelita do Brasil enviou cartas à PGR e ao comitê da posse de Lula contra o convite ao músico Roger Waters.",
-        "link": "https://www.diariodocentrodomundo.com.br/conib-pgr-janja-roger-waters-posse-lula/",
-        "imagem": "https://www.diariodocentrodomundo.com.br/wp-content/uploads/2026/12/imagem_2026-12-12_112824494-1200x900.png",
-        "fonte": "Dcm",
-        "data": "2026-12-12"
-      },
-      {
-        "id": "21c6c3b08c1e23dc9754d6cbeabb012f",
-        "titulo": "Contratações de shows com dinheiro público podem envolver muito mais do que o cachê pago aos artistas",
-        "resumo": "No Instagram, o canal Spotniks informa que 'Em alguns casos', recursos passam por 'mecanismos' que dificultam a fiscalização",
-        "link": "https://www.jb.com.br/fotos-e-videos/2026/12/1061828-contratacoes-de-shows-com-dinheiro-publico-podem-envolver-muito-mais-do-que-o-cache-pago-aos-artistas.html",
-        "imagem": "https://midias.jb.com.br/_midias/jpg/2022/11/22/valdemar-705524.jpg",
-        "fonte": "Jornal Do Brasil",
+        "id": "6e2ea27a3150cd9031893d8e67f5f818",
+        "titulo": "Ariana Grande mostra bastidores da turnê e a briga por looks de grife para os bailarinos",
+        "resumo": "Ariana Grande abriu os bastidores da The Eternal Sunshine Tour em um documentário lançado na sexta-feira (11.12) pelo Peacock, nos Estados Unidos. Chamado The Eternal Sunshine Diaries: The Making of the Tour, o filme…",
+        "link": "https://vogue.globo.com/celebridades/noticia/2026/12/ariana-grande-mostra-bastidores-da-turne-e-a-briga-por-looks-de-grife-para-os-bailarinos.ghtml",
+        "imagem": "https://s2-vogue.glbimg.com/126cjQkuD2Z_OvmTS84UBPRf65I=/i.s3.glbimg.com/v1/AUTH_5dfbcf92c1a84b20a5da5024d398ff2f/internal_photos/bs/2026/c/t/JBiBEfQjePlWBPNdJ1yQ/whatsapp-image-2026-12-01-at-15.49.04.jpeg",
+        "fonte": "Vogue",
         "data": "2026-12-12"
       }
     ]
