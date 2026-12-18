@@ -1,7 +1,52 @@
 {
-  "atualizadoEm": "2026-12-18T13:22:20.020Z",
+  "atualizadoEm": "2026-12-18T22:26:03.188Z",
   "categorias": {
     "tecnologia": [
+      {
+        "id": "1e1e1a40c742e12df77ae8da3e32f993",
+        "titulo": "Tecnologia, bolhas e a IA",
+        "resumo": "Matéria exclusiva para assinantes. Para ter acesso completo, acesse o link da matéria e faça o seu cadastro.",
+        "link": "https://valor.globo.com/opiniao/coluna/tecnologia-bolhas-e-a-ia.ghtml",
+        "imagem": "https://s2-valor.glbimg.com/wPEfJHzARwOq55yMXbkIG7bUfFs=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/h/i/iBG6SvR8ywDSo6dWhjqA/18opin-200-col-op3-a23-img01.jpg",
+        "fonte": "Valor Globo",
+        "data": "2026-12-18"
+      },
+      {
+        "id": "b5fcaefd812e8833442bf706ce7d1f52",
+        "titulo": "Diretor de tecnologia da Ambiq Micro vende US$ 284.628 em ações",
+        "resumo": "Diretor de tecnologia da Ambiq Micro vende US$ 284.628 em ações",
+        "link": "https://br.investing.com/news/insider-trading-news/diretor-de-tecnologia-da-ambiq-micro-vende-us-284628-em-acoes-93CH-2157264",
+        "imagem": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
+        "fonte": "Investing Brasil",
+        "data": "2026-12-18"
+      },
+      {
+        "id": "a4c36756bfb0ad8d8e4a42ee33c2f727",
+        "titulo": "Ações da Kuaishou Tecnologia caem após multa regulatória na China",
+        "resumo": "",
+        "link": "https://br.investing.com/news/stock-market-news/acoes-da-kuaishou-tecnologia-caem-apos-multa-regulatoria-na-china-93CH-2157249",
+        "imagem": "https://content-media.investing.com/news/LYNXMPEB2N09U_M.jpg",
+        "fonte": "Investing Brasil",
+        "data": "2026-12-18"
+      },
+      {
+        "id": "4ee07e0e0ebed48bdbc9b1e7c0016c78",
+        "titulo": "Galaxy S26 vs Galaxy S26 FE: 4 motivos para comprar o celular mais barato",
+        "resumo": "O Galaxy S26 e o Galaxy S26 FE são as duas portas de entrada da linha Galaxy S26, da Samsung, mas ocupam posições diferentes no catálogo. Enquanto o primeiro é a versão compacta da família topo de linha lançada em…",
+        "link": "https://www.techtudo.com.br/listas/2026/12/galaxy-s26-vs-galaxy-s26-fe-4-motivos-para-comprar-o-celular-mais-barato-edmobile.ghtml",
+        "imagem": "https://s2-techtudo.glbimg.com/d7Z4zMO-0BcjsmaOgyHkHqHuvz4=/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/a/J/JzgpbMTBa0OUG6elfhZg/comparativo-18-.png",
+        "fonte": "Techtudo",
+        "data": "2026-12-18"
+      },
+      {
+        "id": "9535ad1440f926d6f61d33a35402f764",
+        "titulo": "OpenAI lança ChatGPT para Apple Watch",
+        "resumo": "Usuários podem acessar o agente Dot pela tela do relógio",
+        "link": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/openai-lanca-chatgpt-para-apple-watch/",
+        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/18004100/byfotos-01a27601-70b6-726f-9f77-591f81c5a499-2.jpg",
+        "fonte": "Jornal De Brasília",
+        "data": "2026-12-18"
+      },
       {
         "id": "c65e13cc72baed8fb61af3010d935dd6",
         "titulo": "Motta convoca para esta sexta-feira sessão para votar marco regulatório da inteligência artificial",
@@ -19,246 +64,201 @@
         "imagem": "https://www.mobiletime.com.br/wp-content/uploads/2025/12/pilot-justica2RDZ.jpg",
         "fonte": "Mobile Time",
         "data": "2026-12-17"
-      },
-      {
-        "id": "2747b8595bac7b95bc0311d028be22f0",
-        "titulo": "Apple e Micron fecham acordo de US$ 8,5 bilhões para memórias nos EUA",
-        "resumo": "A Apple e a Micron anunciaram, em 16 de dezembro de 2026, um acordo de US$ 8,5 bilhões para a produção de memórias nos Estados Unidos. Os chips serão fabricados na fábrica da Micron em Manassas, na Virgínia, e vão…",
-        "link": "https://www.mixvale.com.br/2026/12/17/apple-e-micron-fecham-acordo-de-us-85-bilhoes-para-memorias-nos-eua/",
-        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/11/mixvale-imagem-padrao-1200x675-1.jpg",
-        "fonte": "Mix Vale",
-        "data": "2026-12-17"
-      },
-      {
-        "id": "40b024a1f357ee954443076a422bfc6e",
-        "titulo": "Conheça o Tech a Tech, novo programa sobre os bastidores da tecnologia",
-        "resumo": "Você não precisa saber tudo sobre tecnologia. Mas já imaginou sentar à mesa com quem está criando as inovações que fazem parte da sua vida? É com essa proposta que o Canaltech lança o Tech a Tech , seu novo programa…",
-        "link": "https://canaltech.com.br/canaltech/conheca-o-tech-a-tech-novo-programa-sobre-os-bastidores-da-tecnologia/",
-        "imagem": "https://tl.ctcdn.com.br/5G9LNoMeREZpuTvdd6IkseZvv_4=/1200x675/smart/filters:format(webp):quality(85)/b692a161-6d10-4e87-97bf-bbf319cc7b71.webp",
-        "fonte": "Canaltech",
-        "data": "2026-12-17"
-      },
-      {
-        "id": "95daed0908e7506c96aef6302078d42e",
-        "titulo": "Celular fica mais de 30 dias na assistência técnica e o dono descobre que pode exigir um aparelho novo ou o dinheiro de volta com base na lei",
-        "resumo": "Deixar um produto para conserto e ver o prazo de entrega ser adiado várias vezes é uma situação comum. A lei limita esse tempo e garante alternativas ao consumidor quando a assistência técnica não resolve o problema.…",
-        "link": "https://oantagonista.com.br/ladooa/entretenimento/celular-fica-mais-de-30-dias-na-assistencia-tecnica-e-o-dono-descobre-que-pode-exigir-um-aparelho-novo-ou-o-dinheiro-de-volta-com-base-na-lei/",
-        "imagem": "https://cdn.oantagonista.com/uploads/2026/12/oa17-18-33-0.jpg",
-        "fonte": "O Antagonista",
-        "data": "2026-12-17"
-      },
-      {
-        "id": "11a18bb1c7a7c596ecd1109df986a092",
-        "titulo": "Google lança Gemini Titanium, IA dedicada à cibersegurança e defesa contra hackers",
-        "resumo": "O Google lançou nesta quarta-feira (16) o Gemini Titanium , modelo de inteligência artificial (IA) especializado em cibersegurança, capaz de identificar vulnerabilidades em sistemas, sugerir correções e simular…",
-        "link": "https://canaltech.com.br/inteligencia-artificial/google-lanca-gemini-titanium-ia-dedicada-a-ciberseguranca-e-defesa-contra-hackers/",
-        "imagem": "https://tl.ctcdn.com.br/m0OHh6IfwUgE58WeTcR8SSSP7hM=/1200x675/smart/filters:format(webp):quality(85)/1b01f808-ac6a-495e-930b-ffb80bfd101e.png",
-        "fonte": "Canaltech",
-        "data": "2026-12-17"
-      },
-      {
-        "id": "cf075c2c51e2de606ff4bcac01e6bee1",
-        "titulo": "Google vai pagar US$ 1 bilhão por liberar o Gemini para crianças",
-        "resumo": "Acordo com a FTC obriga a empresa a criar uma busca sem IA voltada a menores de 13 anos e a apagar dados coletados sem aval dos pais",
-        "link": "https://tecnologia.ig.com.br/2026-12-17/google-pagar-1-bilhao-gemini-criancas-ftc.html",
-        "imagem": "https://i0.statig.com.br/bancodeimagens/dy/0j/mw/dy0jmwg193l5rfpc7tr5mxdzr.jpg",
-        "fonte": "Ig",
-        "data": "2026-12-17"
       }
     ],
     "filmes": [
       {
-        "id": "8bb1916afb822e40786909b5f05e6fb5",
-        "titulo": "Vingadores: Doutor Destino | Público difere da crítica e filme estreia com aprovação alta no Rotten Tomatoes; veja",
-        "resumo": "Vingadores: Doutor Destino | Público difere da crítica e filme estreia com aprovação alta no Rotten Tomatoes; veja",
-        "link": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-publico-difere-da-critica-filme-estreia-com-aprovacao-alta-rotten-tomatoes",
-        "imagem": "https://cdn.ome.lt/EbQMw2sVCvbDUIqrrC3aO9Citkc=/970x0/smart/filters:format(webp)/extras/conteudos/every-team-well-see-in-avengers.webp",
-        "fonte": "Omelete",
+        "id": "b1b2042e2bf7a4633d0cbd30a644adbe",
+        "titulo": "Filme live-action de Attack on Titan está em produção pela Warner Bros.",
+        "resumo": "",
+        "link": "https://br.ign.com/attack-on-titan/158650/filme-live-action-de-attack-on-titan-esta-em-producao-pela-warner-bros",
+        "imagem": "https://sm.ign.com/ign_br/news/a/attack-on-/attack-on-titan-live-action-movie-in-the-works-for-warner-br_m947.jpg",
+        "fonte": "Ign Brasile",
         "data": "2026-12-18"
       },
       {
-        "id": "0ace7d5e2d0a528379edd5c2d35f7fbe",
-        "titulo": "'Attack on Titan' ganhará filme live-action dirigido por J.A. Bayona, de 'Jurassic World'; diz site",
-        "resumo": "Adaptação da Warner Bros. será baseada no mangá japonês de Hajime Isayama. Roteiro, inicialmente escrito por Jane Goldman, passa por uma nova versão assinada por Justin Kuritzkes, de 'Rivais'",
-        "link": "https://www.folhape.com.br/cultura/attack-on-titan-ganhara-filme-live-action-dirigido-por-ja-bayona/530509/",
-        "imagem": "https://cdn.folhape.com.br/img/c/800/600/dn_arquivo/2026/02/1771953345.jpg",
-        "fonte": "Folha De Pernambuco",
+        "id": "44b5e6adf0e0c1e2c75c5cb60b23dbde",
+        "titulo": "Filme viciante está esquecido na Netflix e merece sua sexta (18/12)",
+        "resumo": "A sexta-feira, 18, chega como uma oportunidade para desacelerar da correria da semana e mergulhar em uma história capaz de prender a atenção do começo ao fim. Para quem gosta de suspense político, tensão e tramas que…",
+        "link": "https://atarde.com.br/cineinsite/filme-viciante-esta-esquecido-na-netflix-e-merece-sua-sexta-1812-1412650",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/filme-viciante-esta-esquecido-na-netflix-e-merece-0141265000202612141738.jpg?xid=7491415",
+        "fonte": "A Tarde",
         "data": "2026-12-18"
       },
       {
-        "id": "800a7a61ed5098135fcaef2381e65569",
-        "titulo": "Selton Mello volta à direção após dez anos com filme sobre a morte dos pais",
-        "resumo": "Selton Mello, 53, voltará à direção de cinema após quase dez anos com um filme inspirado na própria história. O ator vai dirigir, escrever e protagonizar\" El Tiempo de las Cosas\" (O Tempo das Coisas, em tradução…",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/voceviu/2026/12/selton-mello-volta-a-direcao-apos-dez-anos-com-filme-sobre-a-morte-dos-pais.shtml",
-        "imagem": "https://f.i.uol.com.br/fotografia/2026/12/17/17975465256b24621d76f89_1797546525_3x2_md.jpg",
-        "fonte": "Folha",
-        "data": "2026-12-17"
+        "id": "829bd35a6d09a0023036d71d1d6053ff",
+        "titulo": "Daniel Rangel surge em primeira foto como pai do filho de Cássia Eller em filme sobre a vida da cantora",
+        "resumo": "Aí está Daniel Rangel caracterizado como o músico Tavinho Fialho em “Cássia — O filme”. Trata-se do pai do filho de Cássia Eller (Luisa Arraes). O ator também poderá ser visto no ano que vem em “Elas que lutem”,…",
+        "link": "https://oglobo.globo.com/play/noticia/2026/12/18/daniel-rangel-surge-em-primeira-foto-como-pai-do-filho-de-cassia-eller-em-filme-sobre-a-vida-da-cantora.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/UxM_WlKY_i8xvEa2KUirjeA03-Y=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/F/Y/4R1sNbTNKBkqqf9fbAiw/daniel-rangel-como-tavinho-em-cassia-o-filme-foto-de-mariana-vianna.jpeg",
+        "fonte": "O Globo",
+        "data": "2026-12-18"
       },
       {
-        "id": "e51b5c20c8cd61e76bf2c6f8e7a8495b",
-        "titulo": "Cameron Monaghan é o jovem Harry Bosch no trailer DUBLADO da pré-sequência de ‘Bosch’; Confira!",
-        "resumo": "O MGM+ divulgou o trailer dublado de ‘Bosch: A Origem‘, pré-sequência que explora a história de origem do lendário detetive Harry Bosch, criado por Michael Connelly. A produção é estrelada por Cameron Monaghan…",
-        "link": "https://cinepop.com.br/cameron-monaghan-e-o-jovem-harry-bosch-no-trailer-dublado-da-pre-sequencia-de-bosch-confira-779917/",
-        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/12/Bosch-Start-of-Watch-102726-3-fc327884ae1f43b0a3e854973cae00db.jpg",
-        "fonte": "Cinepop",
-        "data": "2026-12-17"
+        "id": "6204f88940d858445396279a873d723f",
+        "titulo": "5 filmes para refletir sobre a vida neste fim de ano",
+        "resumo": "Com a chegada do final do ano, é comum revisitar memórias, avaliar as escolhas feitas ao longo dos últimos meses e pensar nos planos para o próximo ciclo",
+        "link": "https://jornaldebrasilia.com.br/entretenimento/tvstreaming/5-filmes-para-refletir-sobre-a-vida-neste-fim-de-ano/",
+        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/18055508/a-pior-pessoa-do-mundo.jpg",
+        "fonte": "Jornal De Brasília",
+        "data": "2026-12-18"
       },
       {
-        "id": "2ab7a545dbf868fe98199441478eaffe",
-        "titulo": "O Espetáculo Vai Começar: série sul-coreana estreia em partes na Netflix em dezembro. Veja o trailer",
-        "resumo": "Produção ambientada entre as décadas de 1960 e 1980 acompanha personagens de origem humilde que enfrentam rivalidades para conquistar espaço no mundo da música O post O Espetáculo Vai Começar: série sul-coreana…",
-        "link": "https://www.folhabv.com.br/cotidiano/o-espetaculo-vai-comecar-serie-sul-coreana-estreia-em-partes-na-netflix-em-dezembro-veja-o-trailer/",
-        "imagem": "https://uploads.folhabv.com.br/2026/12/x0ug7rceuu0.jpg",
-        "fonte": "Folha Bv",
-        "data": "2026-12-17"
+        "id": "6f71ab98814948ec9e4038c892110255",
+        "titulo": "De 1923 a Vini Jr.: a lição de Camisas Negras nos cinemas",
+        "resumo": "Com Juan Paiva, Sérgio Malheiros e Bruno Mazzeo no elenco e com participação dos jornalistas Paulo César Vasconcellos e Lédio Carmona, o filme de 96 minutos revisita a coragem do Vasco de enfrentar a elite do futebol…",
+        "link": "https://www.correiobraziliense.com.br/opiniao/2026/12/7556010-de-1923-a-vini-jr-a-licao-de-camisas-negras-nos-cinemas.html",
+        "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/17/divulgacao-68453440.jpg",
+        "fonte": "Correio Braziliense",
+        "data": "2026-12-18"
       },
       {
-        "id": "7894d3c648e6c682b4e9c109392eb83c",
-        "titulo": "Diretor de Tropa de Elite volta ao cinema brasileiro com filme do Flamengo",
-        "resumo": "José Padilha retorna após 16 anos com longa de ficção sobre história do clube; roteiro, ambientado no Rio de Janeiro, no fim dos anos 60, é de Antonio Tabet",
-        "link": "https://www.cnnbrasil.com.br/pop/cinema/diretor-de-tropa-de-elite-volta-ao-cinema-brasileiro-com-filme-do-flamengo/",
-        "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/filme-flamnengo.png?w=1200&h=1200&crop=1",
-        "fonte": "Cnn Brasil",
-        "data": "2026-12-17"
+        "id": "a6fcc14c8d8f7953c221478113c66204",
+        "titulo": "Selton Mello transforma luto pelos pais em novo filme internacional",
+        "resumo": "Gravado na Argentina, longa com María Alché transforma dor em poesia visual; projeto celebra a memória dos pais e marca fase íntima na carreira",
+        "link": "https://www.em.com.br/cultura/2026/12/7556525-selton-mello-transforma-luto-pelos-pais-em-novo-filme-internacional.html",
+        "imagem": "https://midias.em.com.br/_midias/jpg/2026/12/18/7556525-3d77e653663a4cb7aab3d63f63477a4a-68460280.jpg",
+        "fonte": "Jornal Estado De Minas",
+        "data": "2026-12-18"
       },
       {
-        "id": "71a82a5a4f6e04ba87b02bf1ca2d0e96",
-        "titulo": "Outlast | Game de terror ganhará filme na NEON, de Longlegs",
-        "resumo": "Outlast | Game de terror ganhará filme na NEON, de Longlegs",
-        "link": "https://www.omelete.com.br/games/outlast-game-de-terror-ganhara-filme-na-neon-de-longlegs",
-        "imagem": "https://cdn.ome.lt/X5IutEHVBraTTI2hfOQwDjJfQKc=/970x0/smart/filters:format(webp)/extras/conteudos/0589782ef8123d4dd4f311e446ba7147.webp",
-        "fonte": "Omelete",
-        "data": "2026-12-17"
+        "id": "04bd61cc15c03e0af869110340819e78",
+        "titulo": "Pergunta da semana | O que a ausência no Oscar e no Globo de Ouro diz sobre o cinema brasileiro?",
+        "resumo": "Após dois anos de destaque no Globo de Ouro e no Oscar, não teremos filmes brasileiros na disputa por esses prêmios. “Feito Pipa”, de Allan Deberton, ficou fora da pré-seleção da categoria de melhor filme…",
+        "link": "https://oglobo.globo.com/cultura/noticia/2026/12/18/pergunta-da-semana-or-o-que-a-ausencia-no-oscar-e-no-globo-de-ouro-diz-sobre-o-cinema-brasileiro.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/HzdOAqyzZ_wz6mOeh2_us5R_Nz4=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/G/m/yUq0foRp2CyyKWfDJejg/feito-pipa.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-18"
       }
     ],
     "series": [
       {
-        "id": "4273bc98abbbfbc86bd90ddd3bef1563",
-        "titulo": "Ellen Pompeo vai atuar em série sobre Lorena Bobbitt, mulher que cortou o pênis do marido abusivo",
-        "resumo": "Ellen Pompeo vai atuar em série sobre Lorena Bobbitt, mulher que cortou o pênis do marido abusivo",
-        "link": "https://www.omelete.com.br/series-tv/ellen-pompeo-vai-atuar-lorena-bobbitt-mulher-cortou-penis-marido-abusivo",
-        "imagem": "https://cdn.ome.lt/8EA0R0kvWHDgTE_jhuS1v6sBl_8=/970x0/smart/filters:format(webp)/extras/conteudos/ellen-pompeo-meredith-grey-greys.webp",
-        "fonte": "Omelete",
+        "id": "46cd1a04240cc53ff8aa9f41656b9cc9",
+        "titulo": "10 mapas e aprimoramento de duas classes: Path of Exile 2 está preparando uma série de atualizações importantes para a versão 1.0",
+        "resumo": "Apesar da reclamação de alguns jogadores, a filosofia de organizar inventário manualmente segue firme A Grinding Gear Games compilou o feedback inicial da comunidade e anunciou um pacote de correções que será…",
+        "link": "https://br.ign.com/path-of-exile-2/158635/10-mapas-e-aprimoramento-de-duas-classes-path-of-exile-2-esta-preparando-uma-serie-de-atualizacoes-i",
+        "imagem": "https://sm.ign.com/ign_br/screenshot/default/imagem_yedd.jpg",
+        "fonte": "Ign Brasile",
         "data": "2026-12-18"
       },
       {
-        "id": "540d39057087dccada755a4524c3984e",
-        "titulo": "Por que HBO Max aposta nos filhos dos fãs de 'Harry Potter'",
-        "resumo": "Na Sua Tela: Por que a HBO Max aposta nos filhos dos fãs de 'Harry Potter'",
-        "link": "https://www.uol.com.br/splash/colunas/na-sua-tela/2026/12/17/hbo-max-harry-potter-nova-geracao-de-fas.htm",
-        "imagem": "https://imguol.com/c/splash/7a/2026/12/17/fa-de-harry-potter-na-ccxp26-hbo-max-aposta-na-estreia-da-nova-serie-no-natal-para-reunir-diferentes-geracoes-diante-da-tv-1797515231100_v2_300x225.jpg",
-        "fonte": "Uol",
+        "id": "b4204f889dbdf9bc245aba675f0ec36b",
+        "titulo": "O que se sabe sobre o novo livro de 'Gossip Girl': série vai voltar?",
+        "resumo": "Autora original anuncia obra inédita com retorno de Blair a Nova York após escândalo; saiba todos os detalhes sobre o lançamento",
+        "link": "https://www.em.com.br/cultura/2026/12/7556596-o-que-se-sabe-sobre-o-novo-livro-de-gossip-girl-serie-vai-voltar.html",
+        "imagem": "https://midias.em.com.br/_midias/jpg/2026/12/18/7556596-02425fac6d2644cfac6b9fffab58071d-68460758.jpg",
+        "fonte": "Jornal Estado De Minas",
         "data": "2026-12-18"
       },
       {
-        "id": "ae547e2f6820431ee2c9b5a7ab479310",
-        "titulo": "EBC lança edital de R$ 70 mi para séries infantis e culturais",
-        "resumo": "Chamada pública do Seleção TV Brasil 2027 foi anunciada em Salvador e prevê cotas para regiões e diversidade",
-        "link": "https://jornaldebrasilia.com.br/noticias/concursos-e-carreiras/ebc-lanca-edital-de-r-70-mi-para-series-infantis-e-culturais/",
-        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2025/03/24115655/EBC.jpg",
-        "fonte": "Jornal De Brasília",
-        "data": "2026-12-17"
-      },
-      {
-        "id": "0311ea3deaf0b243340b2144f903aaba",
-        "titulo": "Netflix compra direitos da Copa do Mundo de 2030 e 2034 em negociação bilionária",
-        "resumo": "Netflix compra direitos das Copas do Mundo de 2030 e 2034 em negociação bilionária",
-        "link": "https://noticiasdatv.uol.com.br/noticia/mercado/netflix-compra-direitos-da-copa-do-mundo-de-2030-e-2034-em-negociacao-bilionaria-161082",
-        "imagem": "https://noticiasdatv.uol.com.br/media/uploads/2026/12/padrao-espanha-copa.jpg",
-        "fonte": "Uol",
-        "data": "2026-12-17"
-      },
-      {
-        "id": "ac7940fe4a841f18246f608cbb85a4d0",
-        "titulo": "Fifa oficializa a venda da transmissão das Copas de 2030 e 2034 para a Netflix nos EUA",
-        "resumo": "Fifa oficializa a venda da transmissão das Copas de 2030 e 2034 para a Netflix nos EUA",
-        "link": "https://www.dgabc.com.br/Noticia/4375091/fifa-oficializa-a-venda-da-transmissao-das-copas-de-2030-e-2034-para-a-netflix-nos-eua",
-        "imagem": "https://www.dgabc.com.br/img/ImagemPadrao.jpg",
-        "fonte": "Diário Do Grande Abc",
-        "data": "2026-12-17"
-      },
-      {
-        "id": "98144215c32d7d1e5f9d39d7ebd724ce",
-        "titulo": "Ator que vive Jesus em 'The Chosen' revela por que não namora desde o início da série",
-        "resumo": "Dar vida a Jesus Cristo nas telas trouxe mudanças que vão muito além da carreira de Jonathan ...",
-        "link": "https://www.terra.com.br/vida-e-estilo/comportamento/ator-que-vive-jesus-em-the-chosen-revela-por-que-nao-namora-desde-o-inicio-da-serie,43cc10ad731394c179f027a23732b429pabou1iu.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/17/683501923-capa-bons-fluidos-2026-12-17t173012243.jpg",
+        "id": "92f778d235173bfdbd5dd92e1448f206",
+        "titulo": "Minha melhor amiga recomendou o novo dorama chinês da Netflix e não consigo parar de ver: 21 episódios de 40 minutos e elenco com Huang Xuan e Gina Jin",
+        "resumo": "Quem gosta de romances chineses com personagens adultos, conflitos emocionais e uma boa dose de ...",
+        "link": "https://www.terra.com.br/diversao/gente/minha-melhor-amiga-recomendou-o-novo-dorama-chines-da-netflix-e-nao-consigo-parar-de-ver-21-episodios-de-40-minutos-e-elenco-com-huang-xuan-e-gina-jin,5b6bb79464760b7c3f11ac7749f28dd9m2uvtlwj.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/18/737970243-1a87a2f6389ba235-1400x823-2.jpg",
         "fonte": "Terra",
-        "data": "2026-12-17"
-      },
-      {
-        "id": "ce2acf35d938f5b608d07ff276b3c53f",
-        "titulo": "Zodiac: Ming-Na Wen quer voltar ao MCU na série da Marvel",
-        "resumo": "Estrela de Agents of SHIELD admite saudade da Agente May, mas nega planos atuais O post Zodiac: Ming-Na Wen quer voltar ao MCU na série da Marvel apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/zodiac-ming-na-wen-quer-voltar-ao-mcu-na-serie-da-marvel/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261217-20261217-agents_of_shield_evil_coulson_sarge-scaled-1.webp",
-        "fonte": "O Vício",
-        "data": "2026-12-17"
-      }
-    ],
-    "shows": [
-      {
-        "id": "11c74209d21d242970775eaf01a8b2c9",
-        "titulo": "Metrô Bahia terá operação especial para shows deste final de semana",
-        "resumo": "Metrô Bahia estende horário até 0h30 na sexta (18) e sábado (19) para atender público de shows e eventos na Arena Acelen Fonte Nova, em Salvador.",
-        "link": "https://www.bahianoticias.com.br/noticia/324817-metro-bahia-tera-operacao-especial-para-shows-deste-final-de-semana",
-        "imagem": "https://www.bahianoticias.com.br/fotos/principal_noticias/324817/IMAGEM_NOTICIA_original.jpg",
-        "fonte": "Bahia Notícias",
         "data": "2026-12-18"
       },
       {
-        "id": "8904cf19344de390c48325a4b1c66f73",
-        "titulo": "Praça em Araucária recebe Festival Rock com Noel",
-        "resumo": "A Praça da Bíblia, em Araucária, recebe no fim de semana o 8º Festival Rock do Noel com shows e... O post Praça em Araucária recebe Festival Rock com Noel apareceu primeiro em Bem Paraná.",
-        "link": "https://www.bemparana.com.br/cultura/praca-em-araucaria-recebe-festival-rock-com-noel/",
-        "imagem": "https://www.bemparana.com.br/wp-content/uploads/2026/12/festival.jpg",
-        "fonte": "Bemparana Br",
+        "id": "ffc59f73ca36d357fd0100244beab6a5",
+        "titulo": "Netflix enfrenta nova polêmica religiosa com As Crônicas de Nárnia",
+        "resumo": "Novo 'As Crônicas de Nárnia' gera polêmica por escolha de Meryl Streep para papel",
+        "link": "https://tangerina.uol.com.br/filmes-series/netflix-enfrenta-nova-polemica-religiosa-com-as-cronicas-de-narnia/",
+        "imagem": "https://imguol.com/c/parceiros/37/2026/12/18/meryl-streep-em-narnia-o-sobrinho-do-mago-1797581610215_v2_300x300.jpg",
+        "fonte": "Uol",
         "data": "2026-12-18"
       },
       {
-        "id": "360f54fe5cdb68fb54021d62c6994ff0",
-        "titulo": "O Quebra-Nozes, óperas e grandes shows marcam programação de fim de ano da TV Cultura",
-        "resumo": "NDR Bigband com João Bosco e LenineFoto Presley TarginoA TV Cultura preparou uma programação especial para celebrar o Natal e a chegada de 2027, com atrações para toda a família, grandes encontros musicais,…",
-        "link": "https://www.ouniversodatv.com/2026/12/o-quebra-nozes-operas-e-grandes-shows.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiDA5qCduyKTVfR9GeW2IAH1sGFVbMqCiAAHjdz1DFO6HCnVZRdeczIIdOAnl0e4j88kCOXIgHKRS2GtgLBPozMgMv39s3176YMJkvMcZzWa_iYByFhcp0H-trrtWlwMpMz4UvbP0eKmLVOW2_RGJXmTBvW6n7mi8zWJS5Zc4cZjLlzbhUt2WFTM6SakEtg/s72-w640-h428-c/1dcb211b1ba6d2960eed5acc580813e1.jpeg",
+        "id": "89cfbe3142c33f9743fb95147838e653",
+        "titulo": "Rauls: preso, MC Negão Original integra série da Netflix sobre golpistas",
+        "resumo": "Funkeiro integra o elenco de Rauls e é investigado por suspeita de envolvimento em um esquema criminoso que teria movimentado R$ 100 milhões",
+        "link": "https://www.metropoles.com/entretenimento/rauls-preso-mc-negao-original-integra-serie-da-netflix-sobre-golpistas",
+        "imagem": "https://images.metroimg.com/2026/12/mc-negao.jpg",
+        "fonte": "Metropoles",
+        "data": "2026-12-18"
+      },
+      {
+        "id": "a2d641c429b559bd902aad4f9700bdd8",
+        "titulo": "HBO Max e HBO exibem desfecho da quarta temporada de A Idade Dourada neste domingo (20)",
+        "resumo": "O episódio final da quarta temporada da série original da HBO, A IDADE DOURADA, estreia neste domingo, 20 de dezembro, às 22h (horário de Brasília), na HBO Max e no canal HBO.Um desfecho decisivo para uma temporada…",
+        "link": "https://www.ouniversodatv.com/2026/12/hbo-max-e-hbo-exibem-desfecho-da-quarta.html",
+        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjmlLUbkA5kwIRPuZ7G-0h5Z0zGZHUaU63iFhiO89MeNIWzx_1rdnRh7QeqOr8EKdTR5LsBpMPijgMWzbQO7ioOxeHTnGHEX_6EAP2kr84gRQ_t-J8FirHKHtnko76647kq5UJY50hW9_z5EqK3QZYZpUBERDA-id3BUtRSt0TNg3m0lcduP0Of9-XokmfE/s72-w640-h426-c/cynthia-nixon-dennis-haysbert_1.jpg",
         "fonte": "O Universo Da Tv",
         "data": "2026-12-18"
       },
       {
-        "id": "32e1c630581225663a8a07df994f86df",
-        "titulo": "Após Balneário Camboriú e Vitória, show de Shakira em Fortaleza entra na mira do MP",
-        "resumo": "Após impasses envolvendo os shows de Shakira em Balneário Camboriú, em Santa Catarina, e na Grande Vitória, no Espírito Santo, a apresentação da cantora",
-        "link": "https://www.nsctotal.com.br/entretenimento/apos-balneario-camboriu-e-vitoria-show-de-shakira-em-fortaleza-entra-na-mira-do-mp",
-        "imagem": "https://img.nsctotal.com.br/wp-content/uploads/2026/12/Shakira-2.jpg",
-        "fonte": "Nsc Total",
+        "id": "2d7973e5879e201ed7094f16ecb9e2a8",
+        "titulo": "NBA movimenta programação esportiva do Prime Video com sete partidas entre 17 e 23 de dezembro",
+        "resumo": "Foto: ReproduçãoO Prime Video prepara uma semana de grandes confrontos da NBA, com sete partidas entre os dias 17 e 23 de dezembro. A programação começa nesta quinta-feira (17), com Atlanta Hawks x Denver Nuggets, às…",
+        "link": "https://www.ouniversodatv.com/2026/12/nba-movimenta-programacao-esportiva-do.html",
+        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiaBaSN72RSxHYSZxnyo1ExAP_r_0b24qQKs5FJfqs-8SwCbqc9R0HEav9gA9okLKLIzkDcy88I_LwoUDj79ftORLPP8iJdhdCLiMhnXA7sNobzu3ZFEBgH3c5a21vI3JDQrOONtIHosgabTOAqcpBBYAz9XuujzvjoqA27uEZ5hv-QzRQRcV1kKx4Y5zwW/s72-w640-h336-c/primevideo-seo-logo%202023.png",
+        "fonte": "O Universo Da Tv",
+        "data": "2026-12-18"
+      }
+    ],
+    "shows": [
+      {
+        "id": "91b1028addc30f76ec82b17e0c5f01aa",
+        "titulo": "Lançamento das mascotes do Ano da Cabra para Gala do Festival da Primavera do CMG",
+        "resumo": "O Grupo de Mídia da China (CMG) divulgou na quinta-feira (17) as imagems das mascotes da Gala do Festival da Primavera de 2027.",
+        "link": "https://www.brasil247.com/china/lancamento-das-mascotes-do-ano-da-cabra-para-gala-do-festival-da-primavera-do-cmg/",
+        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/1797510462283_297.jpg",
+        "fonte": "Brasil 247",
         "data": "2026-12-18"
       },
       {
-        "id": "6ab2d02fe371be5da72e61c9656f27ff",
-        "titulo": "Roberto Carlos adia show de amanhã em SP e remarca para 22 de dezembro",
-        "resumo": "Resfriado, Roberto Carlos adia show de amanhã em São Paulo e remarca para o dia 22",
-        "link": "https://www.uol.com.br/splash/noticias/2026/12/17/resfriado-roberto-carlos-adia-show-em-sp-para-22-de-dezembro.ghtm",
-        "imagem": "https://imguol.com/c/entretenimento/f4/2026/12/17/roberto-carlos-adia-show-por-resfriado-1797547537645_v2_900x506.jpg",
-        "fonte": "Uol",
-        "data": "2026-12-17"
+        "id": "8970fc5d4c4cd68b5b170d14dc6022f6",
+        "titulo": "CMG lança tema e logotipo oficiais da Gala do Festival da Primavera de 2027",
+        "resumo": "O Grupo de Mídia da China (CMG, na sigla em inglês) lançou nesta quinta-feira (17) o tema e o logotipo oficiais da Gala do Festival da Primavera de 2027.",
+        "link": "https://www.brasil247.com/china/cmg-lanca-tema-e-logotipo-oficiais-da-gala-do-festival-da-primavera-de-2027/",
+        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/1797478376493_988.jpg",
+        "fonte": "Brasil 247",
+        "data": "2026-12-18"
       },
       {
-        "id": "a7a6992a701cb1ebe2d04ac7e90b12b9",
-        "titulo": "Agenda cultural em Belém tem show do Senta Peia, Barca Reggae Vibes e tributo ao Clube da Esquina; veja atrações",
-        "resumo": "Atrações da agenda cultural do g1 Pará Divulgação Apresentações musicais de diversos ritmos, espetáculos de dança e passeios ao ar livre movimentam a agenda cultural de Belém nos próximos dias. A programação conta…",
-        "link": "https://g1.globo.com/pa/para/noticia/2026/12/17/agenda-cultural-em-belem-tem-show-do-senta-peia-barca-reggae-vibes-e-tributo-ao-clube-da-esquina-veja-atracoes.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/EVtpXaIs3poxah2nXi_mioBz260=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/R/g/eQB86bS92swOUeApLAAg/1797549185164842.jpg",
+        "id": "9284e50e3c587bee4144a62b309eb554",
+        "titulo": "Aniversário de Laranjal do Jari, festival de samba e mais: veja o que fazer no fim de semana no AP",
+        "resumo": "Aniversário de Laranjal do Jari, festival de samba enredo e mais: veja o que fazer no fim de semana no AP Reprodução/Israel Cardoso/João Pedro Maciel/Acervo Coletivo AP Quadrinhos O terceiro fim de semana de dezembro…",
+        "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/18/aniversario-de-laranjal-do-jari-festival-de-samba-e-mais-veja-o-que-fazer-no-fim-de-semana-no-ap.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/ZFpI3MIuu2nivlG8Y5CIijTfqlw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/F/2/ibJNomQSSBuNUfneATKA/copia-de-aleixo-g1-7-.png",
         "fonte": "G1 - O Portal",
-        "data": "2026-12-17"
+        "data": "2026-12-18"
       },
       {
-        "id": "56f0778ed7b7a1f3dd2bf64ee98fbbc8",
-        "titulo": "Réveillon da Paulista terá shows de Joelma, Alcione, Péricles e Jão",
-        "resumo": "O Réveillon da Avenida Paulista, em São Paulo, terá 14 horas de shows gratuitos e 16 minutos de queima de fogos silenciosos. A festa terá início às 7h da manhã do dia 31 de dezembro, com a apresentação da dupla de…",
-        "link": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-da-paulista-tera-shows-de-joelma-alcione-pericles-e-jao",
-        "imagem": "https://imagens.ebc.com.br/lGxobwrSqs4pbVi2VTs9mTl195I=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/reveillon_avenida_paulista_brasilculturacombr.jpg?itok=AwyYX3AE",
-        "fonte": "Agenciabrasil Ebc Br",
-        "data": "2026-12-17"
+        "id": "28bd589538449c71fcaeb518a121ee56",
+        "titulo": "TCE cobra explicações de Balneário Camboriú sobre cancelamento de show de Shakira em praia no Réveillon",
+        "resumo": "Empresas anunciam saída de show com Shakira a duas semanas do Réveillon O Tribunal de Contas do Estado de Santa Catarina (TCE-SC) pediu informações à prefeitura de Balneário Camboriú (SC), na quinta-feira (17), sobre…",
+        "link": "https://g1.globo.com/sc/santa-catarina/noticia/2026/12/18/tce-explicacoes-balneario-camboriu-cancelamento-show-shakira-praia-reveillon.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/OcC_2t6xQaxEQ2A4C8d4_cBgCJ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/Z/f/IMe1hNQBKdU6eERMjb9A/shakira-praia-central-balneario-camboriu.jpg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-18"
+      },
+      {
+        "id": "cc127039638fd4a97656b272a980cdb2",
+        "titulo": "Show sertanejo, Papai Noel de helicóptero e festival de rua: veja o que fazer em Ribeirão neste fim de semana",
+        "resumo": "Programação entre sábado (19) e domingo (20) reúne apresentações musicais, feira de artesanato, atrações gratuitas e atividades para toda a família em Ribeirão O post Show sertanejo, Papai Noel de helicóptero e…",
+        "link": "https://www.acidadeon.com/ribeiraopreto/lazer-e-cultura/show-sertanejo-papai-noel-de-helicoptero-e-festival-de-rua-veja-o-que-fazer-em-ribeirao-neste-fim-de-semana/",
+        "imagem": "https://www.acidadeon.com/ribeiraopreto/wp-content/uploads/sites/3/2026/12/agenda-cultural-4-1.jpg",
+        "fonte": "Acidade On",
+        "data": "2026-12-18"
+      },
+      {
+        "id": "0d1d9380c4ed0e49b623c9f15581c2bb",
+        "titulo": "Show de Almério e Martins, festa com Dorgival Dantas, Baile do Menino Deus, Sinfonia de Natal com Maestro Forró e mais: veja agenda cultural",
+        "resumo": "Baile do Menino Deus, show de Dorgival Dantas e encontro de Almério e Martins são atrações da agenda cultural do Grande Recife Arte/g1 No fim de semana que antecede o Natal, o Grande Recife tem várias opções de…",
+        "link": "https://g1.globo.com/pe/pernambuco/o-que-fazer-no-recife/noticia/2026/12/18/show-de-almerio-e-martins-festa-com-dorgival-dantas-baile-do-menino-deus-sinfonia-de-natal-com-maestro-forro-e-mais-veja-agenda-cultural.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/f_QSTab8hzGwwMz8dBUv4vMb-W0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/X/G/JTS6m0QtKWpC8VdgJhHw/agenda-cultural.jpg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-18"
+      },
+      {
+        "id": "e91454f46eb750f72366e2a596942bbc",
+        "titulo": "Fim de semana tem Dilsinho, shows de rock e Xuxa no Maracanã; confira",
+        "resumo": "Programação também conta com eventos gratuitos, como apresentações e mostras culturais",
+        "link": "https://odia.ig.com.br/diversao/show-e-lazer/2026/12/7332290-fim-de-semana-tem-dilsinho-shows-de-rock-e-xuxa-no-maracana-confira.html",
+        "imagem": "https://odia.ig.com.br/_midias/jpg/2026/12/16/1200x1920/1_captura_de_tela_2026_12_16_170504-39859554.jpg",
+        "fonte": "Odia Ig Br",
+        "data": "2026-12-18"
       }
     ]
   }
