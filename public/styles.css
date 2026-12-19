@@ -61,7 +61,7 @@ header{
 
 .logo-text .tv{ color:var(--yellow); }
 
-.navlinks{ display:flex; gap:32px; font-size:0.92rem; color:var(--text-dim); }
+.navlinks{ display:flex; gap:22px; font-size:0.9rem; color:var(--text-dim); white-space:nowrap; }
 .navlinks a:hover{color:var(--text);}
 
 .live-badge{
@@ -77,7 +77,15 @@ header{
   50%{opacity:0.4;}
 }
 
-@media (max-width:820px){ .navlinks{display:none;} }
+/* menu com muitos itens: rola para o lado em vez de sumir */
+@media (max-width:1100px){
+  .nav{ flex-wrap:wrap; row-gap:12px; }
+  .navlinks{ order:3; width:100%; overflow-x:auto; gap:18px; padding-bottom:4px; scrollbar-width:none; }
+  .navlinks::-webkit-scrollbar{ display:none; }
+}
+
+/* o cabeçalho fica preso no topo: ao pular para uma seção, ela não fica escondida atrás dele */
+section[id]{ scroll-margin-top:130px; }
 
 /* ---------- TICKER ---------- */
 
@@ -132,6 +140,20 @@ header{
 .hero-sub{ color:var(--text-dim); font-size:1.05rem; max-width:480px; margin-top:20px; line-height:1.6; }
 
 .hero-ctas{ display:flex; gap:14px; margin-top:32px; flex-wrap:wrap; }
+
+/* atalhos dos assuntos no topo da página */
+.hero-atalhos{ display:flex; flex-wrap:wrap; gap:8px; margin-top:22px; }
+.atalho{
+  font-family:'JetBrains Mono', monospace; font-size:0.75rem; letter-spacing:1px; text-transform:uppercase;
+  padding:7px 14px; border-radius:999px; border:1px solid var(--line); color:var(--text-dim);
+  transition:color 0.15s ease, border-color 0.15s ease;
+}
+.atalho:hover{ color:var(--text); }
+.atalho[data-cat="games"]:hover{ border-color:var(--yellow); }
+.atalho[data-cat="filmes"]:hover{ border-color:var(--magenta); }
+.atalho[data-cat="series"]:hover{ border-color:var(--violet); }
+.atalho[data-cat="shows"]:hover{ border-color:var(--yellow); }
+.atalho[data-cat="tecnologia"]:hover{ border-color:var(--cyan); }
 
 .btn{
   font-family:'Space Grotesk', sans-serif; font-weight:600; font-size:0.92rem;

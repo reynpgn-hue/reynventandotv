@@ -2,8 +2,10 @@
 // noticias-extra.js — seção "Além dos games"
 //
 // Lê data/noticias-extra.json (gerado pelo robô
-// ingest/fetch-newsdata.js) e monta as abas de tecnologia,
-// filmes, séries e TV, shows e música.
+// ingest/fetch-newsdata.js) e preenche, todos de uma vez na
+// página inicial, os blocos de filmes, séries e TV, música e
+// shows e tecnologia (cada um com seu endereço: #filmes,
+// #series, #musica, #tecnologia).
 // Não precisa mexer neste arquivo pra trocar notícias.
 // ---------------------------------------------------------
 
@@ -12,9 +14,6 @@
 
   const SCRIPT_URL = document.currentScript && document.currentScript.src;
   const section = document.getElementById('noticias-extra');
-  const tabsBox = document.getElementById('nx-tabs');
-  const grid = document.getElementById('nx-grid');
-  const atualizado = document.getElementById('nx-atualizado');
 
   // Avisos de diagnóstico: só aparecem no seu computador (Live Server)
   // ou com ?debug no endereço. O visitante do site nunca vê.
@@ -48,9 +47,8 @@
     bar.appendChild(linha);
   }
 
-  if (!section || !tabsBox || !grid) {
-    avisoLocal('o bloco com id="noticias-extra" não está neste index.html. '
-      + 'Cole o conteúdo de bloco-noticias-extra.html e salve com Ctrl + S.');
+  if (!section) {
+    avisoLocal('o bloco com id="noticias-extra" não está neste index.html.');
     return;
   }
 
@@ -58,17 +56,15 @@
     ? new URL('data/noticias-extra.json', SCRIPT_URL).href
     : 'data/noticias-extra.json';
 
-  const ABAS = [
-    { id: 'tecnologia', rotulo: 'Tecnologia', glifo: 'TECH' },
-    { id: 'filmes', rotulo: 'Filmes', glifo: 'CINE' },
-    { id: 'series', rotulo: 'Séries e TV', glifo: 'TV' },
-    { id: 'shows', rotulo: 'Shows e música', glifo: 'SHOW' },
+  // chave = nome da categoria no JSON; bloco = id do bloco no index.html
+  const CATEGORIAS = [
+    { chave: 'filmes', bloco: 'filmes', glifo: 'CINE' },
+    { chave: 'series', bloco: 'series', glifo: 'TV' },
+    { chave: 'shows', bloco: 'musica', glifo: 'SHOW' },
+    { chave: 'tecnologia', bloco: 'tecnologia', glifo: 'TECH' },
   ];
-  const POR_ABA = 7;  // 1 notícia em faixa + 6 cards
-
-  let abasAtivas = [];   // abas que têm notícia pra mostrar
-  let dadosPorAba = {};
-  let atual = null;
+  const INICIAL = 4;   // cards que aparecem de cara em cada assunto
+  const MAXIMO = 8;    // cards depois de clicar em "Ver mais"
 
   // ---------- dados ----------
 
@@ -81,7 +77,7 @@
       .filter(n => n && typeof n.titulo === 'string' && n.titulo.trim() !== '')
       .filter(n => IS_LOCAL || !n.exemplo)   // exemplos só aparecem no seu computador
       .filter(linkValido)
-      .slice(0, POR_ABA);
+      .slice(0, MAXIMO);
   }
 
   function formatarData(iso) {
@@ -100,8 +96,8 @@
     return e;
   }
 
-  function montarCard(n, aba, lead) {
-    const a = criar('a', 'nx-card' + (lead ? ' nx-lead' : ''));
+  function montarCard(n, cat) {
+    const a = criar('a', 'nx-card');
     a.href = n.link;
     if (n.link !== '#') {
       a.target = '_blank';
@@ -109,11 +105,11 @@
     }
 
     const thumb = criar('div', 'nx-thumb');
-    thumb.dataset.cat = aba.id;
+    thumb.dataset.cat = cat.chave;
 
     const mostrarGlifo = () => {
       if (thumb.querySelector('.nx-glifo')) return;
-      thumb.appendChild(criar('span', 'nx-glifo', aba.glifo));
+      thumb.appendChild(criar('span', 'nx-glifo', cat.glifo));
     };
 
     if (n.imagem && /^https?:\/\//i.test(n.imagem)) {
@@ -135,53 +131,39 @@
     meta.appendChild(criar('span', 'nx-fonte', n.fonte || 'Fonte'));
     meta.appendChild(criar('span', 'nx-data', formatarData(n.data)));
     corpo.appendChild(meta);
-    corpo.appendChild(criar('h3', 'nx-titulo', n.titulo));
+    corpo.appendChild(criar('h4', 'nx-titulo', n.titulo));
     if (n.resumo) corpo.appendChild(criar('p', 'nx-resumo', n.resumo));
     a.appendChild(corpo);
     return a;
   }
 
-  function mostrarAba(id, animar) {
-    atual = id;
-    const aba = ABAS.find(x => x.id === id);
+  function preencherBloco(cat, lista) {
+    const bloco = document.getElementById(cat.bloco);
+    if (!bloco) return false;
+    const grid = bloco.querySelector('.nx-grid');
+    const mais = bloco.querySelector('.nx-mais');
 
-    tabsBox.querySelectorAll('.nx-tab').forEach(btn => {
-      const ativo = btn.dataset.aba === id;
-      btn.setAttribute('aria-selected', String(ativo));
-      btn.tabIndex = ativo ? 0 : -1;
-    });
-    grid.setAttribute('aria-labelledby', 'nx-tab-' + id);
-
-    grid.replaceChildren(...dadosPorAba[id].map((n, i) => montarCard(n, aba, i === 0 && dadosPorAba[id].length >= 3)));
-
-    if (animar) {
-      grid.classList.remove('is-trocando');
-      void grid.offsetWidth;
-      grid.classList.add('is-trocando');
+    if (lista.length === 0) {
+      bloco.hidden = true;
+      return false;
     }
-  }
+    bloco.hidden = false;
 
-  function montarAbas() {
-    tabsBox.replaceChildren(...abasAtivas.map(aba => {
-      const b = criar('button', 'nx-tab', aba.rotulo);
-      b.type = 'button';
-      b.id = 'nx-tab-' + aba.id;
-      b.dataset.aba = aba.id;
-      b.setAttribute('role', 'tab');
-      b.addEventListener('click', () => mostrarAba(aba.id, true));
-      return b;
-    }));
+    const cards = lista.map(n => montarCard(n, cat));
+    cards.forEach((c, i) => { if (i >= INICIAL) c.hidden = true; });
+    grid.replaceChildren(...cards);
 
-    // setas do teclado trocam de aba
-    tabsBox.addEventListener('keydown', (e) => {
-      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
-      const i = abasAtivas.findIndex(a => a.id === atual);
-      const n = abasAtivas.length;
-      const prox = abasAtivas[(i + (e.key === 'ArrowRight' ? 1 : -1) + n) % n];
-      mostrarAba(prox.id, true);
-      document.getElementById('nx-tab-' + prox.id).focus();
-      e.preventDefault();
-    });
+    if (mais && lista.length > INICIAL) {
+      mais.hidden = false;
+      mais.setAttribute('aria-expanded', 'false');
+      mais.addEventListener('click', () => {
+        const abrir = mais.getAttribute('aria-expanded') !== 'true';
+        cards.forEach((c, i) => { if (i >= INICIAL) c.hidden = !abrir; });
+        mais.setAttribute('aria-expanded', String(abrir));
+        mais.textContent = abrir ? 'Ver menos' : 'Ver mais';
+      });
+    }
+    return true;
   }
 
   // ---------- início ----------
@@ -192,21 +174,22 @@
       throw new Error('o noticias-extra.json precisa ter o campo "categorias".');
     }
 
-    ABAS.forEach(aba => {
-      const lista = visiveis(cats[aba.id]);
-      if (lista.length > 0) {
-        dadosPorAba[aba.id] = lista;
-        abasAtivas.push(aba);
-      }
+    let algum = false;
+    let temExemplo = false;
+    CATEGORIAS.forEach(cat => {
+      const lista = visiveis(cats[cat.chave]);
+      if (lista.some(n => n.exemplo)) temExemplo = true;
+      if (preencherBloco(cat, lista)) algum = true;
     });
 
-    if (abasAtivas.length === 0) {
+    if (!algum) {
       if (IS_LOCAL) avisoLocal('ainda não há notícias no noticias-extra.json. Rode o robô: node ingest/fetch-newsdata.js');
       section.hidden = true;
       return;
     }
 
-    const temExemplo = abasAtivas.some(a => dadosPorAba[a.id].some(n => n.exemplo));
+    const atualizado = document.getElementById('nx-atualizado');
+    if (!atualizado) return;
     if (temExemplo) {
       atualizado.textContent = 'Conteúdo de exemplo: só aparece no seu computador.';
     } else if (json.atualizadoEm) {
@@ -217,9 +200,6 @@
         });
       }
     }
-
-    montarAbas();
-    mostrarAba(abasAtivas[0].id, false);
   }
 
   fetch(DATA_URL)
