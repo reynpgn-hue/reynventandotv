@@ -29,7 +29,7 @@
   },
   {
     "id": "afcd2384-7122-43c6-a989-6a4497b021a8",
-    "titulo": "Avaliação de Professor Layton e o Novo Mundo do Vapor",
+    "titulo": "Avaliação de Professor Layton e o Novo Mundo de Vapor",
     "resumo": "Um revival de quebra-cabeças que é divertido, mas não faz jus ao seu legado.",
     "categoria": "lancamento",
     "categoriaLabel": "Lançamento",
@@ -40,6 +40,20 @@
     "destaque": false,
     "sigla": "PL",
     "tema": "tema-c"
+  },
+  {
+    "id": "2009867",
+    "titulo": "Novo filme de Halo e série de TV de Warcraft anunciados pela Skydance",
+    "resumo": "A Skydance e o Xbox anunciaram na sexta-feira um acordo para expandir sua parceria existente com um novo filme de Halo e uma série de TV de Warcraft. A Skydance já estava trabalhando com o Xbox no filme de Call of Duty, e agora a Skydance também...",
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
+    "data": "2026-12-19",
+    "link": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Halo.jpg?w=300",
+    "destaque": false,
+    "sigla": "NH",
+    "tema": "tema-f"
   },
   {
     "id": "ff84e42f-295d-40e5-aa32-d7e341261064",
@@ -57,8 +71,8 @@
   },
   {
     "id": "d4e277e6-6f80-4c66-964d-4ce2ef8b92dd",
-    "titulo": "\"Ultimato, como diabos eu não percebi isso?\"\" — Samuel L. Jackson também não sabe por que a Marvel deixou Nick Fury de fora de filmes dos Vingadores como Ultimato",
-    "resumo": "Samuel L. Jackson, estrela do Universo Cinematográfico Marvel, disse que também está confuso com o fato de a Marvel ter deixado Nick Fury de fora dos filmes anteriores dos Vingadores, mas \"eles sabem o que eu acho disso\".",
+    "titulo": "\"Ultimato, como p****s eu não percebi isso?\"\" — Samuel L. Jackson também não sabe por que a Marvel deixou Nick Fury de fora de filmes dos Vingadores como Ultimato",
+    "resumo": "A estrela do Universo Cinematográfico Marvel, Samuel L. Jackson, disse que também está confuso com o fato de a Marvel ter deixado Nick Fury de fora dos filmes anteriores dos Vingadores, mas \"eles sabem o que eu acho disso\".",
     "categoria": "lancamento",
     "categoriaLabel": "Lançamento",
     "fonte": "IGN",
@@ -72,7 +86,7 @@
   {
     "id": "2008933",
     "titulo": "A equipe de desenvolvimento da Spligate dá pistas sobre novos jogos após o fracasso dos últimos projetos, e eles não serão jogos como serviço",
-    "resumo": "A desenvolvedora 1047 Games deu um gostinho do que está preparando para o futuro, e parece que não será nada parecido com os jogos anteriores do estúdio.\nEm um comunicado, o estúdio afirmou que atualmente está criando protótipos de vários jogos em diferentes gêneros.",
+    "resumo": "A desenvolvedora 1047 Games deu um gostinho do que está preparando para o futuro, e parece que não será nada parecido com os jogos anteriores do estúdio.\nEm um comunicado, o estúdio disse que atualmente está criando protótipos de vários jogos em diferentes gêneros.",
     "categoria": "atualizacao",
     "categoriaLabel": "Atualização",
     "fonte": "GameSpot",
@@ -81,7 +95,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/empulse.jpg?w=300",
     "destaque": false,
     "sigla": "SD",
-    "tema": "tema-a"
+    "tema": "tema-b"
   },
   {
     "id": "2008349",
@@ -95,12 +109,12 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/ss_14fa82dfffbc9cbf71fd0b1820c6a6b68bd2c627.1920x1080.jpg?w=300",
     "destaque": false,
     "sigla": "VS",
-    "tema": "tema-b"
+    "tema": "tema-c"
   },
   {
     "id": "2008187",
     "titulo": "Onde encontrar as melhores calças de moletom cinza para o Jason no GTA 6",
-    "resumo": "Jason, nosso rei indiferente, tem muitas roupas disponíveis para escolher no Grand Theft Auto 6, mas há uma peça básica que faz parte do guarda-roupa de todo jogador. Embora haja muitos motivos para Jason usar um moletom cinza,",
+    "resumo": "Jason, nosso rei indiferente, tem muitas roupas disponíveis para escolher no Grand Theft Auto 6, mas há uma peça essencial que deve estar no guarda-roupa de todo jogador. Embora existam muitos motivos para Jason usar um moletom cinza,",
     "categoria": "atualizacao",
     "categoriaLabel": "Atualização",
     "fonte": "GameSpot",
@@ -109,26 +123,12 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/gta-jason-sweatpants.png?w=300",
     "destaque": false,
     "sigla": "WG",
-    "tema": "tema-c"
-  },
-  {
-    "id": "2008270",
-    "titulo": "Os jogadores de GTA 6 estão levando muito a sério seu RPG de máfia",
-    "resumo": "O GTA 6 pode ser uma sequência discreta de The Sims, porque, como muitos jogadores descobriram, é muito fácil fazer um pouco de RPG em Vice City. Desde ser um criminoso de seis estrelas sem remorso até fingir que você é o Pu",
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-18",
-    "link": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Jason.jpg?w=300",
-    "destaque": false,
-    "sigla": "GP",
     "tema": "tema-d"
   },
   {
     "id": "1888147",
-    "titulo": "Calendário de lançamentos de jogos futuros de 2027",
-    "resumo": "2027 está se mostrando outro grande ano para novos videogames, já que o PS5 e o Xbox Series X|S continuam recebendo muitos jogos, apesar do aumento significativo nos preços, e o Switch 2 da Nintendo tem sido, lenta mas seguramente,",
+    "titulo": "Calendário de lançamentos de jogos programados para 2027",
+    "resumo": "2027 está se mostrando outro grande ano para novos videogames, já que o PS5 e o Xbox Series X|S continuam recebendo muitos jogos, apesar do aumento significativo nos seus preços, e o Switch 2 da Nintendo tem sido, lenta mas seguramente,",
     "categoria": "atualizacao",
     "categoriaLabel": "Atualização",
     "fonte": "GameSpot",
@@ -137,6 +137,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/06/God-of-War-Laufey-featured.jpg?w=300",
     "destaque": false,
     "sigla": "2U",
-    "tema": "tema-f"
+    "tema": "tema-a"
   }
 ]
