@@ -204,7 +204,7 @@
     }
   }
 
-  fetch(DATA_URL)
+  fetch(DATA_URL, { cache: 'no-cache' })
     .then(r => {
       if (!r.ok) {
         throw new Error(r.status === 404

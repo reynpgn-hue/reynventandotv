@@ -7,7 +7,7 @@
 
 async function carregarNoticias() {
   try {
-    const resposta = await fetch('./data/news.json');
+    const resposta = await fetch('./data/news.json', { cache: 'no-cache' });
     if (!resposta.ok) throw new Error('Não foi possível carregar news.json');
     const noticias = await resposta.json();
 
