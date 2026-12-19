@@ -1,0 +1,60 @@
+/* Tema de Natal. Só é carregado pelo natal.js quando o tema está ligado. */
+
+/* céu de noite de inverno: brilho frio vindo de cima e névoa clara no chão */
+.natal-ceu{
+  position:fixed; inset:0; z-index:-2; pointer-events:none;
+  background:
+    radial-gradient(ellipse 110% 55% at 50% -8%, rgba(86,140,235,0.20), transparent 62%),
+    radial-gradient(ellipse 60% 40% at 92% 6%, rgba(0,217,192,0.07), transparent 70%),
+    linear-gradient(to top, rgba(214,230,255,0.07), transparent 16%);
+}
+
+/* neve: atrás do conteúdo, e uma camada leve na frente (sem bloquear cliques) */
+.natal-neve{ position:fixed; inset:0; width:100%; height:100%; pointer-events:none; }
+.natal-neve-fundo{ z-index:-1; }
+.natal-neve-frente{ z-index:45; filter:blur(1.5px); }
+.natal-neve[hidden]{ display:none; }
+
+/* pisca-pisca pendurado embaixo do menu */
+.natal-luzes{
+  position:absolute; left:0; right:0; top:100%; height:22px;
+  overflow:hidden; pointer-events:none;
+  /* fio em curvas de 56px, o mesmo espaço entre as lâmpadas no natal.js */
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='22'%3E%3Cpath d='M0 1 Q28 13 56 1' fill='none' stroke='%23343845' stroke-width='1.4'/%3E%3C/svg%3E") repeat-x 0 0;
+}
+.natal-lampada{
+  position:absolute; top:6px; width:7px; height:11px; margin-left:-3.5px;
+  border-radius:45% 45% 50% 50% / 35% 35% 65% 65%;
+  background:var(--c); box-shadow:0 0 6px 1px var(--c), 0 0 14px 2px var(--c-brilho);
+  animation:natal-piscar 2.4s ease-in-out infinite;
+}
+.natal-lampada::before{ /* soquete */
+  content:''; position:absolute; top:-3px; left:1.5px; width:4px; height:4px;
+  border-radius:1px; background:#3c404c;
+}
+.natal-lampada.magenta{ --c:#ff2e63; --c-brilho:rgba(255,46,99,0.45); }
+.natal-lampada.amarelo{ --c:#ffd23f; --c-brilho:rgba(255,210,63,0.45); }
+.natal-lampada.ciano  { --c:#00d9c0; --c-brilho:rgba(0,217,192,0.45); }
+.natal-lampada.violeta{ --c:#9b82ff; --c-brilho:rgba(123,92,255,0.5); }
+
+@keyframes natal-piscar{
+  0%,100%{ opacity:1; }
+  50%{ opacity:0.28; box-shadow:0 0 2px 0 var(--c); }
+}
+
+/* botão para o visitante parar a neve */
+.natal-botao{
+  position:fixed; left:16px; bottom:16px; z-index:46;
+  font:500 0.8rem/1 'Space Grotesk', sans-serif; color:var(--text-dim);
+  background:rgba(20,22,28,0.85); backdrop-filter:blur(6px);
+  border:1px solid var(--line); border-radius:999px; padding:9px 14px 9px 30px;
+  cursor:pointer;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23cfe0ff' stroke-width='1.8' stroke-linecap='round'%3E%3Cpath d='M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 4l3 2 3-2M9 20l3-2 3 2'/%3E%3C/svg%3E");
+  background-repeat:no-repeat; background-position:11px 50%; background-size:13px;
+}
+.natal-botao:hover{ color:var(--text); border-color:#3a3e4a; }
+.natal-botao:focus-visible{ outline:2px solid var(--cyan); outline-offset:3px; }
+
+@media (prefers-reduced-motion: reduce){
+  .natal-lampada{ animation:none; }
+}
