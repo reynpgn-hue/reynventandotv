@@ -288,6 +288,37 @@
   .showcase-progress{ bottom:6px; }
 }
 
+
+/* ---------- COMPUTADOR: palco dentro da coluna do site ----------
+   No PC o 16:9 de ponta a ponta passava da altura da tela (810px
+   num monitor de 1440). Aqui o palco fica na mesma largura das
+   outras seções, com os mesmos cantos dos cards, e a altura nunca
+   passa do que cabe na tela abaixo do cabeçalho. Celular não muda. */
+
+@media (min-width:900px){
+  .showcase{ padding:72px 0; }
+
+  .showcase-title{
+    font-size:clamp(1.8rem, 4vw, 2.6rem);
+    max-width:none;
+  }
+
+  .showcase-stage{
+    width:min(1180px, calc(100% - 64px));
+    margin:0 auto;
+    aspect-ratio:auto;
+    height:clamp(420px, calc(100vh - 280px), calc(min(1180px, 100vw - 64px) * 9 / 16));
+    border-radius:16px;
+    box-shadow:0 0 0 1px var(--line,#23262f);
+  }
+
+  /* rosto costuma ficar no terço de cima da foto */
+  .showcase-slide img,
+  .showcase-slide video{ object-position:center 25%; }
+
+  .showcase-name{ font-size:clamp(1.8rem, 3vw, 2.6rem); }
+}
+
 /* ---------- MOVIMENTO REDUZIDO ---------- */
 
 @media (prefers-reduced-motion: reduce){
