@@ -22,7 +22,11 @@
       <img src="assets/logo.png" alt="Reynventando TV" class="logo-img">
     </div>
     <div class="navlinks">
-      <a href="#destaque">Notícias</a>
+      <a href="#destaque">Games</a>
+      <a href="#filmes">Filmes</a>
+      <a href="#series">Séries</a>
+      <a href="#musica">Música e shows</a>
+      <a href="#tecnologia">Tecnologia</a>
       <a href="#ao-vivo">Ao vivo</a>
       <a href="#comunidade">Comunidade</a>
       <a href="#cadastro">Inscreva-se</a>
@@ -41,6 +45,13 @@
         <a href="#destaque" class="btn btn-solid">Ver últimas notícias</a>
         <a href="#sobre" class="btn btn-outline">Sobre o canal</a>
       </div>
+      <nav class="hero-atalhos" aria-label="Assuntos">
+        <a href="#destaque" class="atalho" data-cat="games">Games</a>
+        <a href="#filmes" class="atalho" data-cat="filmes">Filmes</a>
+        <a href="#series" class="atalho" data-cat="series">Séries</a>
+        <a href="#musica" class="atalho" data-cat="shows">Música e shows</a>
+        <a href="#tecnologia" class="atalho" data-cat="tecnologia">Tecnologia</a>
+      </nav>
     </div>
     <div class="onair-panel">
       <h3>No ar agora</h3>
@@ -50,6 +61,55 @@
     </div>
   </div>
 </section>
+<!-- ===== ALÉM DOS GAMES: filmes, séries, música e shows, tecnologia (COMEÇA AQUI) ===== -->
+<!-- Fica logo abaixo do topo: todos os assuntos aparecem juntos na página inicial. -->
+<link rel="stylesheet" href="noticias-extra.css">
+
+<section class="section" id="noticias-extra" aria-labelledby="nx-titulo">
+  <div class="section-inner">
+    <div class="section-head">
+      <div>
+        <span class="section-tag">ALÉM DOS GAMES</span>
+        <h2 class="display" id="nx-titulo">Filmes, séries, música e tecnologia</h2>
+        <div class="mini-gradient"></div>
+      </div>
+      <p class="nx-atualizado" id="nx-atualizado"></p>
+    </div>
+
+    <div class="nx-bloco" id="filmes" data-cat="filmes" aria-labelledby="nx-titulo-filmes">
+      <div class="nx-bloco-head">
+        <h3 class="nx-bloco-titulo" id="nx-titulo-filmes"><span class="nx-bloco-tag">CINE</span>Filmes</h3>
+        <button type="button" class="nx-mais" hidden>Ver mais</button>
+      </div>
+      <div class="nx-grid"></div>
+    </div>
+    <div class="nx-bloco" id="series" data-cat="series" aria-labelledby="nx-titulo-series">
+      <div class="nx-bloco-head">
+        <h3 class="nx-bloco-titulo" id="nx-titulo-series"><span class="nx-bloco-tag">TV</span>Séries e TV</h3>
+        <button type="button" class="nx-mais" hidden>Ver mais</button>
+      </div>
+      <div class="nx-grid"></div>
+    </div>
+    <div class="nx-bloco" id="musica" data-cat="shows" aria-labelledby="nx-titulo-musica">
+      <div class="nx-bloco-head">
+        <h3 class="nx-bloco-titulo" id="nx-titulo-musica"><span class="nx-bloco-tag">SHOW</span>Música e shows</h3>
+        <button type="button" class="nx-mais" hidden>Ver mais</button>
+      </div>
+      <div class="nx-grid"></div>
+    </div>
+    <div class="nx-bloco" id="tecnologia" data-cat="tecnologia" aria-labelledby="nx-titulo-tecnologia">
+      <div class="nx-bloco-head">
+        <h3 class="nx-bloco-titulo" id="nx-titulo-tecnologia"><span class="nx-bloco-tag">TECH</span>Tecnologia</h3>
+        <button type="button" class="nx-mais" hidden>Ver mais</button>
+      </div>
+      <div class="nx-grid"></div>
+    </div>
+  </div>
+</section>
+
+<script src="noticias-extra.js" defer></script>
+<!-- ===== ALÉM DOS GAMES (TERMINA AQUI) ===== -->
+
 <!-- ===== STREAMERS: janela de apresentação (COMEÇA AQUI) ===== -->
 <link rel="stylesheet" href="showcase.css">
 
@@ -139,26 +199,6 @@
     </div>
   </div>
 </section>
-<!-- ===== ALÉM DOS GAMES: tecnologia, filmes, séries e shows (COMEÇA AQUI) ===== -->
-<link rel="stylesheet" href="noticias-extra.css">
-
-<section class="section" id="noticias-extra" aria-labelledby="nx-titulo">
-  <div class="section-inner">
-    <div class="section-head">
-      <div>
-        <h2 class="display" id="nx-titulo">Além dos games</h2>
-        <div class="mini-gradient"></div>
-      </div>
-      <p class="nx-atualizado" id="nx-atualizado"></p>
-    </div>
-
-    <div class="nx-tabs" id="nx-tabs" role="tablist" aria-label="Assuntos"></div>
-    <div class="nx-grid" id="nx-grid" role="tabpanel" aria-live="polite"></div>
-  </div>
-</section>
-
-<script src="noticias-extra.js" defer></script>
-<!-- ===== ALÉM DOS GAMES (TERMINA AQUI) ===== -->
 
 <section class="section" id="ao-vivo">
   <div class="section-inner">
@@ -307,12 +347,13 @@
       </div>
       <div class="footer-cols">
         <div>
-          <a href="#">Notícias</a>
-          <a href="#">Reportagens</a>
-          <a href="#">Arquivo</a>
+          <a href="#destaque">Games</a>
+          <a href="#reportagens">Reportagens</a>
+          <a href="#arquivo">Arquivo</a>
+          <a href="#noticias-extra">Além dos games</a>
         </div>
         <div>
-          <a href="#">Sobre</a>
+          <a href="#sobre">Sobre</a>
           <a href="#">Sugerir pauta</a>
           <a href="#">Contato</a>
         </div>
@@ -327,5 +368,5 @@
 
 <script src="app.js"></script>
 <script src="community.js"></script>
-"</body>
+</body>
 </html>
