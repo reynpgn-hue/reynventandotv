@@ -3,9 +3,9 @@
 //
 // Lê data/noticias-extra.json (gerado pelo robô
 // ingest/fetch-newsdata.js) e preenche, todos de uma vez na
-// página inicial, os blocos de filmes, séries e TV, música e
-// shows e tecnologia (cada um com seu endereço: #filmes,
-// #series, #musica, #tecnologia).
+// página inicial, os blocos de tecnologia, filmes e séries
+// (juntos) e música e shows (cada um com seu endereço:
+// #tecnologia, #filmes-series, #musica).
 // Não precisa mexer neste arquivo pra trocar notícias.
 // ---------------------------------------------------------
 
@@ -56,12 +56,12 @@
     ? new URL('data/noticias-extra.json', SCRIPT_URL).href
     : 'data/noticias-extra.json';
 
-  // chave = nome da categoria no JSON; bloco = id do bloco no index.html
+  // chaves = categorias do JSON que entram no bloco; bloco = id do bloco no index.html
+  // (filmes e séries saem juntos num bloco só, misturados do mais novo pro mais velho)
   const CATEGORIAS = [
-    { chave: 'filmes', bloco: 'filmes', glifo: 'CINE' },
-    { chave: 'series', bloco: 'series', glifo: 'TV' },
-    { chave: 'shows', bloco: 'musica', glifo: 'SHOW' },
-    { chave: 'tecnologia', bloco: 'tecnologia', glifo: 'TECH' },
+    { chaves: ['tecnologia'], bloco: 'tecnologia', glifo: 'TECH' },
+    { chaves: ['filmes', 'series'], bloco: 'filmes-series', glifo: 'CINE' },
+    { chaves: ['shows'], bloco: 'musica', glifo: 'SHOW' },
   ];
   const INICIAL = 4;   // cards que aparecem de cara em cada assunto
   const MAXIMO = 8;    // cards depois de clicar em "Ver mais"
@@ -105,7 +105,7 @@
     }
 
     const thumb = criar('div', 'nx-thumb');
-    thumb.dataset.cat = cat.chave;
+    thumb.dataset.cat = cat.chaves[0];
 
     const mostrarGlifo = () => {
       if (thumb.querySelector('.nx-glifo')) return;
@@ -177,7 +177,9 @@
     let algum = false;
     let temExemplo = false;
     CATEGORIAS.forEach(cat => {
-      const lista = visiveis(cats[cat.chave]);
+      const juntas = cat.chaves.flatMap(k => visiveis(cats[k]));
+      if (cat.chaves.length > 1) juntas.sort((a, b) => String(b.data || '').localeCompare(String(a.data || '')));
+      const lista = juntas.slice(0, MAXIMO);
       if (lista.some(n => n.exemplo)) temExemplo = true;
       if (preencherBloco(cat, lista)) algum = true;
     });
