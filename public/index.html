@@ -2,6 +2,13 @@
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
+<script>
+  // Quem abrir o site sem cadeado (http://) é levado na hora para a versão com cadeado (https://).
+  // Só age no endereço oficial, então não atrapalha o teste no seu computador nem as prévias.
+  if (location.protocol === 'http:' && /(^|\.)reynventando\.com\.br$/.test(location.hostname)) {
+    location.replace('https://www.reynventando.com.br' + location.pathname + location.search + location.hash);
+  }
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Reynventando TV — Notícias e novidades dos games</title>
 <meta name="description" content="Lançamentos, atualizações, guias e bastidores do universo dos games, além de tecnologia, filmes, séries e música.">
