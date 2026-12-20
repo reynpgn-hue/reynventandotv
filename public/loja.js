@@ -179,6 +179,20 @@
     }));
   }
 
+  // Na página da loja (loja.html) a vitrine é o assunto principal: em vez de
+  // sumir, mostra um aviso com botão de recarregar. Em outras páginas, some.
+  function semProdutos() {
+    if (!document.querySelector('.loja-topo')) { section.hidden = true; return; }
+    filtrosBox.hidden = true;
+    const box = criar('div', 'loja-vazia');
+    box.appendChild(criar('p', '', 'Não conseguimos carregar os produtos agora.'));
+    const b = criar('button', 'loja-chip', 'Tentar de novo');
+    b.type = 'button';
+    b.addEventListener('click', () => location.reload());
+    box.appendChild(b);
+    grid.replaceChildren(box);
+  }
+
   // ---------- início ----------
 
   function init(lista) {
@@ -197,7 +211,7 @@
 
     if (produtos.length === 0) {
       if (IS_LOCAL) avisoLocal('nenhum produto com link válido no produtos.json.');
-      section.hidden = true; // loja vazia não aparece pro visitante
+      semProdutos();
       return;
     }
 
@@ -210,7 +224,10 @@
     desenhar();
   }
 
-  fetch(DATA_URL)
+  // cache: 'no-cache' = o navegador sempre confere com o servidor se o
+  // produtos.json mudou. Sem isso, um celular que já visitou o site pode
+  // ficar mostrando uma lista velha (foi o que escondia a loja no celular).
+  fetch(DATA_URL, { cache: 'no-cache' })
     .then(r => {
       if (!r.ok) {
         throw new Error(r.status === 404
@@ -231,6 +248,6 @@
     })
     .catch(err => {
       avisoLocal(err.message);
-      section.hidden = true;
+      semProdutos();
     });
 })();
