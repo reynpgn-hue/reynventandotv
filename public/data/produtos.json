@@ -1,68 +1,107 @@
 [
   {
-    "id": "exemplo-1",
-    "exemplo": true,
-    "nome": "Headset gamer (exemplo)",
-    "descricao": "Troque este texto pelo motivo de você indicar este produto.",
+    "id": "headset-havit-hv-h2232d",
+    "nome": "Headset Gamer Havit HV-H2232d",
+    "descricao": "O headset gamer mais vendido da Amazon: preço convidativo sem abrir mão da qualidade pra jogar ou gravar conteúdo.",
     "categoria": "Periféricos",
     "loja": "amazon",
-    "link": "#",
-    "imagem": "assets/loja/exemplo.jpg",
+    "link": "https://www.amazon.com.br/s?k=headset+gamer+havit+hv-h2232d&tag=reynventand0d-20",
     "destaque": true
   },
   {
-    "id": "exemplo-2",
-    "exemplo": true,
-    "nome": "Mouse sem fio (exemplo)",
-    "descricao": "Troque este texto pelo motivo de você indicar este produto.",
+    "id": "headset-redragon-zeus-lite",
+    "nome": "Headset Redragon Zeus Lite (H510-LT)",
+    "descricao": "Versão mais em conta da linha Zeus, com conexão P3 e foco no conforto nas sessões longas de jogo.",
     "categoria": "Periféricos",
-    "loja": "shopee",
-    "link": "#",
-    "imagem": "assets/loja/exemplo.jpg",
-    "destaque": false
-  },
-  {
-    "id": "exemplo-3",
-    "exemplo": true,
-    "nome": "Teclado mecânico (exemplo)",
-    "descricao": "Troque este texto pelo motivo de você indicar este produto.",
-    "categoria": "Periféricos",
-    "loja": "mercadolivre",
-    "link": "#",
-    "imagem": "assets/loja/exemplo.jpg",
-    "destaque": false
-  },
-  {
-    "id": "exemplo-4",
-    "exemplo": true,
-    "nome": "Controle para PC e console (exemplo)",
-    "descricao": "Troque este texto pelo motivo de você indicar este produto.",
-    "categoria": "Consoles",
     "loja": "amazon",
-    "link": "#",
-    "imagem": "assets/loja/exemplo.jpg",
-    "destaque": false
+    "link": "https://www.amazon.com.br/s?k=headset+redragon+zeus+lite+h510-lt&tag=reynventand0d-20"
   },
   {
-    "id": "exemplo-5",
-    "exemplo": true,
-    "nome": "Suporte para headset (exemplo)",
-    "descricao": "Troque este texto pelo motivo de você indicar este produto.",
+    "id": "headset-hyperx-cloud-stinger",
+    "nome": "Headset HyperX Cloud Stinger",
+    "descricao": "O queridinho de custo-benefício entre headsets: som bom e conforto por um preço justo.",
+    "categoria": "Periféricos",
+    "loja": "amazon",
+    "link": "https://www.amazon.com.br/s?k=headset+hyperx+cloud+stinger&tag=reynventand0d-20"
+  },
+  {
+    "id": "mousepad-redragon-flick-p030",
+    "nome": "Mousepad Redragon Flick P030",
+    "descricao": "Qualidade surpreendente pelo preço — minha indicação de mousepad custo-benefício pra quem tá montando o setup.",
+    "categoria": "Periféricos",
+    "loja": "amazon",
+    "link": "https://www.amazon.com.br/s?k=mousepad+redragon+flick+p030&tag=reynventand0d-20"
+  },
+  {
+    "id": "mousepad-redragon-borracha-m",
+    "nome": "Mousepad Gamer Redragon de Borracha (27x32cm)",
+    "descricao": "Opção simples e bem avaliada, tamanho médio, ótima pra quem tá começando.",
+    "categoria": "Periféricos",
+    "loja": "amazon",
+    "link": "https://www.amazon.com.br/s?k=mousepad+gamer+redragon+borracha+27x32&tag=reynventand0d-20"
+  },
+  {
+    "id": "mousepad-superframe-pro-player-xl",
+    "nome": "Mousepad SuperFrame Pro Player XL (490x420mm)",
+    "descricao": "Modelo extra grande, ótima nota de avaliação, pra quem joga com mouse de controle mais amplo.",
+    "categoria": "Periféricos",
+    "loja": "amazon",
+    "link": "https://www.amazon.com.br/s?k=mousepad+superframe+pro+player+xl&tag=reynventand0d-20"
+  },
+  {
+    "id": "controle-gamesir-x3",
+    "nome": "Controle GameSir X3 (USB-C para Android)",
+    "descricao": "Acessório essencial pra quem joga no celular — encaixa direto no aparelho via USB-C.",
+    "categoria": "Mobile",
+    "loja": "amazon",
+    "link": "https://www.amazon.com.br/s?k=gamesir+x3+controle+android&tag=reynventand0d-20"
+  },
+  {
+    "id": "suporte-clip-controle-celular",
+    "nome": "Suporte Clip para Controle + Celular (PS5/Xbox)",
+    "descricao": "Transforma seu controle de PS5 ou Xbox em um console portátil com o celular. Nicho pouco explorado por criadores.",
+    "categoria": "Mobile",
+    "loja": "amazon",
+    "link": "https://www.amazon.com.br/s?k=suporte+clip+controle+celular+ps5+xbox&tag=reynventand0d-20"
+  },
+  {
+    "id": "kit-mobilador-celular",
+    "nome": "Kit Mobilador Gamer para Celular (teclado + mouse + suporte)",
+    "descricao": "Kit completo pra transformar o celular em estação de jogo: teclado, mouse óptico e suporte.",
+    "categoria": "Mobile",
+    "loja": "amazon",
+    "link": "https://www.amazon.com.br/s?k=kit+mobilador+gamer+celular+teclado+mouse+suporte&tag=reynventand0d-20"
+  },
+  {
+    "id": "teclado-mecanico-entrada",
+    "nome": "Teclado Mecânico Gamer (entrada)",
+    "descricao": "Primeiro teclado mecânico bom pra quem tá montando o setup sem gastar muito.",
     "categoria": "Setup",
-    "loja": "shopee",
-    "link": "#",
-    "imagem": "assets/loja/exemplo.jpg",
-    "destaque": false
+    "loja": "amazon",
+    "link": "https://www.amazon.com.br/s?k=teclado+mecanico+gamer+entrada&tag=reynventand0d-20"
   },
   {
-    "id": "exemplo-6",
-    "exemplo": true,
-    "nome": "Action figure (exemplo)",
-    "descricao": "Troque este texto pelo motivo de você indicar este produto.",
-    "categoria": "Colecionáveis",
-    "loja": "mercadolivre",
-    "link": "#",
-    "imagem": "assets/loja/exemplo.jpg",
-    "destaque": false
+    "id": "webcam-hd-stream",
+    "nome": "Webcam HD para Lives e Streams",
+    "descricao": "Webcam simples e com boa imagem pra quem tá começando a fazer live.",
+    "categoria": "Setup",
+    "loja": "amazon",
+    "link": "https://www.amazon.com.br/s?k=webcam+hd+streaming+gamer&tag=reynventand0d-20"
+  },
+  {
+    "id": "hub-usb-c-multiportas",
+    "nome": "Hub USB-C Multiportas",
+    "descricao": "Resolve a falta de entrada USB no PC ou notebook pra conectar vários periféricos de uma vez.",
+    "categoria": "Setup",
+    "loja": "amazon",
+    "link": "https://www.amazon.com.br/s?k=hub+usb-c+multiportas&tag=reynventand0d-20"
+  },
+  {
+    "id": "ring-light-setup",
+    "nome": "Ring Light / Luz LED para Setup",
+    "descricao": "Deixa o setup mais bonito nos vídeos e melhora a iluminação nas lives.",
+    "categoria": "Setup",
+    "loja": "amazon",
+    "link": "https://www.amazon.com.br/s?k=ring+light+luz+led+setup+gamer&tag=reynventand0d-20"
   }
 ]
