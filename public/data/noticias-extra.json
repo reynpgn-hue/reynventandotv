@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-20T05:38:59.114Z",
+  "atualizadoEm": "2026-12-20T12:52:13.231Z",
   "categorias": {
     "tecnologia": [
+      {
+        "id": "8a12668b3174cd17f5609590d320b6a7",
+        "titulo": "Tecnologia diferencia gêmeos no reconhecimento facial dos estádios",
+        "resumo": "Entenda como funciona a tecnologia que diferencia gêmeos idênticos no reconhecimento facial e evita bloqueios na entrada dos estádios.",
+        "link": "https://www.lance.com.br/futebol-nacional/tecnologia-diferencia-gemeos-no-reconhecimento-facial-dos-estadios-entenda.html",
+        "imagem": "https://lncimg.lance.com.br/cdn-cgi/image/width=1280,height=720,quality=75,format=webp/uploads/2026/12/Catraca-fonte-nova.jpeg",
+        "fonte": "Lance!",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "2ec995e810243e6ae4fdfff01bd1069e",
+        "titulo": "Jogador faz modificação no celular de GTA 6 e consegue rodar iOS 27 e jogos",
+        "resumo": "Jogador faz modificação no celular de GTA 6 e consegue rodar iOS 27 e jogos",
+        "link": "https://www.uol.com.br/flash/?c=6b256b4234b6656bf6d10e39",
+        "imagem": "https://imguol.com/c/noticias/fd/2026/12/14/mod-de-gta-6-permite-usar-ios-27-dentro-do-proprio-game-1797279847051_v2_300x225.png",
+        "fonte": "Uol",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "73573889fce8dd4b5f51f46fcabfe9ad",
+        "titulo": "Expansão da inteligência artificial exige marco legal no Brasil, diz Cueva",
+        "resumo": "A segurança jurídica para o uso de inteligência artificial no país só poderá ser garantida com a aprovação de um marco legal que estabeleça princípios e diretrizes para sua aplicação. Este é o entendimento de Ricardo…",
+        "link": "https://conjur.com.br/2026-dez-19/seguranca-juridica-para-uso-da-ia-no-pais-exige-marco-legal-diz-cueva/",
+        "imagem": "https://conjur.com.br/wp-content/uploads/2020/11/ricardo-villas-boas-cueva-tarja1.jpeg",
+        "fonte": "Consultor Jurídico",
+        "data": "2026-12-19"
+      },
+      {
+        "id": "2714951b8f037d68e70a20f9c65b63ed",
+        "titulo": "Inmetro fortalece cooperação com Alemanha em metrologia e tecnologia",
+        "resumo": "Missão institucional buscou novos projetos em inteligência artificial, energia renovável e inovação digital",
+        "link": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/inmetro-fortalece-cooperacao-com-alemanha-em-metrologia-e-tecnologia/",
+        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/19161635/fonte-01a28fb9-e505-7489-804f-21f67e27ba9b.png",
+        "fonte": "Jornal De Brasília",
+        "data": "2026-12-19"
+      },
       {
         "id": "108aebfbe6649a1451e69ac7ec4b0cd6",
         "titulo": "Usuários desconectam o Muse do WhatsApp pelo celular principal",
@@ -28,110 +64,101 @@
         "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/alphabet.jpg?w=1200&h=1200&crop=1",
         "fonte": "Cnn Brasil",
         "data": "2026-12-19"
-      },
-      {
-        "id": "b25f9d821c22862d8c3a911f03fc235d",
-        "titulo": "EUA restringem exportações de tecnologia a 47 alvos, incluindo empresa em São Paulo",
-        "resumo": "A Novagate Cloud Brazil terá de obter autorização de Washington para receber produtos sujeitos às regras americanas de exportação",
-        "link": "https://veja.abril.com.br/economia/eua-restringem-exportacoes-de-tecnologia-a-47-alvos-incluindo-empresa-em-sao-paulo/",
-        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/AFP__20261215__E2LE4GZ__v3__HighRes__776603215.jpg",
-        "fonte": "Veja",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "ce7aa5789a9acbc7c773465537d2b166",
-        "titulo": "Preocupado com IA, 2º engenheiro do Google deixa cargo em menos de um mês",
-        "resumo": "Dois funcionários deixaram a companhia em menos de um mês, alegando preocupações com o ritmo acelerado do desenvolvimento da inteligência artificial e a falta de avanços em mecanismos de segurança e controle da…",
-        "link": "https://www.correiobraziliense.com.br/economia/2026/12/7557215-preocupado-com-ia-2-engenheiro-do-google-deixa-cargo-em-menos-de-um-mes.html",
-        "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/17/675x450/1_bangkok-tailandia-24-de-junho-de-20121-uma-mulher-esta-digitando-no-mecanismo-de-pesquisa-do-google--68453301.jpg",
-        "fonte": "Correio Braziliense",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "c6b5288dbe7f2244b9e7e2bcdf921545",
-        "titulo": "Google anuncia Gemini Helium e encerra numeração do Gemini",
-        "resumo": "O Google anunciou em 18 de dezembro de 2026 o Gemini Helium, modelo de inteligência artificial que substitui o Hydrogen como opção mais leve da família. O lançamento ocorre um mês após a estreia da geração anterior e…",
-        "link": "https://www.mixvale.com.br/2026/12/19/google-anuncia-gemini-helium-e-encerra-numeracao-do-gemini/",
-        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/12/gemini-helium-mehaniq-shutterstock-com.jpg",
-        "fonte": "Mix Vale",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "66e10d1ace72af4b0c1fc9113e5a3839",
-        "titulo": "Inteligência Artificial exige responsabilidade",
-        "resumo": "Conselho Nacional de Educação (CNE) estabeleceu novas diretrizes para regulamentar o uso dessas ferramentas nas escolas e instituições de ensino superior brasileiras",
-        "link": "https://www.acritica.com/colunas/editorial-do-jornal-a-critica/opiniao/inteligencia-artificial-exige-responsabilidade/",
-        "imagem": "https://www.acritica.com/wp-content/uploads/2026/12/02-0_1-3.jpg",
-        "fonte": "A Critica",
-        "data": "2026-12-19"
       }
     ],
     "filmes": [
       {
-        "id": "cedf2062708c3bec2f5d5805394e2393",
-        "titulo": "Morre Márta Mészáros, diretora que foi pioneira no cinema europeu, aos 95 anos",
-        "resumo": "Morre Márta Mészáros, diretora que foi pioneira no cinema europeu, aos 95 anos",
-        "link": "https://www1.folha.uol.com.br/ilustrada/2026/12/morre-marta-meszaros-diretora-que-foi-pioneira-no-cinema-europeu-aos-95-anos.shtml",
-        "imagem": "https://f.i.uol.com.br/fotografia/2026/12/19/17976951236b26a69320935_1797695123_3x2_md.jpg",
-        "fonte": "Uol",
+        "id": "2529fda808ea2b9d7eb18d64815d7818",
+        "titulo": "Canal Brasil - Filmes em destaque na programação de 21 a 27 de dezembro",
+        "resumo": "Serrão - Foto: DivulgaçãoConheça os filmes em destaque na programação do Canal Brasil de 21 a 27 de dezembro. SEGUNDA-FEIRA, 21 DE DEZEMBROTítulo: Morte E Vida Madalena (2026) (86')Tag: CoproduçãoHorário: 21 de…",
+        "link": "https://www.ouniversodatv.com/2026/12/canal-brasil-filmes-em-destaque-na_01429793987.html",
+        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyAa5-NYOapPyqziJQHklqWx-0wqjZNoov2svQcpRm0NoVuVgYVzDyFSb3VN3SRNKJENnufra0O7_vtcn-sRtGEpr-XlvvStAVecadN8fdqhG4gkJcoV6ywA5E5KUd0viurSpeNUrGf0mWzZSQXkkfh_0T7b5l3Hx-bk6zwzTUk9wcLxip2l455hgqv-M-/s72-w640-h360-c/Serr%C3%A3o-23%20de%20dezembro.jpg",
+        "fonte": "O Universo Da Tv",
         "data": "2026-12-19"
       },
       {
-        "id": "c8052d65363a6086e0ada52df46b4a52",
-        "titulo": "Quentin Tarantino responde alegação de Martin Scorsese sobre Marvel não fazer cinema de verdade",
-        "resumo": "Cineasta reconhece o impacto cultural do MCU O post Quentin Tarantino responde alegação de Martin Scorsese sobre Marvel não fazer cinema de verdade apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/quentin-tarantino-responde-alegacao-de-martin-scorsese-sobre-marvel-nao-fazer-cinema-de-verdade/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261219-marvel-quentin-tarantino.webp",
+        "id": "ee24bf0f91daf8acfe8bbe6fb331d723",
+        "titulo": "Quem venceu o Dunesday? Confira os resultados de bilheteria",
+        "resumo": "O confronto foi carinhosamente chamado de DUNESDAY (misturando os títulos Dune e Doomsday), mas e aí? Quem venceu? O post Quem venceu o Dunesday? Confira os resultados de bilheteria apareceu primeiro em O Vício.",
+        "link": "https://ovicio.com.br/quem-venceu-o-dunesday-confira-os-resultados-de-bilheteria/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261213-3303872-0-83968800-1796821226-dunesday.webp",
         "fonte": "O Vício",
         "data": "2026-12-19"
       },
       {
-        "id": "fd325c239d18e20316f60a112b28cf35",
-        "titulo": "Filme russo apoiado pelo Estado glorifica czar elogiado por Putin por guerra de conquista",
-        "resumo": "Um filme financiado pelo Estado que glorifica o nascimento do Império Russo sob o reinado de um ...",
-        "link": "https://www.terra.com.br/noticias/mundo/filme-russo-apoiado-pelo-estado-glorifica-czar-elogiado-por-putin-por-guerra-de-conquista,5d5dc8cab587015680e5af95e2d5d519tvtp1h0a.html",
-        "imagem": "https://s1.trrsf.com/update-1698692222/fe/zaz-mod-t360-icons/svg/logos/terra-16x9-borda.png",
-        "fonte": "Terra",
+        "id": "4281a4ce9ce42de1b315132fd8380aeb",
+        "titulo": "Tom Hanks recusou até um convite de Steven Spielberg e não quer que façam uma nova versão de um filme clássico: “Deixem-no em paz. É perfeito”",
+        "resumo": "O ator Tom Hanks quer que ninguém mexa em Harvey, a comédia de 1950 dirigida por Henry Koster e estrelada por James Stewart. Em tradução curta, o pedido é: “Deixem-no em paz. É perfeito”. Segundo relatos da época, o…",
+        "link": "https://www.tupi.fm/entretenimento/tom-hanks-recusou-ate-convite-steven-spielberg-nao/",
+        "imagem": "https://www.tupi.fm/wp-content/uploads/2026/12/tom-hanks-recusou-ate-convite-steven-spielberg-nao-capa-r1.jpg",
+        "fonte": "Super Rádio Tupi",
         "data": "2026-12-19"
       },
       {
-        "id": "3c196dea4b09ba5bd865a5fd542152f3",
-        "titulo": "Kagurabachi | Anime ganha primeiro trailer com Chihiro em ação e pôster inédito",
-        "resumo": "Kagurabachi ganha primeiro trailer com Chihiro em ação e visual espetacular; assista",
-        "link": "https://www.omelete.com.br/mangas-animes/kagurabachi-primeiro-trailer-chihiro-acao-poster-inedito",
-        "imagem": "https://cdn.ome.lt/tP-BTIEklAv01h_VpOYAROjtOTE=/970x0/smart/filters:format(webp)/extras/conteudos/kagurabachi.webp",
-        "fonte": "Omelete",
+        "id": "1ffe85e1bbe4dc28eacf29a55a50734e",
+        "titulo": "DiCaprio e Angelina Jolie produzem filme sobre Raoni",
+        "resumo": "Quase meio século depois de um documentário apresentar a trajetória do cacique Raoni ao público internacional, uma nova produção cinematográfica levará às telas os últimos anos de vida da liderança indígena…",
+        "link": "https://www.diariodecuiaba.com.br/cidades/dicaprio-e-angelina-jolie-produzem-filme-sobre-raoni/768720",
+        "imagem": "https://diariodecuiaba.nyc3.digitaloceanspaces.com/storage/webdisco/2026/12/19/1200x900/4c0602f27856b577dcaf1d8724ff3b0e-diariodecuiaba-com-br.jpg",
+        "fonte": "Diariodecuiaba",
         "data": "2026-12-19"
       },
       {
-        "id": "2a161e5b661d686de2da1bff40f04e41",
-        "titulo": "World Trigger | Reboot do anime ganha novo trailer e previsão de lançamento",
-        "resumo": "Reboot de World Trigger ganha novo trailer e previsão de lançamento; confira",
-        "link": "https://www.omelete.com.br/mangas-animes/world-trigger-reboot-anime-novo-trailer-previsao-lancamento",
-        "imagem": "https://cdn.ome.lt/axlNvrg_6U6RCpY_GmF3UaNZq8I=/970x0/smart/filters:format(webp)/extras/conteudos/worldtrigger.webp",
-        "fonte": "Omelete",
+        "id": "487fe9ca55144aff4332cd91c8c82b90",
+        "titulo": "Natal na Netflix: Saiba quais filmes estão entre os mais assistidos no Brasil",
+        "resumo": "Ranking da plataforma reúne animações, comédias e aventuras; 'O Grinch' e 'Um Sonho de Férias' estão entre os destaques com temática natalina. O post Natal na Netflix: Saiba quais filmes estão entre os mais…",
+        "link": "https://www.folhabv.com.br/cotidiano/natal-na-netflix-saiba-quais-filmes-estao-entre-os-mais-assistidos-no-brasil/",
+        "imagem": "https://uploads.folhabv.com.br/2026/12/wepmrtmcvag-1.jpg",
+        "fonte": "Folha Bv",
         "data": "2026-12-19"
       },
       {
-        "id": "2df9358b14af059eae3933844f8f303c",
-        "titulo": "Bless | Prime Video lança trailer inédito e data de novo anime",
-        "resumo": "Bless | Prime Video lança trailer e data de novo anime; assista",
-        "link": "https://www.omelete.com.br/mangas-animes/bless-prime-video-trailer-data-novo-anime",
-        "imagem": "https://cdn.ome.lt/jzN69ju0jlBnbZzQGbjcSFTizPw=/970x0/smart/filters:format(webp)/extras/conteudos/bless.webp",
-        "fonte": "Omelete",
+        "id": "15791aa8cc57537c8bca5e5a71bed873",
+        "titulo": "Não é filme de terror: O fungo ligado a infecção cerebral que mata até 70% dos infectados",
+        "resumo": "Pesquisadores investigam casos da infecção que afeta também pessoas com sistema imunológico saudável",
+        "link": "https://www.abcmais.com/mundo/nao-e-filme-de-terror-o-fungo-ligado-a-infeccao-cerebral-que-mata-ate-70-dos-infectados/",
+        "imagem": "https://midia.gruposinos.com.br/_midias/jpg/2026/12/19/fungo_cladophialophora_bantiana-23003940.jpg",
+        "fonte": "Abc+",
         "data": "2026-12-19"
       },
       {
-        "id": "b6dd709958a1b4efaeac7e157bf380a8",
-        "titulo": "Sakamoto Days | Segunda temporada do anime ganha novo trailer",
-        "resumo": "Segunda temporada de Sakamoto Days ganha novo trailer; assista",
-        "link": "https://www.omelete.com.br/mangas-animes/sakamoto-days-segunda-temporada-novo-trailer-assista",
-        "imagem": "https://cdn.ome.lt/nDGXarl05bewtnnXl4TPk_CuYCo=/970x0/smart/filters:format(webp)/extras/conteudos/sakamotodays.webp",
+        "id": "e6db33c34c6c5fc6a43ef4dd94e35295",
+        "titulo": "Halo | História da Bungie, criadora da franquia, será contada em filme com ator de God of War",
+        "resumo": "Halo | História da Bungie, criadora da franquia, será contada em filme com ator de God of War; saiba mais",
+        "link": "https://www.omelete.com.br/filmes/halo-historia-bungie-criadora-franquia-filme-ator-god-of-war",
+        "imagem": "https://cdn.ome.lt/VeftKkpRfLEiGLhGEzzh5fudhcI=/970x0/smart/filters:format(webp)/extras/conteudos/4884.webp",
         "fonte": "Omelete",
         "data": "2026-12-19"
       }
     ],
     "series": [
+      {
+        "id": "b258f7690d5058857a526d3e8b34b7f8",
+        "titulo": "Ex-empregada doméstica de Penha, em Santa Catarina, parou na 4ª série, voltou a estudar aos 40 anos, formou-se em Geografia aos 46 e deu aula por 16 anos",
+        "resumo": "Olania da Costa Martins, de Penha, no litoral norte de Santa Catarina, tem 68 anos e uma trajetória que começou longe da escola. Ex-empregada doméstica, ela parou de estudar na 4ª série, voltou aos 40 anos pelo EJA,…",
+        "link": "https://www.tupi.fm/entretenimento/ex-empregada-domestica-penha-santa-catarina-parou-4/",
+        "imagem": "https://www.tupi.fm/wp-content/uploads/2026/12/ex-empregada-domestica-penha-santa-catarina-parou-4-capa-r1.jpg",
+        "fonte": "Super Rádio Tupi",
+        "data": "2026-12-19"
+      },
+      {
+        "id": "7af34b568eedc228a8d2ea44197a45ba",
+        "titulo": "Versão de Clark Gable feita por IA estrela novela vertical",
+        "resumo": "Versão de Clark Gable feita por IA estrela novela vertical; entenda",
+        "link": "https://www.omelete.com.br/filmes/versao-feita-por-ia-clark-gable-novela-vertical",
+        "imagem": "https://cdn.ome.lt/r1tKw4w0GqOOfN1fxTSQEyV55q8=/970x0/smart/filters:format(webp)/extras/conteudos/clarkgable.webp",
+        "fonte": "Omelete",
+        "data": "2026-12-19"
+      },
+      {
+        "id": "9fcb476eb5b2733cc220aa8864094a98",
+        "titulo": "MC Carol se despede de Quem Ama Cuida e faz balanço de sua primeira novela",
+        "resumo": "MC Carol se despede de 'Quem Ama Cuida' e faz balanço de sua primeira novela",
+        "link": "https://noticiasdatv.uol.com.br/noticia/novelas/mc-carol-se-despede-de-quem-ama-cuida-e-faz-balanco-de-sua-primeira-novela-161181",
+        "imagem": "https://imguol.com/c/parceiros/04/2026/12/19/mc-carol-como-mirtes-em-sua-ultima-cena-de-quem-ama-cuida-cantora-se-despediu-da-novela-1797675265067_v2_300x225.jpg",
+        "fonte": "Uol",
+        "data": "2026-12-19"
+      },
       {
         "id": "8e28528bb15254487cd2a9b960f8e6af",
         "titulo": "Regulação dos streamings pode deixar Netflix, Prime Video e Disney+ mais caros?",
@@ -167,97 +194,70 @@
         "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/tailandia.jpg",
         "fonte": "Veja",
         "data": "2026-12-19"
-      },
-      {
-        "id": "5b7837cae362ed5a5e7db5bf63e4e211",
-        "titulo": "Feminino: Ludmila é a personagem do 15º episódio da série Crias da Colina, da VascoTV; assista",
-        "resumo": "CRIAS DA COLINA - LUDMILA - EP.15 | VASCOTV Fonte: Youtube oficial do Vasco Vasco Feminino @vasco_feminino Lapidada em São Januário, a 𝓬𝓻𝓲𝓪 Ludmila conta a sua trajetória no futebol e a gratidão pelo Vasco da…",
-        "link": "https://www.netvasco.com.br/n/398659/feminino-ludmila-e-a-personagem-do-15-episodio-da-serie-crias-da-colina-da-vascotv-assista",
-        "imagem": "https://i.ytimg.com/vi/sXFgfe05VMo/maxresdefault.jpg",
-        "fonte": "Netvasco",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "febcaeff4cad45efae20ce5873eb06d5",
-        "titulo": "Feminino: Ludmila é a personagem do 14º episódio da série Crias da Colina, da VascoTV; assista",
-        "resumo": "CRIAS DA COLINA - LUDMILA - EP.15 | VASCOTV Fonte: Youtube oficial do Vasco Vasco Feminino @vasco_feminino Lapidada em São Januário, a 𝓬𝓻𝓲𝓪 Ludmila conta a sua trajetória no futebol e a gratidão pelo Vasco da…",
-        "link": "https://www.netvasco.com.br/n/398659/feminino-ludmila-e-a-personagem-do-14-episodio-da-serie-crias-da-colina-da-vascotv-assista",
-        "imagem": "https://i.ytimg.com/vi/sXFgfe05VMo/maxresdefault.jpg",
-        "fonte": "Netvasco",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "82448c159f12aa3729fc80502d854dd3",
-        "titulo": "Pablo & Luisão conquista feito impressionante e mantém liderança no Globoplay",
-        "resumo": "Série de Paulo Vieira amplia alcance na segunda temporada e reforça o sucesso do humor brasileiro",
-        "link": "https://ofuxico.com.br/noticias/pablo-luisao-conquista-feito-impressionante-e-mantem-lideranca-no-globoplay/",
-        "imagem": "https://ofuxico.com.br/wp-content/uploads/2026/12/pablo-e-luisao.jpg?resize=1200,675",
-        "fonte": "Ofuxico",
-        "data": "2026-12-19"
       }
     ],
     "shows": [
       {
-        "id": "d9b35ffb0703b2ab1b6f3b20a7635487",
-        "titulo": "Justiça manda governo Lula dar detalhes de show de Roger Waters na posse",
-        "resumo": "A Justiça Federal do Rio determinou que o governo Lula apresente detalhes sobre os recursos visuais previstos para o show de Roger Waters na festa de posse presidencial, marcada para 5 de janeiro. A decisão atende a…",
-        "link": "https://oantagonista.com.br/brasil/justica-manda-governo-lula-dar-detalhes-de-show-de-roger-waters-na-posse/",
-        "imagem": "https://cdn.oantagonista.com/uploads/2026/11/roger-waters.jpg",
-        "fonte": "O Antagonista",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "d26c6ef75cd4495907786482235297a8",
-        "titulo": "Sesc Parque Dom Pedro II é inaugurado em São Paulo com shows gratuitos, teatro, exposição histórica e projeto arquitetônico premiado",
-        "resumo": "Representantes no evento de inauguração do Sesc Dom Pedro II O post Sesc Parque Dom Pedro II é inaugurado em São Paulo com shows gratuitos, teatro, exposição histórica e projeto arquitetônico premiado apareceu…",
-        "link": "https://www.gazetasp.com.br/entretenimento/sesc-parque-dom-pedro-ii-e-inaugurado-em-sao-paulo-com-shows-gratuitos-teatro-exposicao-historica-e-projeto-arquitetonico-premiado/",
-        "imagem": "https://cdn.gazetasp.com.br/uploads/2026/12/sesc-dom-pedro-II-2-649x365.jpg",
-        "fonte": "Gazetasp Br",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "b51ba0669823b896586d7aac69b39680",
-        "titulo": "Venda de ingressos para show de Shakira em Salvador será retomada; saiba quando",
-        "resumo": "O show da artista acontecerá no dia 6 de janeiro, na Arena Acelen Fonte Nova. Os ingressos podem ser encontrados a partir de R$ 690 a pista.",
-        "link": "https://www.bahianoticias.com.br/holofote/noticia/86602-venda-de-ingressos-para-show-de-shakira-em-salvador-sera-retomada-saiba-quando",
-        "imagem": "https://www.bahianoticias.com.br/fotos/holofote_noticias/86602/IMAGEM_NOTICIA_original.jpg",
-        "fonte": "Bahia Notícias",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "b586ba0c736ab301a63d56b4d466b8a9",
-        "titulo": "Jorge e Mateus cancelam show no Festival Virada Salvador 2027",
-        "resumo": "Dupla sertaneja desiste de apresentação em Salvador após polêmica envolvendo apoio político de Jorge a Flávio Bolsonaro The post Jorge e Mateus cancelam show no Festival Virada Salvador 2027 appeared first on Diário…",
-        "link": "https://www.dm.com.br/entretenimento/jorge-e-mateus-cancelam-show-no-festival-virada-salvador-2027/",
-        "imagem": "https://www.dm.com.br/wp-content/uploads/2026/12/jorge-e-mateus.avif",
-        "fonte": "Diário Da Manhã",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "5ef6f14e52bb71e57c410259abd28bd3",
-        "titulo": "Produtoras devolvem ingressos após cancelamento de show de Shakira em Balneário Camboriú",
-        "resumo": "Valores para a apresentação em Balneário Camboriú chegam a R$ 2.810; ressarcimento por cartão ocorre em até dez dias",
-        "link": "https://www.brasil247.com/cultura/produtoras-devolvem-ingressos-apos-cancelamento-de-show-de-shakira-em-balneario-camboriu/",
-        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/20220526120524_0087286ab3f2099cb08501e177b64da61a389733d3c3c9730d32ae4009c4a14c-e1797694695396-pauta.jpg",
+        "id": "8e175288021f94319eeba5caf6553227",
+        "titulo": "CMG apresenta mascotes da Gala do Festival da Primavera de 2027",
+        "resumo": "O Grupo de Mídia da China (CMG) apresentou nesta quinta-feira (17), em Beijing, os mascotes da Gala do Festival da Primavera de 2027, durante a cerimônia de lançamento do do plano de cooperação",
+        "link": "https://www.brasil247.com/china/cmg-apresenta-mascotes-da-gala-do-festival-da-primavera-de-2027/",
+        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/1797563791094_816.jpg",
         "fonte": "Brasil 247",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "bbf5cb45e95e83ee268d8b592db7a4a9",
+        "titulo": "Show do CPM 22 expõe demanda por eventos de rock em Salvador",
+        "resumo": "O cenário do rock em Salvador voltou ao centro do debate na noite deste sábado, 19, durante a passagem da turnê de 30 anos do CPM 22 pela Arena A TARDE. Dentro do espaço, o público e profissionais ligados à música…",
+        "link": "https://atarde.com.br/musica/show-do-cpm-22-expoe-demanda-por-eventos-de-rock-em-salvador-1413232",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/show-do-cpm-22-expoe-demanda-por-eventos-de-rock-e0141323200202612192124.jpg?xid=7525584",
+        "fonte": "A Tarde",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "91d189583fbf2513e316db494a7a990f",
+        "titulo": "Justiça aciona governo por detalhes do show de Roger Waters na posse de Lula",
+        "resumo": "Justiça Federal deu dez dias para a coordenação da posse informar cenário, figurinos, projeções e outros elementos do show de Roger Waters.",
+        "link": "https://www.diariodocentrodomundo.com.br/justica-aciona-governo-por-detalhes-do-show-de-roger-waters-na-posse-de-lula/",
+        "imagem": "https://www.diariodocentrodomundo.com.br/wp-content/uploads/2026/12/imagem-principal-justica-detalhes-show-roger-waters-posse-lula-roger-waters-1.webp",
+        "fonte": "Dcm",
         "data": "2026-12-19"
       },
       {
-        "id": "e4f16fbfdb4f1977307aab986d9a68de",
-        "titulo": "Após 20 anos de carreira, Luan Santana vai reduzir agenda de shows em 2027",
-        "resumo": "Sertanejo quer aproveitar mais tempo ao lado da filha Serena e das pessoas que ama; 2027 será o ano com menos apresentações de sua carreira. O post Após 20 anos de carreira, Luan Santana vai reduzir agenda de shows…",
-        "link": "https://diariodopara.com.br/entretenimento/apos-20-anos-de-carreira-luan-santana-vai-reduzir-agenda-de-shows-em-2027/",
-        "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_SaveClip_App_782997289_28353705810892210_2094614968715310889_n.jpg",
-        "fonte": "Diário Do Pará",
+        "id": "0ea735070f55098f23dadd696d8ad8bc",
+        "titulo": "Show de Shakira em Salvador retoma venda de ingressos após cancelamento em Balneário Camboriú",
+        "resumo": "Na sexta-feira, 18, o show em Balneário Camboriú, que seria realizado no réveillon, foi oficialmente cancelado, por conta de \"uma série de descumprimentos contratuais e atrasos operacionais\"",
+        "link": "https://www.folhape.com.br/noticias/show-de-shakira-em-salvador-retoma-venda-de-ingressos-apos/530828/",
+        "imagem": "https://cdn.folhape.com.br/img/c/800/600/dn_arquivo/2026/09/whatsapp-image-2026-09-24-at-113427.jpg",
+        "fonte": "Folha De Pernambuco",
         "data": "2026-12-19"
       },
       {
-        "id": "553f64fed0fe0e0b6288190a78f29203",
-        "titulo": "Show de Shakira cancelado em Balneário Camboriú: veja como receber o reembolso",
-        "resumo": "Os fãs que compraram ingressos para o show que Shakira faria na noite de Réveillon, em Balneário Camboriú (SC), terão direito à devolução dos valores pagos. Com o cancelamento oficial da apresentação, anunciado neste…",
-        "link": "https://oglobo.globo.com/cultura/noticia/2026/12/19/show-de-shakira-cancelado-em-balneario-camboriu-veja-como-receber-o-reembolso.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/sqd9U1QQIgVWAAmsvNYmJ9kme7c=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/T/r/BhBBXJT7qdscHYpjAGRg/731572907-18616957921011190-5933248827118551950-n.jpg",
-        "fonte": "O Globo",
+        "id": "ce999fba3c375b0cf4ca46818ff822fa",
+        "titulo": "Show de Shakira em Fortaleza: ingressos vão ser reemitidos, diz produtora local",
+        "resumo": "Os ingressos para o show da cantora Shakira em Fortaleza vão ser reemitidos. A informação foi repassada pela produtora Multi Entretenimento, que faz parte do grupo Arte Produções, neste sábado (19). \"Os ingressos…",
+        "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/19/show-de-shakira-fortaleza-produtora-local-ingressos.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/jTTGi-eVNtkxUuW1Yl6w3o43Yvk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/l/L0jwBbQzSyyzAhgprdZw/2026-05-03t022542z-1044250116-rc2e1lam01t4-rtrmadp-3-music-shakira-brazil.jpg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-19"
+      },
+      {
+        "id": "325e54f8778a850424bc8621601e72a3",
+        "titulo": "Festival Raízes em Cena reúne música sinfônica e cultura rural em Bom Jesus do Itabapoana",
+        "resumo": "Bom Jesus do Itabapoana recebe concerto sinfônico gratuito neste sábado A Orquestra Sinfônica Vale do Itabapoana (OSV) se apresenta neste sábado (19), a partir das 20h30, na Praça Governador Portela, em Bom Jesus do…",
+        "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/19/festival-raizes-em-cena-reune-musica-sinfonica-e-cultura-rural-em-bom-jesus-do-itabapoana.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/rbaYWiQhZI27aSfY9Pg8xczc4aU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/9/no08y6QGA7vwIFfUKroA/orquestrsa-2.jpg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-19"
+      },
+      {
+        "id": "fc22a413d03cf4a11c6d23518e1238f9",
+        "titulo": "Show de Shakira é cancelado em Balneário Camboriú",
+        "resumo": "Apresentações seguem confirmadas em Cariacica, Salvador e Fortaleza",
+        "link": "https://tribunaonline.com.br/brasil/show-de-shakira-cancelado/",
+        "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/shakira-1.jpg",
+        "fonte": "Tribuna Online",
         "data": "2026-12-19"
       }
     ]
