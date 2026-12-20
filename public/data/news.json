@@ -16,6 +16,22 @@
     "tema": "tema-a"
   },
   {
+    "id": "2004055",
+    "titulo": "Control Resonant eleva o nível dos mundos abertos ao ir para o subsolo",
+    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nSpoilers de Control Resonant, Elden Ring, The Legend of Zelda: Tears of the Kingdom,",
+    "tituloOriginal": "Control Resonant Raises The Bar On Open Worlds Going Underground",
+    "traduzido": true,
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
+    "data": "2026-12-20",
+    "link": "https://www.gamespot.com/articles/control-resonant-raises-the-bar-on-open-worlds-going-underground/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Control-Resonant-4_d3a2c4.jpg?w=300",
+    "destaque": false,
+    "sigla": "CR",
+    "tema": "tema-f"
+  },
+  {
     "id": "e1add218-9346-4990-9fde-a65782a98b3c",
     "titulo": "O chefe do estúdio de Yakuza responde após causar controvérsia ao dizer que \"não se importaria\" se as fãs do sexo feminino da RGG fossem embora",
     "resumo": "O chefe do estúdio Ryu Ga Gotoku, Masayoshi Yokoyama, emitiu uma resposta pública depois de dizer que \"não se importaria\" se as mulheres deixassem a comunidade Yakuza, e isso não parece estar caindo bem entre os fãs.",
@@ -93,7 +109,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/chikorita-img-2-2x.webp?w=300",
     "destaque": false,
     "sigla": "PP",
-    "tema": "tema-f"
+    "tema": "tema-a"
   },
   {
     "id": "2008942",
@@ -109,7 +125,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-Family-Games.jpg?w=300",
     "destaque": false,
     "sigla": "TB",
-    "tema": "tema-b"
+    "tema": "tema-c"
   },
   {
     "id": "2005763",
@@ -125,22 +141,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/2026-Best-Board-Games.jpg?w=300",
     "destaque": false,
     "sigla": "TN",
-    "tema": "tema-c"
-  },
-  {
-    "id": "2009867",
-    "titulo": "Novo filme de Halo e série de TV de Warcraft anunciados pela Skydance",
-    "resumo": "A Skydance e o Xbox anunciaram na sexta-feira um acordo para expandir sua parceria existente com um novo filme de Halo e uma série de TV de Warcraft. A Skydance já estava trabalhando com o Xbox no filme de Call of Duty, e agora a Skydance também...",
-    "tituloOriginal": "New Halo Movie And Warcraft TV Series Announced By Skydance",
-    "traduzido": true,
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-19",
-    "link": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Halo.jpg?w=300",
-    "destaque": false,
-    "sigla": "NH",
     "tema": "tema-d"
   },
   {
@@ -157,6 +157,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
     "destaque": false,
     "sigla": "EG",
-    "tema": "tema-a"
+    "tema": "tema-b"
   }
 ]
