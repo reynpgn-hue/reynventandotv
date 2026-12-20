@@ -22,7 +22,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=20261219c">
+<link rel="stylesheet" href="styles.css?v=20261220a">
 </head>
 <body>
 
@@ -43,6 +43,7 @@
       <a href="#musica">Música e shows</a>
       <a href="#comunidade">Bate-papo</a>
       <a href="#ao-vivo">Ao vivo</a>
+      <a href="loja.html" class="nav-loja">🛒 Loja</a>
     </div>
     <div class="live-badge"><span class="live-dot"></span> AO VIVO</div>
   </nav>
@@ -255,32 +256,7 @@
   </div>
 </section>
 
-<!-- ===== LOJA DE AFILIADOS (COMEÇA AQUI) ===== -->
-<link rel="stylesheet" href="loja.css?v=20261219c">
-
-<section class="section" id="loja" aria-labelledby="loja-titulo">
-  <div class="section-inner">
-    <div class="section-head">
-      <div>
-        <h2 class="display" id="loja-titulo">Loja da Reynventando</h2>
-        <div class="mini-gradient"></div>
-      </div>
-    </div>
-
-    <p class="loja-aviso">
-      Estes produtos são escolhas nossas. Alguns links são de afiliados: se você comprar por eles,
-      a Reynventando TV ganha uma comissão, <strong>sem custo extra para você</strong>.
-      <span id="loja-amazon">Como um Associado Amazon, ganho com compras qualificadas.</span>
-      Preços e estoque mudam, então confira na página da loja.
-    </p>
-
-    <div class="loja-filtros" id="loja-filtros" role="group" aria-label="Categorias de produtos"></div>
-    <div class="loja-grid" id="loja-grid"></div>
-  </div>
-</section>
-
-<script src="loja.js?v=20261219c" defer></script>
-<!-- ===== LOJA DE AFILIADOS (TERMINA AQUI) ===== -->
+<!-- A loja agora fica em loja.html (link "Loja" no menu do topo). -->
 
 <section class="section manifesto" id="sobre">
   <div class="section-inner">
@@ -315,6 +291,7 @@
           <a href="#noticias-extra">Além dos games</a>
         </div>
         <div>
+          <a href="loja.html">Loja</a>
           <a href="#sobre">Sobre</a>
           <a href="#">Sugerir pauta</a>
           <a href="#">Contato</a>
@@ -328,8 +305,11 @@
   </div>
 </footer>
 
-<script src="app.js?v=20261219c"></script>
+<script src="app.js?v=20261220a"></script>
 <script src="community.js?v=20261219c"></script>
+<!-- Pop-up pequeno com um produto da loja (canto inferior direito). Para tirar, apague as 2 linhas abaixo. -->
+<link rel="stylesheet" href="loja-popup.css?v=20261220a">
+<script src="loja-popup.js?v=20261220a" defer></script>
 <!-- Tema de Natal: liga sozinho de 1/dez a 6/jan. Para desligar, veja o topo de natal/natal.js ou apague esta linha. -->
 <script src="natal/natal.js?v=20261219d"></script>
 </body>

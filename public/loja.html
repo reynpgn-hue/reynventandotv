@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<script>
+  // Quem abrir o site sem cadeado (http://) é levado na hora para a versão com cadeado (https://).
+  if (location.protocol === 'http:' && /(^|\.)reynventando\.com\.br$/.test(location.hostname)) {
+    location.replace('https://www.reynventando.com.br' + location.pathname + location.search + location.hash);
+  }
+</script>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loja da Reynventando — Reynventando TV</title>
+<meta name="description" content="Headsets, periféricos e equipamentos gamer escolhidos pela Reynventando TV, com links para as lojas parceiras.">
+<link rel="canonical" href="https://www.reynventando.com.br/loja.html">
+<meta property="og:url" content="https://www.reynventando.com.br/loja.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Reynventando TV">
+<meta property="og:title" content="Loja da Reynventando — Reynventando TV">
+<meta property="og:image" content="https://www.reynventando.com.br/assets/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=20261220a">
+<link rel="stylesheet" href="loja.css?v=20261220a">
+</head>
+<body>
+
+<!-- Mesmo cabeçalho da página inicial. Os links levam de volta para as seções de lá. -->
+<header>
+  <div class="ticker-outer">
+    <div class="ticker-track" id="ticker-track">
+      <!-- app.js injeta os títulos aqui -->
+    </div>
+  </div>
+  <nav class="nav">
+    <a class="logo" href="index.html" aria-label="Reynventando TV, voltar para o início">
+      <img src="assets/logo.png" alt="Reynventando TV" class="logo-img">
+    </a>
+    <div class="navlinks">
+      <a href="index.html#destaque">Games</a>
+      <a href="index.html#tecnologia">Tecnologia</a>
+      <a href="index.html#filmes-series">Filmes e séries</a>
+      <a href="index.html#musica">Música e shows</a>
+      <a href="index.html#comunidade">Bate-papo</a>
+      <a href="index.html#ao-vivo">Ao vivo</a>
+      <a href="loja.html" class="nav-loja" aria-current="page">🛒 Loja</a>
+    </div>
+    <div class="live-badge"><span class="live-dot"></span> AO VIVO</div>
+  </nav>
+</header>
+
+<main>
+<!-- ===== TOPO DA LOJA ===== -->
+<section class="loja-topo">
+  <div class="section-inner">
+    <a href="index.html" class="loja-voltar">← Voltar para as notícias</a>
+    <span class="eyebrow">// ESCOLHAS DA CASA</span>
+    <h1 class="display">Loja da <span class="accent">Reynventando</span></h1>
+    <p class="loja-topo-sub">
+      Os equipamentos que a gente usa e recomenda. Você escolhe aqui e finaliza a compra
+      direto na loja parceira, com a entrega e a garantia dela.
+    </p>
+  </div>
+</section>
+
+<!-- ===== LOJA DE AFILIADOS ===== -->
+<section class="section" id="loja" aria-label="Produtos da loja">
+  <div class="section-inner">
+    <p class="loja-aviso">
+      Estes produtos são escolhas nossas. Alguns links são de afiliados: se você comprar por eles,
+      a Reynventando TV ganha uma comissão, <strong>sem custo extra para você</strong>.
+      <span id="loja-amazon">Como um Associado Amazon, ganho com compras qualificadas.</span>
+      Preços e estoque mudam, então confira na página da loja.
+    </p>
+
+    <div class="loja-filtros" id="loja-filtros" role="group" aria-label="Categorias de produtos"></div>
+    <div class="loja-grid" id="loja-grid"></div>
+  </div>
+</section>
+</main>
+
+<div class="gradient-bar"></div>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-top">
+      <div>
+        <a class="logo" href="index.html" style="margin-bottom:14px;">
+          <img src="assets/logo.png" alt="Reynventando TV" class="logo-img">
+        </a>
+        <p class="footer-desc">Reynventando TV é um canal de notícias sobre games, lançamentos, hardware e cultura gamer.</p>
+      </div>
+      <div class="footer-cols">
+        <div>
+          <a href="index.html#destaque">Games</a>
+          <a href="index.html#reportagens">Reportagens</a>
+          <a href="index.html#arquivo">Arquivo</a>
+          <a href="index.html#noticias-extra">Além dos games</a>
+        </div>
+        <div>
+          <a href="loja.html">Loja</a>
+          <a href="index.html#sobre">Sobre</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 Reynventando TV. Todos os direitos reservados.</span>
+      <span>Feito com 🎮 por @r3ynd4</span>
+    </div>
+  </div>
+</footer>
+
+<script src="app.js?v=20261220a"></script>
+<script src="loja.js?v=20261220a" defer></script>
+<!-- Tema de Natal: liga sozinho de 1/dez a 6/jan. -->
+<script src="natal/natal.js?v=20261219d"></script>
+</body>
+</html>
