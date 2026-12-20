@@ -1,0 +1,67 @@
+/* ---------------------------------------------------------
+   loja-popup.css — pop-up pequeno com um produto da loja
+   Canto inferior direito. O botão de neve do Natal fica no
+   canto esquerdo, então os dois não se cobrem.
+   --------------------------------------------------------- */
+
+.lpop{
+  position:fixed; right:16px; bottom:16px; z-index:60;
+  width:340px; max-width:calc(100vw - 32px);
+  display:flex; gap:12px; align-items:stretch;
+  padding:12px; padding-right:34px;
+  background:rgba(20,22,28,0.94); backdrop-filter:blur(10px);
+  border:1px solid var(--line,#23262f); border-radius:16px;
+  box-shadow:0 18px 48px rgba(0,0,0,0.55);
+  opacity:0; transform:translateY(16px) scale(0.98);
+  transition:opacity .3s ease, transform .3s ease;
+  pointer-events:none;
+}
+.lpop::before{ /* fio colorido no topo, igual ao do site */
+  content:""; position:absolute; left:16px; right:16px; top:-1px; height:2px;
+  background:var(--gradient); border-radius:2px;
+}
+.lpop.lpop-on{ opacity:1; transform:none; pointer-events:auto; }
+
+.lpop-fechar{
+  position:absolute; top:6px; right:8px;
+  width:26px; height:26px; border:0; border-radius:50%;
+  background:transparent; color:var(--text-dim,#9a9ca5);
+  font-size:20px; line-height:1; cursor:pointer;
+}
+.lpop-fechar:hover{ color:var(--text,#f5f3ee); background:rgba(255,255,255,0.06); }
+.lpop-fechar:focus-visible{ outline:2px solid var(--cyan,#00d9c0); outline-offset:2px; }
+
+.lpop-foto{
+  flex:0 0 84px; height:84px; border-radius:10px; overflow:hidden;
+  background:#fff; display:grid; place-items:center; font-size:1.8rem;
+}
+.lpop-foto img{ width:100%; height:100%; object-fit:contain; padding:6px; }
+
+.lpop-corpo{ min-width:0; display:flex; flex-direction:column; gap:3px; }
+.lpop-rotulo{
+  font-family:'JetBrains Mono', monospace; font-size:.66rem; letter-spacing:1.5px;
+  text-transform:uppercase; color:var(--yellow,#ffd23f);
+}
+.lpop-nome{
+  font-size:.86rem; font-weight:600; line-height:1.3; color:var(--text,#f5f3ee);
+  display:-webkit-box; -webkit-line-clamp:2; -webkit-box-orient:vertical; overflow:hidden;
+}
+.lpop-preco{ font-size:.8rem; color:var(--text-dim,#9a9ca5); }
+.lpop-acoes{ display:flex; align-items:center; gap:12px; margin-top:auto; padding-top:6px; }
+.lpop-cta{
+  font-weight:700; font-size:.78rem; color:#111; background:var(--yellow,#ffd23f);
+  padding:6px 12px; border-radius:999px; transition:transform .15s ease;
+}
+.lpop-cta:hover{ transform:translateY(-1px); }
+.lpop-loja{ font-size:.78rem; color:var(--text-dim,#9a9ca5); text-decoration:underline; text-underline-offset:3px; }
+.lpop-loja:hover{ color:var(--text,#f5f3ee); }
+
+/* celular: sobe um pouco para não cobrir o botão de neve do Natal */
+@media (max-width:560px){
+  .lpop{ right:12px; left:12px; width:auto; max-width:none; bottom:62px; }
+  .lpop-foto{ flex-basis:72px; height:72px; }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .lpop{ transition:none; }
+}
