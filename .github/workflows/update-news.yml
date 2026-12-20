@@ -31,6 +31,9 @@ jobs:
 
       - name: Buscar notícias e gerar news.json
         working-directory: ./ingest
+        env:
+          # opcional: e-mail para aumentar a cota grátis de tradução da MyMemory
+          MYMEMORY_EMAIL: ${{ secrets.MYMEMORY_EMAIL }}
         run: node fetch-news.js
 
       - name: Salvar o news.json (se mudou algo)
