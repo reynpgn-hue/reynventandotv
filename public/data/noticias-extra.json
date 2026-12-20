@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-20T12:52:13.231Z",
+  "atualizadoEm": "2026-12-20T21:55:35.734Z",
   "categorias": {
     "tecnologia": [
+      {
+        "id": "1138d7ff3fe9dad3a1375e5b55df67e7",
+        "titulo": "Documento do carro em versão digital pode ser apresentado pelo celular na fiscalização, e a lei dispensa o porte do papel quando o agente consegue consultar o sistema",
+        "resumo": "Muitos motoristas ainda guardam o documento do carro dobrado no porta-luvas. O CRLV digital, porém, pode ficar no celular e ser apresentado em blitz, além de poder ser impresso em papel comum sempre que necessário. O…",
+        "link": "https://oantagonista.com.br/ladooa/entretenimento/documento-do-carro-em-versao-digital-pode-ser-apresentado-pelo-celular-na-fiscalizacao-e-a-lei-dispensa-o-porte-do-papel-quando-o-agente-consegue-consultar-o-sistema/",
+        "imagem": "https://cdn.oantagonista.com/uploads/2026/12/o-documento-do-carro-pode-ficar-no-celular-3023-1.jpg",
+        "fonte": "O Antagonista",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "3cc0f039e5796b9df03c40e86836ff4f",
+        "titulo": "Marcelo Neri explora inteligência artificial e consciência em novo romance",
+        "resumo": "As relações entre inteligência artificial (IA), consciência humana, desenvolvimento tecnológico e espiritualidade orientam a narrativa de “O Mentor da Nova Era”, segundo romance do empresário e mentor executivo…",
+        "link": "https://diariodocomercio.com.br/negocios/marcelo-neri-ia-consciencia-romance/",
+        "imagem": "https://diariodocomercio.com.br/wp-content/uploads/2026/12/marcelo-neri.jpg",
+        "fonte": "Diariodocomercio Br",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "4ba8ad8e5c3c75ada02215130044301b",
+        "titulo": "Automóveis, tecnologia e a conquista dos mercados",
+        "resumo": "Uma trajetória de mais de dois séculos revela como as montadoras usaram inovação, diferenciação e posicionamento para conquistar consumidores",
+        "link": "https://www.em.com.br/colunistas/rogerio-tobias/2026/12/7557178-automoveis-tecnologia-e-a-conquista-dos-mercados.html",
+        "imagem": "https://midias.em.com.br/_midias/jpg/2026/12/18/f-68469502.jpeg",
+        "fonte": "Jornal Estado De Minas",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "bcf3e9922ef7355e908fc16abb61e00b",
+        "titulo": "REDMAGIC 12 Pro: esse celular te ajuda a JOGAR MELHOR!",
+        "resumo": "REDMAGIC 12 Pro: como o celular gamer com refrigeração líquida e 185 Hz entrega desempenho extremo",
+        "link": "https://www.mundoconectado.com.br/smartphones/redmagic-12-pro-vale-a-pena/",
+        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/RedMagic-site-640x400.png",
+        "fonte": "Mundo Conectado",
+        "data": "2026-12-20"
+      },
       {
         "id": "8a12668b3174cd17f5609590d320b6a7",
         "titulo": "Tecnologia diferencia gêmeos no reconhecimento facial dos estádios",
@@ -28,110 +64,110 @@
         "imagem": "https://conjur.com.br/wp-content/uploads/2020/11/ricardo-villas-boas-cueva-tarja1.jpeg",
         "fonte": "Consultor Jurídico",
         "data": "2026-12-19"
-      },
-      {
-        "id": "2714951b8f037d68e70a20f9c65b63ed",
-        "titulo": "Inmetro fortalece cooperação com Alemanha em metrologia e tecnologia",
-        "resumo": "Missão institucional buscou novos projetos em inteligência artificial, energia renovável e inovação digital",
-        "link": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/inmetro-fortalece-cooperacao-com-alemanha-em-metrologia-e-tecnologia/",
-        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/19161635/fonte-01a28fb9-e505-7489-804f-21f67e27ba9b.png",
-        "fonte": "Jornal De Brasília",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "108aebfbe6649a1451e69ac7ec4b0cd6",
-        "titulo": "Usuários desconectam o Muse do WhatsApp pelo celular principal",
-        "resumo": "Quem não quer ter o Muse por perto no WhatsApp consegue desligar o assistente de inteligência artificial da Meta direto nas configurações do aplicativo. A remoção encerra na hora o acesso do agente à conta e bloqueia…",
-        "link": "https://www.mixvale.com.br/2026/12/19/usuarios-desconectam-o-muse-do-whatsapp-pelo-celular-principal/",
-        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/10/aplicativo-muse-runrun2-shutterstock-com.jpg",
-        "fonte": "Mix Vale",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "8c31f01bd65435a752720e9327cf916d",
-        "titulo": "Estados Unidos estudam adotar inteligência artificial no controle do tráfego aéreo",
-        "resumo": "Bryan Bedford, administrador da FAA, liderou a iniciativa, que ainda está na fase inicial, informou o jornal 'The New York Times'",
-        "link": "https://veja.abril.com.br/mundo/estados-unidos-estudam-adotar-inteligencia-artificial-no-controle-do-trafego-aereo/",
-        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/11/GettyImages-2305012177.jpg",
-        "fonte": "Veja",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "f5c029bb876d292ab2941a87018dbbcb",
-        "titulo": "Preocupado com IA, segundo engenheiro do Google deixa cargo em menos de um mês",
-        "resumo": "Na visão do funcionário, a área não está no caminho certo para resolver questões de segurança ou relativas à interpretabilidade da tecnologia",
-        "link": "https://www.cnnbrasil.com.br/economia/money/inteligencia-artificial/preocupado-com-a-ia-2o-engenheiro-do-google-deixa-cargo-em-menos-de-um-mes/",
-        "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/08/alphabet.jpg?w=1200&h=1200&crop=1",
-        "fonte": "Cnn Brasil",
-        "data": "2026-12-19"
       }
     ],
     "filmes": [
       {
-        "id": "2529fda808ea2b9d7eb18d64815d7818",
-        "titulo": "Canal Brasil - Filmes em destaque na programação de 21 a 27 de dezembro",
-        "resumo": "Serrão - Foto: DivulgaçãoConheça os filmes em destaque na programação do Canal Brasil de 21 a 27 de dezembro. SEGUNDA-FEIRA, 21 DE DEZEMBROTítulo: Morte E Vida Madalena (2026) (86')Tag: CoproduçãoHorário: 21 de…",
-        "link": "https://www.ouniversodatv.com/2026/12/canal-brasil-filmes-em-destaque-na_01429793987.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhyAa5-NYOapPyqziJQHklqWx-0wqjZNoov2svQcpRm0NoVuVgYVzDyFSb3VN3SRNKJENnufra0O7_vtcn-sRtGEpr-XlvvStAVecadN8fdqhG4gkJcoV6ywA5E5KUd0viurSpeNUrGf0mWzZSQXkkfh_0T7b5l3Hx-bk6zwzTUk9wcLxip2l455hgqv-M-/s72-w640-h360-c/Serr%C3%A3o-23%20de%20dezembro.jpg",
-        "fonte": "O Universo Da Tv",
-        "data": "2026-12-19"
+        "id": "73eb959cc60a166a82d81f20b1616db1",
+        "titulo": "Filme investigativo escondido na Netflix é ideal para domingo (20/12)",
+        "resumo": "Domingo, 20, é uma boa oportunidade para reservar algumas horas a uma história intensa, daquelas que fazem o espectador tentar desvendar cada detalhe antes dos personagens. Para quem gosta de investigações criminais,…",
+        "link": "https://atarde.com.br/cineinsite/filme-investigativo-escondido-na-netflix-e-ideal-para-domingo-2012-1412658",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/filme-investigativo-escondido-na-netflix-e-ideal-p0141265800202612141809.jpg?xid=7494258",
+        "fonte": "A Tarde",
+        "data": "2026-12-20"
       },
       {
-        "id": "ee24bf0f91daf8acfe8bbe6fb331d723",
-        "titulo": "Quem venceu o Dunesday? Confira os resultados de bilheteria",
-        "resumo": "O confronto foi carinhosamente chamado de DUNESDAY (misturando os títulos Dune e Doomsday), mas e aí? Quem venceu? O post Quem venceu o Dunesday? Confira os resultados de bilheteria apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/quem-venceu-o-dunesday-confira-os-resultados-de-bilheteria/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261213-3303872-0-83968800-1796821226-dunesday.webp",
+        "id": "ddb500202ef17fe7c0f04cdf229ceeb0",
+        "titulo": "Akane-banashi: 2ª temporada ganha trailer oficial",
+        "resumo": "Nova temporada estreia na Netflix em 9 de janeiro O post Akane-banashi: 2ª temporada ganha trailer oficial apareceu primeiro em O Vício.",
+        "link": "https://ovicio.com.br/akane-banashi-2a-temporada-ganha-trailer-oficial/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261220-akane-banashi-natsuki-hanae-como-rokuro-kashiwaya-ovicio.webp",
         "fonte": "O Vício",
-        "data": "2026-12-19"
+        "data": "2026-12-20"
       },
       {
-        "id": "4281a4ce9ce42de1b315132fd8380aeb",
-        "titulo": "Tom Hanks recusou até um convite de Steven Spielberg e não quer que façam uma nova versão de um filme clássico: “Deixem-no em paz. É perfeito”",
-        "resumo": "O ator Tom Hanks quer que ninguém mexa em Harvey, a comédia de 1950 dirigida por Henry Koster e estrelada por James Stewart. Em tradução curta, o pedido é: “Deixem-no em paz. É perfeito”. Segundo relatos da época, o…",
-        "link": "https://www.tupi.fm/entretenimento/tom-hanks-recusou-ate-convite-steven-spielberg-nao/",
-        "imagem": "https://www.tupi.fm/wp-content/uploads/2026/12/tom-hanks-recusou-ate-convite-steven-spielberg-nao-capa-r1.jpg",
-        "fonte": "Super Rádio Tupi",
-        "data": "2026-12-19"
+        "id": "28ce90c4370bd3258272458c3c97da14",
+        "titulo": "Witch Watch: 2ª temporada ganha trailer oficial e previsão de estreia",
+        "resumo": "Mangá original chegou ao fim em novembro O post Witch Watch: 2ª temporada ganha trailer oficial e previsão de estreia apareceu primeiro em O Vício.",
+        "link": "https://ovicio.com.br/witch-watch-2a-temporada-ganha-trailer-oficial-e-previsao-de-estreia/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261220-20261220--t2jghypthrw.jpg",
+        "fonte": "O Vício",
+        "data": "2026-12-20"
       },
       {
-        "id": "1ffe85e1bbe4dc28eacf29a55a50734e",
-        "titulo": "DiCaprio e Angelina Jolie produzem filme sobre Raoni",
-        "resumo": "Quase meio século depois de um documentário apresentar a trajetória do cacique Raoni ao público internacional, uma nova produção cinematográfica levará às telas os últimos anos de vida da liderança indígena…",
-        "link": "https://www.diariodecuiaba.com.br/cidades/dicaprio-e-angelina-jolie-produzem-filme-sobre-raoni/768720",
-        "imagem": "https://diariodecuiaba.nyc3.digitaloceanspaces.com/storage/webdisco/2026/12/19/1200x900/4c0602f27856b577dcaf1d8724ff3b0e-diariodecuiaba-com-br.jpg",
-        "fonte": "Diariodecuiaba",
-        "data": "2026-12-19"
+        "id": "333815035d348284ebf59e1be077b0d6",
+        "titulo": "Nue’s Exorcist: Anime ganha novo trailer",
+        "resumo": "Revelando duas adições ao elenco de dublagem original O post Nue’s Exorcist: Anime ganha novo trailer apareceu primeiro em O Vício.",
+        "link": "https://ovicio.com.br/nues-exorcist-anime-ganha-novo-trailer/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261220-nues-exorcist-elenco-ovicio.webp",
+        "fonte": "O Vício",
+        "data": "2026-12-20"
       },
       {
-        "id": "487fe9ca55144aff4332cd91c8c82b90",
-        "titulo": "Natal na Netflix: Saiba quais filmes estão entre os mais assistidos no Brasil",
-        "resumo": "Ranking da plataforma reúne animações, comédias e aventuras; 'O Grinch' e 'Um Sonho de Férias' estão entre os destaques com temática natalina. O post Natal na Netflix: Saiba quais filmes estão entre os mais…",
-        "link": "https://www.folhabv.com.br/cotidiano/natal-na-netflix-saiba-quais-filmes-estao-entre-os-mais-assistidos-no-brasil/",
-        "imagem": "https://uploads.folhabv.com.br/2026/12/wepmrtmcvag-1.jpg",
-        "fonte": "Folha Bv",
-        "data": "2026-12-19"
+        "id": "160631bab1334511858900b46d78511f",
+        "titulo": "SPY x FAMILY revela pôster do novo filme e previsão de estreia da 4ª temporada",
+        "resumo": "Ambos os lançamentos chegam em 2027 O post SPY x FAMILY revela pôster do novo filme e previsão de estreia da 4ª temporada apareceu primeiro em O Vício.",
+        "link": "https://ovicio.com.br/spy-x-family-revela-poster-do-novo-filme-e-previsao-de-estreia-da-4a-temporada/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261220-spy-x-family-filme-2-ovicio.webp",
+        "fonte": "O Vício",
+        "data": "2026-12-20"
       },
       {
-        "id": "15791aa8cc57537c8bca5e5a71bed873",
-        "titulo": "Não é filme de terror: O fungo ligado a infecção cerebral que mata até 70% dos infectados",
-        "resumo": "Pesquisadores investigam casos da infecção que afeta também pessoas com sistema imunológico saudável",
-        "link": "https://www.abcmais.com/mundo/nao-e-filme-de-terror-o-fungo-ligado-a-infeccao-cerebral-que-mata-ate-70-dos-infectados/",
-        "imagem": "https://midia.gruposinos.com.br/_midias/jpg/2026/12/19/fungo_cladophialophora_bantiana-23003940.jpg",
-        "fonte": "Abc+",
-        "data": "2026-12-19"
+        "id": "2e04092ee323055f3bd9ec94eb3a0e03",
+        "titulo": "DAN DA DAN: Filme em anime é anunciado para 2028",
+        "resumo": "Terceira temporada estreia em julho de 2027 O post DAN DA DAN: Filme em anime é anunciado para 2028 apareceu primeiro em O Vício.",
+        "link": "https://ovicio.com.br/dan-da-dan-filme-em-anime-e-anunciado-para-2028/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261220-dan-da-dan-poster-filme-ovicio.jpg",
+        "fonte": "O Vício",
+        "data": "2026-12-20"
       },
       {
-        "id": "e6db33c34c6c5fc6a43ef4dd94e35295",
-        "titulo": "Halo | História da Bungie, criadora da franquia, será contada em filme com ator de God of War",
-        "resumo": "Halo | História da Bungie, criadora da franquia, será contada em filme com ator de God of War; saiba mais",
-        "link": "https://www.omelete.com.br/filmes/halo-historia-bungie-criadora-franquia-filme-ator-god-of-war",
-        "imagem": "https://cdn.ome.lt/VeftKkpRfLEiGLhGEzzh5fudhcI=/970x0/smart/filters:format(webp)/extras/conteudos/4884.webp",
-        "fonte": "Omelete",
-        "data": "2026-12-19"
+        "id": "9082f98851e26515ff2378b6b9768be8",
+        "titulo": "Mashle: Magia e Músculos | Assista ao novo trailer da 3ª temporada",
+        "resumo": "Apresentando novos temas de abertura e encerramento O post Mashle: Magia e Músculos | Assista ao novo trailer da 3ª temporada apareceu primeiro em O Vício.",
+        "link": "https://ovicio.com.br/mashle-magia-e-musculos-assista-ao-novo-trailer-da-3a-temporada/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261220-20261220--23igck5er1w.jpg",
+        "fonte": "O Vício",
+        "data": "2026-12-20"
       }
     ],
     "series": [
+      {
+        "id": "1d29d8ddbf8b8fedd732c575a352aeb4",
+        "titulo": "Frisco King | \"A violência precisa ser justificada\", diz Samuel L. Jackson sobre a série",
+        "resumo": "Frisco King | \"A violência precisa ser justificada\", diz Samuel L. Jackson sobre a série",
+        "link": "https://www.omelete.com.br/series-tv/frisco-king-a-violencia-precisa-ser-justificada-diz-samuel-l-jackson-sobre-a-serie",
+        "imagem": "https://cdn.ome.lt/Wijw_SBVouANsuUxYCwJl-8KHFc=/970x0/smart/filters:format(webp)/extras/conteudos/FriscoKing_101_PB_0415_0975_RT2.JPG",
+        "fonte": "Omelete",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "295f6fa12ab7565a5825ee3f6ac0128b",
+        "titulo": "Atriz de 'Emily em Paris' não comparece a evento da série ao descobrir que vice-presidente dos EUA está entre convidados",
+        "resumo": "A atriz Lily Collins, que vive a protagonista de \"Emily em Paris\" (Netflix) decidiu não comparecer a um evento que promoveria a temporada final da série na última semana ao descobrir que o vice-presidente americano…",
+        "link": "https://oglobo.globo.com/cultura/noticia/2026/12/20/atriz-de-emily-em-paris-nao-comparece-a-evento-da-serie-ao-descobrir-que-vice-presidente-dos-eua-esta-entre-convidados.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/o6f3AOW_iOqCZaes0prhbadsDXY=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2025/E/l/BE9hPqQGyBWZG597TBZg/gettyimages-2235065958-1-.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "b2a51b8d114d329efeb7b432b7b2afe4",
+        "titulo": "Apple TV prepara janeiro com estreia de Neuromancer, documentário do Fleetwood Mac e novas séries",
+        "resumo": "Conheça as primeiras novidades do Apple TV em 2027 para o mês de Janeiro. O primeiro mês de 2027 chega com grandes estreias e produções imperdíveis: uma aguardada adaptação do premiado clássico da ficção científica…",
+        "link": "https://www.ouniversodatv.com/2026/12/apple-tv-prepara-janeiro-com-estreia-de.html",
+        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim6zJSXgC4lW7MBiMtLK3RQ4AAw9nR6vIvrI9DYoC-CsAfQ0uqIX4B7oduyBil4qr0V7WFNRav9N6WKj80yJyodlAWX3kwoPbiFTJLPDagDrUAfY8npxqYmGXUsuMALLhl1oS0AdZYgjT7zmrGMzJQqhqzyNwIDv2aZGThCc3k2v0N8uHXCdKNjvytzU7Z/s72-w640-h426-c/The_Wanted_Man_Photo_010101.jpg",
+        "fonte": "O Universo Da Tv",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "aec92d6e66af7c082fe79bbf100bec49",
+        "titulo": "Globo estreia três séries em janeiro com histórias de suspense, desaparecimento e relações humanas",
+        "resumo": "Foto: ReproduçãoO mês de janeiro será marcado por três estreias na programação da Globo. No dia 4, chegam à tela o thriller psicológico brasileiro ‘Antártida’, produzido pelos Estúdios Globo em formato de filme e…",
+        "link": "https://www.ouniversodatv.com/2026/12/globo-estreia-tres-series-em-janeiro.html",
+        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgaY9608ZTtJ6mGTlKfrq6Ik486vkDKHSN9MoIC4vb7Ixhfx1XPJkaYQbMm3n9r1cpqtgIKnZcbgzwhgl3YaZXTZUX2cGqQiHXT2QLNmoKSDExMtkjECrM8UDdeP4VsGfEwuNh6yPJy9xSJuHJ2e0CH1DdX7Tr2-LNQr3W7nj-kz00wn9adM0ayQYU-sHa/s72-w640-h430-c/tvglobo.jpg",
+        "fonte": "O Universo Da Tv",
+        "data": "2026-12-20"
+      },
       {
         "id": "b258f7690d5058857a526d3e8b34b7f8",
         "titulo": "Ex-empregada doméstica de Penha, em Santa Catarina, parou na 4ª série, voltou a estudar aos 40 anos, formou-se em Geografia aos 46 e deu aula por 16 anos",
@@ -151,52 +187,61 @@
         "data": "2026-12-19"
       },
       {
-        "id": "9fcb476eb5b2733cc220aa8864094a98",
-        "titulo": "MC Carol se despede de Quem Ama Cuida e faz balanço de sua primeira novela",
-        "resumo": "MC Carol se despede de 'Quem Ama Cuida' e faz balanço de sua primeira novela",
-        "link": "https://noticiasdatv.uol.com.br/noticia/novelas/mc-carol-se-despede-de-quem-ama-cuida-e-faz-balanco-de-sua-primeira-novela-161181",
-        "imagem": "https://imguol.com/c/parceiros/04/2026/12/19/mc-carol-como-mirtes-em-sua-ultima-cena-de-quem-ama-cuida-cantora-se-despediu-da-novela-1797675265067_v2_300x225.jpg",
-        "fonte": "Uol",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "8e28528bb15254487cd2a9b960f8e6af",
-        "titulo": "Regulação dos streamings pode deixar Netflix, Prime Video e Disney+ mais caros?",
-        "resumo": "Após anos de espera, o Senado Federal finalmente aprovou o PL 2.331/2022, o projeto de lei que regula os serviços de streaming no Brasil . A proposta necessita de sanção presidencial e conclui uma luta do mercado…",
-        "link": "https://canaltech.com.br/entretenimento/regulacao-dos-streamings-pode-deixar-netflix-prime-video-disney-mais-caros/",
-        "imagem": "https://tl.ctcdn.com.br/wq2DVmQJXUtJma1T4rF4AX3t4Xw=/1200x675/smart/filters:format(webp):quality(85)/1ba9dc04-a2ff-4502-8f11-cf61d792f3a5.jpg",
-        "fonte": "Canaltech",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "cb31a8b882d2e77a814058402230e45a",
-        "titulo": "MC Carol se despede de sua primeira novela após interpretar Mirtes em Quem Ama Cuida",
-        "resumo": "Chegou ao fim a participação de MC Carol em Quem Ama Cuida! A cantora gravou suas últimas cenas na novela das nove e se despediu da personagem Mirtes, que teve uma trajetória marcada por conflitos familiares e uma…",
-        "link": "https://www.estrelando.com.br/nota/2026/12/19/mc-carol-se-despede-de-sua-primeira-novela-apos-interpretar-mirtes-em-quem-ama-cuida-340767",
-        "imagem": "https://www.estrelando.com.br/uploads/2026/12/19/capa-mc-carol-1797700787.jpg",
-        "fonte": "Estrelando",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "a1385901493451bd93910a8d7be9cf0b",
-        "titulo": "3 séries curtas do Prime Video para ver no fim de semana (19 e 20/12)",
-        "resumo": "Se a ideia é aproveitar o sábado e o domingo para descobrir uma história nova, as séries curtas podem ser a escolha perfeita. Com poucos episódios e tramas que despertam curiosidade desde os primeiros minutos, essas…",
-        "link": "https://atarde.com.br/cineinsite/3-series-curtas-do-prime-video-para-ver-no-fim-de-semana-19-e-2012-1412788",
-        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/3-series-curtas-do-prime-video-para-ver-no-fim-de-0141278800202612151741.jpg?xid=7518923",
-        "fonte": "A Tarde",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "26937e5bc14392626b7cc45118ea41dd",
-        "titulo": "Ex-integrante do Tiny-G segue novo rumo nas séries românticas da Tailândia",
-        "resumo": "Mintthy vive uma boxeadora que se apaixona pela cliente em 'My Boxing Baby', romance entre mulheres com estreia prevista para 2027",
-        "link": "https://veja.abril.com.br/coluna/giro-pelo-oriente/ex-integrante-do-tiny-g-segue-novo-rumo-nas-series-romanticas-da-tailandia/",
-        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/tailandia.jpg",
-        "fonte": "Veja",
+        "id": "f023ba6ebd6110fa05adc3c3e331c8eb",
+        "titulo": "Dica de série: Netflix revisita assassinato de JonBenét Ramsey, caso que chocou os Estados Unidos. Veja o trailer",
+        "resumo": "Com seis episódios, produção estrelada por Melissa McCarthy e Clive Owen recupera a morte de uma menina de seis anos em 1996 e os mistérios de uma investigação que permanece sem solução. O post Dica de série: Netflix…",
+        "link": "https://www.folhabv.com.br/cotidiano/dica-de-serie-netflix-revisita-assassinato-de-jonbenet-ramsey-caso-que-chocou-os-estados-unidos/",
+        "imagem": "https://uploads.folhabv.com.br/2026/12/JonBenet-Ramsey-6-800x450-1.jpg",
+        "fonte": "Folha Bv",
         "data": "2026-12-19"
       }
     ],
     "shows": [
+      {
+        "id": "99fbc55d822b98116bf54c1f2e8eff46",
+        "titulo": "'Não querem a Bárbara Borges lá': ex-paquita pede para participar de show da Xuxa no Maracanã, recebe negativa e ganha ingresso para assistir. 'Não precisava passar por isso'",
+        "resumo": "Há mais de 3 anos, Xuxa deixou de seguir sua ex-paquita Bárbara Borges no Instagram após a ...",
+        "link": "https://www.terra.com.br/diversao/nao-querem-a-barbara-borges-la-ex-paquita-pede-para-participar-de-show-da-xuxa-no-maracana-recebe-negativa-e-ganha-ingresso-para-assistir-nao-precisava-passar-por-isso,82545a7dc64908e7502e19cb333c3a3akfnq66do.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/20/1968059672-5d0911cade84895a-1400x823-2.jpg",
+        "fonte": "Terra",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "d6585e944693b44bbc8d4e794f0bea35",
+        "titulo": "O último voo da nave: 12 momentos para ficar de olho no show da Xuxa",
+        "resumo": "Rainha que é, estrela do espetáculo, Xuxa é quem atrai todas as atenções nos shows que já fez da turnê \"O último voo da nave\". Tem sido assim desde o maiô cavado na estreia, em São Paulo (testemunhamos), até o mais…",
+        "link": "https://oglobo.globo.com/retratos-da-vida/noticia/2026/12/20/o-ultimo-voo-da-nave-12-momentos-para-ficar-de-olho-no-show-da-xuxa.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/ArJjtcn6wXEOTsyCTzCLlsIvE2E=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/4/c/ra1uKlRm2dX4mKPUXu5Q/montagem-1797713541046.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "11e87544f98a3be2b588987b6fc8e3e7",
+        "titulo": "Show de Armandinho lota Largo Irmãos Vetter no Natal da Integração e cantor fala do carinho recebido: “É uma conquista”",
+        "resumo": "Artista se apresentou para milhares de pessoas neste sábado (19) em Campo Bom",
+        "link": "https://www.abcmais.com/regiao/show-de-armandinho-lota-largo-irmaos-vetter-no-natal-da-integracao-e-cantor-fala-do-carinho-recebido-e-uma-conquista/",
+        "imagem": "https://midia.gruposinos.com.br/_midias/jpg/2026/12/20/img_5009_jpg-23004048.jpeg",
+        "fonte": "Abc+",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "827125f00e13568bd88ed56cb7047a13",
+        "titulo": "Marcos e Belutti, talentos do Show de Calouros e pegadinhas natalinas são destaques do Programa Silvio Santos neste domingo (20)",
+        "resumo": "Fotos: Gabriel Cardoso/SBTO Programa Silvio Santos com Patricia Abravanel deste domingo (20) recebe a dupla Marcos e Belutti no ''Jogo das 3 Pistas''. Os cantores participam do desafio, no qual precisam demonstrar…",
+        "link": "https://www.ouniversodatv.com/2026/12/marcos-e-belutti-talentos-do-show-de.html",
+        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPpfeZCaM3QfJUO7yBDQxtqTeSJaBDk1jtVPyZFRvdR_eWeIFxi605m3HgDIxjfehGWKkddeQX6FH6uKyxZPcYpxmYS7oRimLe6c9CTgf8rwBLKucI7iY7D4SLxc1w2O60K4zi7Q1QgC5KbcqU3I4JPVrAnOnrzxaGa51x-Yc-mJbeVDYru68IG79rKCH4/s72-w640-h426-c/301126_Programa%20Silvio%20Santos%20com%20Patricia%20Abravanel_PGM%20965_Fotos_Gabriel%20Cardoso_SBT-8747.jpg",
+        "fonte": "O Universo Da Tv",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "bdc0b156119219cf46a92565c8a55cfc",
+        "titulo": "Show de Ana Castela para Réveillon 2027 de Florianópolis com contrato milionário é analisado pelo Tribunal de Contas",
+        "resumo": "O show da cantora Ana Castela anunciado para o Réveillon 2027 de Florianópolis é alvo de análise do Tribunal de Contas...",
+        "link": "https://www.osul.com.br/show-da-ana-castela-para-reveillon-2027-de-florianopolis-com-contrato-milionario-e-analisado-pelo-tribunal-de-contas/",
+        "imagem": "https://www.osul.com.br/wp-content/uploads/2025/11/Ana-Castela-18_11zon-e1780367237120.jpeg",
+        "fonte": "O Sul",
+        "data": "2026-12-20"
+      },
       {
         "id": "8e175288021f94319eeba5caf6553227",
         "titulo": "CMG apresenta mascotes da Gala do Festival da Primavera de 2027",
@@ -214,51 +259,6 @@
         "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/show-do-cpm-22-expoe-demanda-por-eventos-de-rock-e0141323200202612192124.jpg?xid=7525584",
         "fonte": "A Tarde",
         "data": "2026-12-20"
-      },
-      {
-        "id": "91d189583fbf2513e316db494a7a990f",
-        "titulo": "Justiça aciona governo por detalhes do show de Roger Waters na posse de Lula",
-        "resumo": "Justiça Federal deu dez dias para a coordenação da posse informar cenário, figurinos, projeções e outros elementos do show de Roger Waters.",
-        "link": "https://www.diariodocentrodomundo.com.br/justica-aciona-governo-por-detalhes-do-show-de-roger-waters-na-posse-de-lula/",
-        "imagem": "https://www.diariodocentrodomundo.com.br/wp-content/uploads/2026/12/imagem-principal-justica-detalhes-show-roger-waters-posse-lula-roger-waters-1.webp",
-        "fonte": "Dcm",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "0ea735070f55098f23dadd696d8ad8bc",
-        "titulo": "Show de Shakira em Salvador retoma venda de ingressos após cancelamento em Balneário Camboriú",
-        "resumo": "Na sexta-feira, 18, o show em Balneário Camboriú, que seria realizado no réveillon, foi oficialmente cancelado, por conta de \"uma série de descumprimentos contratuais e atrasos operacionais\"",
-        "link": "https://www.folhape.com.br/noticias/show-de-shakira-em-salvador-retoma-venda-de-ingressos-apos/530828/",
-        "imagem": "https://cdn.folhape.com.br/img/c/800/600/dn_arquivo/2026/09/whatsapp-image-2026-09-24-at-113427.jpg",
-        "fonte": "Folha De Pernambuco",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "ce999fba3c375b0cf4ca46818ff822fa",
-        "titulo": "Show de Shakira em Fortaleza: ingressos vão ser reemitidos, diz produtora local",
-        "resumo": "Os ingressos para o show da cantora Shakira em Fortaleza vão ser reemitidos. A informação foi repassada pela produtora Multi Entretenimento, que faz parte do grupo Arte Produções, neste sábado (19). \"Os ingressos…",
-        "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/19/show-de-shakira-fortaleza-produtora-local-ingressos.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/jTTGi-eVNtkxUuW1Yl6w3o43Yvk=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/l/L0jwBbQzSyyzAhgprdZw/2026-05-03t022542z-1044250116-rc2e1lam01t4-rtrmadp-3-music-shakira-brazil.jpg",
-        "fonte": "G1 - O Portal",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "325e54f8778a850424bc8621601e72a3",
-        "titulo": "Festival Raízes em Cena reúne música sinfônica e cultura rural em Bom Jesus do Itabapoana",
-        "resumo": "Bom Jesus do Itabapoana recebe concerto sinfônico gratuito neste sábado A Orquestra Sinfônica Vale do Itabapoana (OSV) se apresenta neste sábado (19), a partir das 20h30, na Praça Governador Portela, em Bom Jesus do…",
-        "link": "https://g1.globo.com/rj/norte-fluminense/noticia/2026/12/19/festival-raizes-em-cena-reune-musica-sinfonica-e-cultura-rural-em-bom-jesus-do-itabapoana.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/rbaYWiQhZI27aSfY9Pg8xczc4aU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/G/9/no08y6QGA7vwIFfUKroA/orquestrsa-2.jpg",
-        "fonte": "G1 - O Portal",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "fc22a413d03cf4a11c6d23518e1238f9",
-        "titulo": "Show de Shakira é cancelado em Balneário Camboriú",
-        "resumo": "Apresentações seguem confirmadas em Cariacica, Salvador e Fortaleza",
-        "link": "https://tribunaonline.com.br/brasil/show-de-shakira-cancelado/",
-        "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/shakira-1.jpg",
-        "fonte": "Tribuna Online",
-        "data": "2026-12-19"
       }
     ]
   }
