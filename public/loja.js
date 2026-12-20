@@ -125,6 +125,10 @@
     const corpo = criar('div', 'loja-corpo');
     if (p.categoria) corpo.appendChild(criar('span', 'loja-categoria', p.categoria));
     corpo.appendChild(criar('h3', 'loja-nome', p.nome || 'Produto'));
+    if (p.preco) {
+      const preco = criar('p', 'loja-preco', 'a partir de ' + p.preco);
+      corpo.appendChild(preco);
+    }
     if (p.descricao) corpo.appendChild(criar('p', 'loja-desc', p.descricao));
 
     const cta = criar('a', 'loja-cta', 'Ver ' + loja.prep + ' ' + loja.nome);

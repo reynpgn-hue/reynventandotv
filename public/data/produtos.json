@@ -7,6 +7,7 @@
     "loja": "amazon",
     "link": "https://www.amazon.com.br/dp/B07N78G8GB?tag=reynventand0d-20",
     "imagem": "https://images.kabum.com.br/produtos/fotos/104952/headset-gamer-havit-h2232d-rgb-drivers-50mm-h2232d-_headset-gamer-havit-h2232d-rgb-drivers-50mm-h2232d-_1570468766_gg.jpg",
+    "preco": "R$ 89,90",
     "destaque": true
   },
   {
@@ -16,7 +17,8 @@
     "categoria": "Periféricos",
     "loja": "amazon",
     "link": "https://www.amazon.com.br/dp/B0F1C3MRMF?tag=reynventand0d-20",
-    "imagem": "https://images.kabum.com.br/produtos/fotos/727786/headset-gamer-redragon-zeus-lite-p3-preto-h510-lt_1742815481_m.jpg"
+    "imagem": "https://images.kabum.com.br/produtos/fotos/727786/headset-gamer-redragon-zeus-lite-p3-preto-h510-lt_1742815481_m.jpg",
+    "preco": "R$ 149,90"
   },
   {
     "id": "headset-hyperx-cloudx-stinger-core",
@@ -25,7 +27,8 @@
     "categoria": "Periféricos",
     "loja": "amazon",
     "link": "https://www.amazon.com.br/dp/B098TV8C93?tag=reynventand0d-20",
-    "imagem": "https://images.kabum.com.br/produtos/fotos/magalu/496709/Headset-Gamer-HyperX-CloudX-Stinger-Core_1695925865_m.jpg"
+    "imagem": "https://images.kabum.com.br/produtos/fotos/magalu/496709/Headset-Gamer-HyperX-CloudX-Stinger-Core_1695925865_m.jpg",
+    "preco": "R$ 219,90"
   },
   {
     "id": "mousepad-redragon-flick-p030",
@@ -34,7 +37,8 @@
     "categoria": "Periféricos",
     "loja": "amazon",
     "link": "https://www.amazon.com.br/dp/B08YHRG4WW?tag=reynventand0d-20",
-    "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/180873/Mousepad-Gamer-Redragon-Flick-M-P30-Speed-320x270x3mm_1662746925_gg.jpg"
+    "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/180873/Mousepad-Gamer-Redragon-Flick-M-P30-Speed-320x270x3mm_1662746925_gg.jpg",
+    "preco": "R$ 39,90"
   },
   {
     "id": "mousepad-redragon-flick-s",
@@ -43,7 +47,8 @@
     "categoria": "Periféricos",
     "loja": "amazon",
     "link": "https://www.amazon.com.br/dp/B08XMTD5HW?tag=reynventand0d-20",
-    "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/698033/Mousepad-Redragon-Flick-S-P029-250-X-210-X-3mm-Preto_1736985584_gg.jpg"
+    "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/698033/Mousepad-Redragon-Flick-S-P029-250-X-210-X-3mm-Preto_1736985584_gg.jpg",
+    "preco": "R$ 34,90"
   },
   {
     "id": "mousepad-superframe-pro-player-xl",
@@ -52,7 +57,8 @@
     "categoria": "Periféricos",
     "loja": "amazon",
     "link": "https://www.amazon.com.br/dp/B0GVP9LDZB?tag=reynventand0d-20",
-    "imagem": "https://img.terabyteshop.com.br/produto/m/mousepad-gamer-superframe-pro-player-xl-control-490x420x4mm-cinza-sf-mp-ppclg_264550.jpg"
+    "imagem": "https://img.terabyteshop.com.br/produto/m/mousepad-gamer-superframe-pro-player-xl-control-490x420x4mm-cinza-sf-mp-ppclg_264550.jpg",
+    "preco": "R$ 195,90"
   },
   {
     "id": "suporte-clip-controle-celular-ps5",
@@ -61,7 +67,8 @@
     "categoria": "Mobile",
     "loja": "amazon",
     "link": "https://www.amazon.com.br/dp/B0CDNKZCZ2?tag=reynventand0d-20",
-    "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/614339/medium/Clipe-De-Suporte-De-Telefone-Para-Controle-Ps5-Suporte-Dobr-vel_1740007836.jpg"
+    "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/614339/medium/Clipe-De-Suporte-De-Telefone-Para-Controle-Ps5-Suporte-Dobr-vel_1740007836.jpg",
+    "preco": "R$ 49,90"
   },
   {
     "id": "controle-gamesir-x3",
@@ -70,7 +77,8 @@
     "categoria": "Mobile",
     "loja": "amazon",
     "link": "https://www.amazon.com.br/s?k=controle+gamepad+bluetooth+x3+celular&tag=reynventand0d-20",
-    "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/712235/medium/Gamepad-Joystick-Wireless-Compat-vel-Android-ios-p3-p4-pc-tv_1759919609.jpg"
+    "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/712235/medium/Gamepad-Joystick-Wireless-Compat-vel-Android-ios-p3-p4-pc-tv_1759919609.jpg",
+    "preco": "R$ 129,90"
   },
   {
     "id": "kit-mobilador-celular",
@@ -79,7 +87,8 @@
     "categoria": "Mobile",
     "loja": "amazon",
     "link": "https://www.amazon.com.br/dp/B0DK9XBY7G?tag=reynventand0d-20",
-    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_993122-MLB107691437030_032026-AB-kit-mobile-celular-teclado-led-hub-mouse-gamer-pad-office.webp"
+    "imagem": "https://http2.mlstatic.com/D_Q_NP_2X_993122-MLB107691437030_032026-AB-kit-mobile-celular-teclado-led-hub-mouse-gamer-pad-office.webp",
+    "preco": "R$ 69,90"
   },
   {
     "id": "teclado-mecanico-60-transparente",
@@ -88,7 +97,8 @@
     "categoria": "Setup",
     "loja": "amazon",
     "link": "https://www.amazon.com.br/dp/B0F1Q7MRSR?tag=reynventand0d-20",
-    "imagem": "https://media.pichau.com.br/media/catalog/product/cache/22c0d71a45cddf08af7927cb2bce3571/k/6/k617ctb-rgb8.jpg"
+    "imagem": "https://media.pichau.com.br/media/catalog/product/cache/22c0d71a45cddf08af7927cb2bce3571/k/6/k617ctb-rgb8.jpg",
+    "preco": "R$ 129,90"
   },
   {
     "id": "webcam-full-hd-streaming",
@@ -97,7 +107,8 @@
     "categoria": "Setup",
     "loja": "amazon",
     "link": "https://www.amazon.com.br/dp/B09X21771K?tag=reynventand0d-20",
-    "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/925423/medium/Webcam-1080p-Full-Hd-Com-Microfone-Usb-Wb-009_1787062447.jpg"
+    "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/925423/medium/Webcam-1080p-Full-Hd-Com-Microfone-Usb-Wb-009_1787062447.jpg",
+    "preco": "R$ 79,90"
   },
   {
     "id": "hub-usb-c-4-portas",
@@ -106,7 +117,8 @@
     "categoria": "Setup",
     "loja": "amazon",
     "link": "https://www.amazon.com.br/dp/B0CRVW9SW3?tag=reynventand0d-20",
-    "imagem": "https://images.kabum.com.br/produtos/fotos/940110/hub-f3-usc-c-3-0-para-4x-usb-3-0-jc-tyc-4usb_1760561531_m.jpg"
+    "imagem": "https://images.kabum.com.br/produtos/fotos/940110/hub-f3-usc-c-3-0-para-4x-usb-3-0-jc-tyc-4usb_1760561531_m.jpg",
+    "preco": "R$ 39,90"
   },
   {
     "id": "ring-light-6-polegadas",
@@ -115,6 +127,7 @@
     "categoria": "Setup",
     "loja": "amazon",
     "link": "https://www.amazon.com.br/dp/B08FMWTBFJ?tag=reynventand0d-20",
-    "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/321245/Iluminador-Ring-Ligth-6-De-Mesa-Led-Trip-_1719247924_gg.jpg"
+    "imagem": "https://images.kabum.com.br/produtos/fotos/sync_mirakl/321245/Iluminador-Ring-Ligth-6-De-Mesa-Led-Trip-_1719247924_gg.jpg",
+    "preco": "R$ 39,90"
   }
 ]
