@@ -42,26 +42,65 @@ const SAIDA = path.join(__dirname, '..', 'public', 'data', 'news.json');
 // (diferente do endpoint não-oficial do Google Tradutor, que
 // costuma bloquear IPs de servidores/nuvem).
 //
-// Limite gratuito: ~1000 palavras/dia sem e-mail. Se um dia isso
-// não for suficiente, dá pra aumentar o limite adicionando seu
-// e-mail na URL: `&de=seuemail@exemplo.com` (a MyMemory usa isso
-// só pra liberar mais cota, não manda nada pra você).
+// Limite gratuito: ~5.000 caracteres/dia sem e-mail. Para subir a
+// cota (~50.000/dia), crie o segredo MYMEMORY_EMAIL no GitHub
+// (Settings > Secrets and variables > Actions) — o robô usa ele
+// automaticamente. A MyMemory só usa o e-mail pra liberar mais cota.
+//
+// IMPORTANTE: quando a cota acaba, a MyMemory NÃO devolve erro: ela
+// devolve um aviso ("MYMEMORY WARNING: YOU USED ALL AVAILABLE FREE
+// TRANSLATIONS...") no lugar da tradução. Por isso todo resultado
+// passa por pareceAvisoDaApi() antes de ser usado.
+const EMAIL_MYMEMORY = (process.env.MYMEMORY_EMAIL || '').trim();
+
+// Depois do primeiro aviso de cota, para de chamar a API nesta rodada
+// (as próximas chamadas só gastariam tempo e trariam o mesmo aviso).
+let cotaEsgotada = false;
+
+const PADROES_DE_AVISO = [
+  /MYMEMORY WARNING/i,
+  /YOU USED ALL AVAILABLE FREE TRANSLATIONS/i,
+  /QUERY LENGTH LIMIT EXCEEDED/i,
+  /INVALID LANGUAGE PAIR/i,
+  /PLEASE SELECT TWO DISTINCT LANGUAGES/i,
+  /NO QUERY SPECIFIED/i,
+  /mymemory\.translated\.net/i,
+];
+
+function pareceAvisoDaApi(texto) {
+  if (!texto) return false;
+  return PADROES_DE_AVISO.some(padrao => padrao.test(texto));
+}
+
+// Devolve { texto, traduzido }. Se algo der errado, devolve o texto
+// original em inglês (traduzido: false) — nunca o aviso da API.
 async function traduzir(texto) {
-  if (!texto || texto.trim() === '') return texto;
+  if (!texto || texto.trim() === '') return { texto, traduzido: true };
+  if (cotaEsgotada) return { texto, traduzido: false };
   try {
-    const url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(texto)}&langpair=en|pt-BR`;
+    let url = `https://api.mymemory.translated.net/get?q=${encodeURIComponent(texto)}&langpair=en|pt-BR`;
+    if (EMAIL_MYMEMORY) url += `&de=${encodeURIComponent(EMAIL_MYMEMORY)}`;
     const resposta = await fetch(url);
     const dados = await resposta.json();
 
-    if (dados && dados.responseData && dados.responseData.translatedText) {
-      return dados.responseData.translatedText;
+    const status = Number(dados && dados.responseStatus);
+    const traducao = dados && dados.responseData && dados.responseData.translatedText;
+
+    if (status === 429 || pareceAvisoDaApi(traducao) || pareceAvisoDaApi(dados && dados.responseDetails)) {
+      cotaEsgotada = true;
+      console.error('Cota da MyMemory esgotada (ou aviso da API). Mantendo textos originais nesta rodada.');
+      return { texto, traduzido: false };
+    }
+
+    if (status === 200 && traducao) {
+      return { texto: traducao, traduzido: true };
     }
 
     console.error('Resposta inesperada da tradução, mantendo texto original:', JSON.stringify(dados).slice(0, 200));
-    return texto;
+    return { texto, traduzido: false };
   } catch (erro) {
     console.error('Falha ao traduzir, mantendo texto original:', erro.message);
-    return texto; // se a tradução falhar, não quebra o site — só mantém em inglês
+    return { texto, traduzido: false }; // se a tradução falhar, não quebra o site — só mantém em inglês
   }
 }
 
@@ -106,7 +145,7 @@ function gerarTema(indice) {
   return temas[indice % temas.length];
 }
 
-async function buscarFonte(fonte, indiceGlobalInicial) {
+async function buscarFonte(fonte, indiceGlobalInicial, cache) {
   try {
     const feed = await parser.parseURL(fonte.url);
     const itensBrutos = feed.items.slice(0, MAX_POR_FONTE);
@@ -117,15 +156,35 @@ async function buscarFonte(fonte, indiceGlobalInicial) {
       const tituloOriginal = item.title || '';
       const resumoOriginal = (item.contentSnippet || item.summary || '').slice(0, 220);
 
-      const tituloPt = await traduzir(tituloOriginal);
-      await pausa(300); // evita bater rápido demais no serviço de tradução gratuito
-      const resumoPt = await traduzir(resumoOriginal);
-      await pausa(300);
+      const id = (item.guid || item.link || item.title).toString().slice(0, 80);
+
+      // Notícia que já foi traduzida numa rodada anterior: reaproveita a
+      // tradução em vez de gastar a cota diária da MyMemory de novo.
+      let titulo, resumo, traduzido;
+      const anterior = cache.get(id);
+      if (anterior && anterior.tituloOriginal === tituloOriginal) {
+        ({ titulo, resumo } = anterior);
+        traduzido = true;
+      } else {
+        const t = await traduzir(tituloOriginal);
+        await pausa(300); // evita bater rápido demais no serviço de tradução gratuito
+        const r = await traduzir(resumoOriginal);
+        await pausa(300);
+        titulo = t.texto;
+        resumo = r.texto;
+        traduzido = t.traduzido && r.traduzido;
+      }
+
+      // Última barreira: aviso da API nunca vai pro site.
+      if (pareceAvisoDaApi(titulo)) { titulo = tituloOriginal; traduzido = false; }
+      if (pareceAvisoDaApi(resumo)) { resumo = resumoOriginal; traduzido = false; }
 
       itensTraduzidos.push({
-        id: (item.guid || item.link || item.title).toString().slice(0, 80),
-        titulo: tituloPt,
-        resumo: resumoPt,
+        id,
+        titulo,
+        resumo,
+        tituloOriginal,
+        traduzido,
         categoria: fonte.categoria,
         categoriaLabel: fonte.categoriaLabel,
         fonte: fonte.fonte,
@@ -146,25 +205,42 @@ async function buscarFonte(fonte, indiceGlobalInicial) {
 }
 
 async function main() {
+  // Lê o news.json atual: preserva os cards manuais e monta o cache de
+  // traduções já feitas (só as que deram certo e não são aviso da API).
+  let existentes = [];
+  if (fs.existsSync(SAIDA)) {
+    try {
+      existentes = JSON.parse(fs.readFileSync(SAIDA, 'utf-8'));
+    } catch (erro) {
+      console.error('Não foi possível ler o news.json existente, seguindo sem cache/cards manuais:', erro.message);
+    }
+  }
+
+  // Cards adicionados manualmente (marcados com "manual": true no
+  // news.json) não são apagados quando o robô roda de novo.
+  const manuais = existentes.filter(n => n.manual === true);
+
+  const cache = new Map();
+  for (const n of existentes) {
+    if (n.manual || n.traduzido !== true || !n.tituloOriginal) continue;
+    if (pareceAvisoDaApi(n.titulo) || pareceAvisoDaApi(n.resumo)) continue;
+    cache.set(n.id, { tituloOriginal: n.tituloOriginal, titulo: n.titulo, resumo: n.resumo });
+  }
+
   let todasNoticias = [];
   let indice = 0;
 
   for (const fonte of FONTES) {
-    const itens = await buscarFonte(fonte, indice);
+    const itens = await buscarFonte(fonte, indice, cache);
     todasNoticias = todasNoticias.concat(itens);
     indice += itens.length;
   }
 
-  // Preserva os cards adicionados manualmente (marcados com "manual": true
-  // no news.json) — assim eles não são apagados quando o robô roda de novo.
-  let manuais = [];
-  if (fs.existsSync(SAIDA)) {
-    try {
-      const existentes = JSON.parse(fs.readFileSync(SAIDA, 'utf-8'));
-      manuais = existentes.filter(n => n.manual === true);
-    } catch (erro) {
-      console.error('Não foi possível ler o news.json existente, seguindo sem cards manuais:', erro.message);
-    }
+  // Se nenhum feed respondeu, mantém o news.json como está (só limpa
+  // avisos) em vez de apagar todas as notícias do site.
+  if (todasNoticias.length === 0) {
+    console.error('Nenhum feed respondeu. Mantendo as notícias anteriores.');
+    todasNoticias = existentes.filter(n => !n.manual && !pareceAvisoDaApi(n.titulo) && !pareceAvisoDaApi(n.resumo));
   }
 
   todasNoticias = manuais.concat(todasNoticias);
@@ -177,7 +253,8 @@ async function main() {
   fs.mkdirSync(path.dirname(SAIDA), { recursive: true });
   fs.writeFileSync(SAIDA, JSON.stringify(todasNoticias, null, 2), 'utf-8');
 
-  console.log(`✅ ${todasNoticias.length} notícias salvas em ${SAIDA} (${manuais.length} manuais preservadas)`);
+  const semTraducao = todasNoticias.filter(n => n.traduzido === false).length;
+  console.log(`✅ ${todasNoticias.length} notícias salvas em ${SAIDA} (${manuais.length} manuais preservadas, ${cache.size} traduções reaproveitadas, ${semTraducao} em inglês por falta de cota)`);
 }
 
 main();
