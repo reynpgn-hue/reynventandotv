@@ -98,7 +98,7 @@
     }
   }
 
-  fetch(DATA_URL)
+  fetch(DATA_URL, { cache: 'no-cache' }) // sempre a lista mais nova
     .then(r => (r.ok ? r.json() : Promise.reject(new Error('erro ' + r.status))))
     .then(lista => {
       const p = Array.isArray(lista) ? sortear(lista) : null;

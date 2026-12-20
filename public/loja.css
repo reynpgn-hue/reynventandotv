@@ -212,3 +212,6 @@
 .loja-voltar:hover{ color:var(--text,#f5f3ee); }
 .loja-topo + .section{ border-top:0; padding-top:24px; }
 .loja-topo + .section .loja-aviso{ margin-top:0; }
+
+/* aviso quando os produtos não carregam (loja.html) */
+.loja-vazia{ grid-column:1/-1; padding:40px 0; color:var(--text-dim,#9a9ca5); display:flex; flex-direction:column; align-items:flex-start; gap:14px; }
