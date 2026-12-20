@@ -21,7 +21,8 @@ async function carregarNoticias() {
     montarArquivo(noticias);
   } catch (erro) {
     console.error('Erro ao carregar notícias:', erro);
-    document.getElementById('archive-grid').innerHTML =
+    const arquivo = document.getElementById('archive-grid');
+    if (arquivo) arquivo.innerHTML =
       '<p style="color:var(--text-dim)">Não foi possível carregar as notícias agora. Tente novamente mais tarde.</p>';
   }
 }
@@ -51,6 +52,7 @@ function formatarData(dataISO) {
 // ---------- TICKER ----------
 function montarTicker(noticias) {
   const track = document.getElementById('ticker-track');
+  if (!track) return;
   const itens = noticias.slice(0, 6);
   // duplica a lista pra dar efeito de loop contínuo
   const html = [...itens, ...itens]
@@ -62,6 +64,7 @@ function montarTicker(noticias) {
 // ---------- NO AR AGORA (hero) ----------
 function montarOnAir(noticias) {
   const container = document.getElementById('onair-list');
+  if (!container) return; // esta página não tem esse bloco
   const itens = noticias.slice(0, 3);
   container.innerHTML = itens.map((n, i) => `
     <div class="onair-item">
@@ -77,6 +80,7 @@ function montarOnAir(noticias) {
 // ---------- MATÉRIA EM DESTAQUE ----------
 function montarDestaque(noticias) {
   const container = document.getElementById('featured-container');
+  if (!container) return; // esta página não tem esse bloco
   const destaque = noticias.find(n => n.destaque) || noticias[0];
   if (!destaque) return;
 
@@ -100,6 +104,7 @@ function montarDestaque(noticias) {
 // ---------- REPORTAGENS EM LINHA (alternadas) ----------
 function montarReportagens(noticias) {
   const container = document.getElementById('news-rows-container');
+  if (!container) return; // esta página não tem esse bloco
   const destaqueId = (noticias.find(n => n.destaque) || {}).id;
   const itens = noticias.filter(n => n.id !== destaqueId).slice(0, 3);
 
@@ -121,6 +126,7 @@ function montarReportagens(noticias) {
 // ---------- ARQUIVO (grade completa) ----------
 function montarArquivo(noticias) {
   const container = document.getElementById('archive-grid');
+  if (!container) return; // esta página não tem esse bloco
 
   container.innerHTML = noticias.map(n => `
     <div class="archive-card">
