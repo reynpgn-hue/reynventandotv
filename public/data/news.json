@@ -1,5 +1,69 @@
 [
   {
+    "id": "f0bfe83e-1a57-4f31-b46b-5fbbaddff0e7",
+    "titulo": "Vingadores: O Dia do Juízo Final: os irmãos Russo se contradiziam durante a direção, dizem os atores",
+    "resumo": "De acordo com algumas estrelas veteranas da Marvel, os diretores de Vingadores: O Dia do Juízo Final, Joe e Anthony Russo, às vezes se contradiziam ao dar instruções aos atores.",
+    "tituloOriginal": "Avengers: Doomsday's Russo Brothers Would Contradict Each Other While Directing, Stars Say",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-20",
+    "link": "https://www.ign.com/articles/avengers-doomsdays-russo-brothers-would-contradict-each-other-while-directing-stars-say",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/20/russo-brothers-avengers-doomsday-1797807696107.png",
+    "destaque": true,
+    "sigla": "AD",
+    "tema": "tema-a"
+  },
+  {
+    "id": "1c852afd-c199-4767-b642-9db76888938d",
+    "titulo": "As melhores ofertas de hoje: Metroid Prime 4, Hyrule Warriors: Age of Imprisonment, Control Resonant e muito mais",
+    "resumo": "",
+    "tituloOriginal": "The Best Deals Today: Metroid Prime 4, Hyrule Warriors: Age of Imprisonment, Control Resonant, and More",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-20",
+    "link": "https://www.ign.com/articles/best-deals-for-december-20-2026",
+    "imagem": "https://assets-prd.ignimgs.com/2026/06/23/metroid-prime-4-ign-prime-day-deal-4-1782216788899.png",
+    "destaque": false,
+    "sigla": "TB",
+    "tema": "tema-b"
+  },
+  {
+    "id": "38103387-8773-495c-ae5e-fb211ac6e6a1",
+    "titulo": "Denis Villeneuve diz: \"Não julgo os cineastas que estão usando IA\", e confirma que nenhuma IA foi usada em \"Duna: Parte 3\"",
+    "resumo": "Embora o diretor Denis Villeneuve não tenha usado IA para ajudar a fazer Duna: Parte 3, ele não \"julga os cineastas que estão usando IA\" em seus filmes – desde que isso não substitua \"a criatividade humana\".",
+    "tituloOriginal": "Denis Villeneuve Says 'I Don't Judge Filmmakers Who Are Using AI,' Confirms None Was Used in Dune: Part 3",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-20",
+    "link": "https://www.ign.com/articles/denis-villeneuve-says-i-dont-judge-filmmakers-who-are-using-ai-confirms-none-was-used-in-dune-part-3",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/03/dun3-11092rv2-1796335715504.webp",
+    "destaque": false,
+    "sigla": "DV",
+    "tema": "tema-c"
+  },
+  {
+    "id": "0e544d53-1020-4ad3-8846-6595c63ad16b",
+    "titulo": "Kevin Feige admite que a interconectividade do MCU é \"nosso presente e nossa maldição\" em meio às críticas de \"dever de casa\"",
+    "resumo": "O líder do Universo Cinematográfico Marvel, Kevin Feige, admitiu que, após quase 20 anos de filmes, a interconectividade do MCU é \"nosso presente e nossa maldição\".",
+    "tituloOriginal": "Kevin Feige Admits the MCU's Interconnectivity Is 'Our Gift and Our Curse' Amid 'Homework' Criticisms",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-20",
+    "link": "https://www.ign.com/articles/kevin-feige-admits-the-mcus-interconnectivity-is-our-gift-and-our-curse-amid-homework-criticisms",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/16/avengersdoomsday-endingexplained-blogroll-1797392974189.jpg",
+    "destaque": false,
+    "sigla": "KF",
+    "tema": "tema-d"
+  },
+  {
     "id": "7fc2b2d2-6f9f-4d7e-bdd3-4a51099d3cd5",
     "titulo": "Você poderá ver o PS6 e o Xbox Helix em 2027, mas vai odiar o preço",
     "resumo": "Há uma boa chance de o PS6 e o Xbox Helix serem revelados oficialmente em 2027. Há uma chance ainda maior de que você vá odiar completamente os preços deles.",
@@ -11,73 +75,25 @@
     "data": "2026-12-20",
     "link": "https://www.ign.com/articles/you-might-see-the-ps6-and-xbox-helix-in-2027-but-youll-absolutely-hate-the-price",
     "imagem": "https://assets-prd.ignimgs.com/2026/12/16/lookback-lookforward-newconsoles-blogroll-1797424864069.jpg",
-    "destaque": true,
+    "destaque": false,
     "sigla": "YM",
-    "tema": "tema-a"
-  },
-  {
-    "id": "aed0eb85-da75-400f-ac12-3f782a05c12a",
-    "titulo": "Vingadores: Doomsday desafia as críticas negativas com o maior fim de semana de estreia na história das bilheterias nacionais, com US$ 365 milhões",
-    "resumo": "Os Vingadores: O Dia do Juízo Final desafiou as críticas negativas ao alcançar o maior fim de semana de estreia na história das bilheterias nacionais, com uma estimativa de US$ 365 milhões.",
-    "tituloOriginal": "Avengers: Doomsday Defies Negative Reviews With Biggest Opening Weekend in Domestic Box Office History at $365 Million",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-20",
-    "link": "https://www.ign.com/articles/avengers-doomsday-defies-negative-reviews-with-biggest-opening-weekend-in-domestic-box-office-history-at-365-million",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/01/aichczs1hky7slfsff2cftiuv0pl8jlk3uniheorw6u-1796150607441.jpeg",
-    "destaque": false,
-    "sigla": "AD",
-    "tema": "tema-b"
-  },
-  {
-    "id": "a7d5af4a-5599-4ca2-a11a-e15d6f1c5010",
-    "titulo": "\"Nenhum de nós quer morrer, p****\" — Timothée Chalamet encerra sua participação no SNL pedindo proteções contra a IA",
-    "resumo": "Timothée Chalamet, estrela de Duna: Parte 3, encerrou sua mais recente participação como apresentador do SNL pedindo às pessoas no poder que imponham limites à IA \"porque nem todos nós queremos morrer, p****\".",
-    "tituloOriginal": "'We Don't All Want to F**king Die' — Timothée Chalamet Closes SNL Gig by Calling for AI Guardrails",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-20",
-    "link": "https://www.ign.com/articles/we-dont-all-want-to-fking-die-timothee-chalamet-closes-snl-gig-calling-for-ai-guardrails",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/20/timothee-chalamet-snl-1797785339626.png",
-    "destaque": false,
-    "sigla": "'D",
-    "tema": "tema-c"
-  },
-  {
-    "id": "166ab022-4649-4d7c-afa2-d5494aa8f253",
-    "titulo": "O GTA 6 \"acendeu uma chama em todo o setor\", afirma Ken Levine, criador de BioShock e Judas",
-    "resumo": "O lendário designer de jogos Ken Levine (BioShock, BioShock Infinite, System Shock 2) trabalha para a Take-Two Interactive, controladora da Rockstar Games. Então, quando conversei com ele após o lançamento do seu novo jogo, Juda,",
-    "tituloOriginal": "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-20",
-    "link": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/17/ss-1208d51a8d016ab28a652b23c3d08c21c87f9acc-1920x1080-1797549903160.jpg",
-    "destaque": false,
-    "sigla": "GH",
-    "tema": "tema-d"
-  },
-  {
-    "id": "91b326da-5372-4e49-aaa6-43e88dbb4e39",
-    "titulo": "Vingadores: Guerras Secretas — Por que o Mundo Bélico será a maior arma da Marvel e sua maior oportunidade perdida",
-    "resumo": "Enquanto aguardamos o lançamento de Vingadores: Guerras Secretas em 2027, exploramos por que o Mundo Batalha é o maior trunfo da Marvel e, ao mesmo tempo, sua maior oportunidade perdida na Saga do Multiverso.",
-    "tituloOriginal": "Avengers: Secret Wars - Why Battleworld Will Be Marvel's Greatest Weapon and Its Biggest Missed Opportunity",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-20",
-    "link": "https://www.ign.com/articles/avengers-secret-wars-why-battleworld-will-be-marvels-greatest-weapon-and-its-biggest-missed-opportunity",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/16/lookback-lookforward-avengerssecretwars-blogroll-1797450529479.jpg",
-    "destaque": false,
-    "sigla": "AS",
     "tema": "tema-e"
+  },
+  {
+    "id": "2003145",
+    "titulo": "Hellraiser: Revival apresenta a representação LGBTQIA+ mais interessante de 2026",
+    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens e muito mais favoritos.\nNo início deste ano, a Saber Interactive e a Boss Team Games lançaram Hellraiser: Revival",
+    "tituloOriginal": "Hellraiser: Revival Features The Most Interesting LBGT Representation Of 2026",
+    "traduzido": true,
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
+    "data": "2026-12-20",
+    "link": "https://www.gamespot.com/articles/hellraiser-revival-features-the-most-interesting-lbgt-representation-of-2026/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Hellraiser-Revival.jpg?w=300",
+    "destaque": false,
+    "sigla": "HR",
+    "tema": "tema-f"
   },
   {
     "id": "2004055",
@@ -93,7 +109,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Control-Resonant-4_d3a2c4.jpg?w=300",
     "destaque": false,
     "sigla": "CR",
-    "tema": "tema-f"
+    "tema": "tema-a"
   },
   {
     "id": "2002825",
@@ -109,7 +125,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/chikorita-img-2-2x.webp?w=300",
     "destaque": false,
     "sigla": "PP",
-    "tema": "tema-a"
+    "tema": "tema-b"
   },
   {
     "id": "2008942",
@@ -125,22 +141,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-Family-Games.jpg?w=300",
     "destaque": false,
     "sigla": "TB",
-    "tema": "tema-c"
-  },
-  {
-    "id": "2005763",
-    "titulo": "Os 10 melhores jogos de tabuleiro novos de 2026",
-    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nAs pessoas não conseguem se conter quando se trata de curtir jogos de cartas divertidos e coloridos.",
-    "tituloOriginal": "Top 10 New Board Games Of 2026",
-    "traduzido": true,
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-19",
-    "link": "https://www.gamespot.com/articles/top-10-new-board-games-of-2026/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/2026-Best-Board-Games.jpg?w=300",
-    "destaque": false,
-    "sigla": "TN",
     "tema": "tema-d"
   },
   {
@@ -157,6 +157,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
     "destaque": false,
     "sigla": "EG",
-    "tema": "tema-b"
+    "tema": "tema-c"
   }
 ]
