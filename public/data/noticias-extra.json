@@ -1,7 +1,52 @@
 {
-  "atualizadoEm": "2026-12-20T21:55:35.734Z",
+  "atualizadoEm": "2026-12-21T06:19:15.720Z",
   "categorias": {
     "tecnologia": [
+      {
+        "id": "49975d7bf466160889d0de6113f3017c",
+        "titulo": "Empresa brasileira aposta em inteligência artificial para reduzir o número de caminhões vazios",
+        "resumo": "A nstech, empresa de tecnologia para o setor de logística, anunciou nesta sexta-feira (4) a ...",
+        "link": "https://www.terra.com.br/noticias/empresa-brasileira-aposta-em-inteligencia-artificial-para-reduzir-o-numero-de-caminhoes-vazios,0f17f070842b3935383ff2935f15d9aa45c6336i.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/20/1407580550-vv6szhz7svo2jm6ugai24u7yye.jpg",
+        "fonte": "Terra",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "0500a649794b8ff901d5a721ef7c9033",
+        "titulo": "A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
+        "resumo": "Experimento do MIT mostra como sinais de rádio e inteligência artificial permitem reproduzir os movimentos de uma pessoa mesmo quando ela está atrás de uma parede Reprodução/MIT Após a devastadora avalanche ocorrida…",
+        "link": "https://g1.globo.com/tecnologia/noticia/2026/12/20/a-tecnologia-que-permite-ver-atraves-das-paredes-usando-apenas-um-roteador-wi-fi.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/sVrWEO9mjgcYh_1PZ_3TmT9wDyY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/8/m/PJIYH2Q0CiShtyzFBWWg/montagem-horizontal-1280x720px-45-.jpg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "eaf547054d7ab8ed3a7609b48ac91347",
+        "titulo": "Como a inteligência artificial está ajudando os líderes a otimizar o Natal",
+        "resumo": "Esta época pode ser frenética para executivos de empresas que tentam concluir suas tarefas antes do início das festas de fim de ano. Isso, sem falar nos encontros de confraternização com colegas de trabalho, regados…",
+        "link": "https://valor.globo.com/carreira/noticia/2026/12/20/como-a-inteligencia-artificial-esta-ajudando-os-lideres-a-otimizar-o-natal.ghtml",
+        "imagem": "https://s2-valor.glbimg.com/BPkBJGimFQrDjrSlRQlTkVS_MDo=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/a/A/BhtelFQrupn8USUmFlKw/maxime-u0vf9ghj8n0-unsplash.jpg",
+        "fonte": "Valor Globo",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "2c8accd73b79d971d88f15b71f5c7f8a",
+        "titulo": "Primeiro celular do filho: recarga, controle ou plano por assinatura no cartão de crédito?",
+        "resumo": "A FAQ a seguir esclarece as principais dúvidas relacionadas à contratação de franquia de dados ...",
+        "link": "https://www.terra.com.br/byte/primeiro-celular-do-filho-recarga-controle-ou-plano-por-assinatura-no-cartao-de-credito,6c13a268fcca65085f0a54587370c2c2e7nm2deq.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/17/20-1iun67s34lpv6.jpg",
+        "fonte": "Terra",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "35e1793dae7de39bce77b09d8fc159c8",
+        "titulo": "Agenda de política: Câmara e Senado devem votar regulamentação da inteligência artificial",
+        "resumo": "O Legislativo deve encerrar as votações do ano com o debate sobre a regulamentação da inteligência artificial no país. A Câmara realizará sessão plenária na segunda-feira (21), às 10h, para votar a proposta. Os…",
+        "link": "https://valor.globo.com/politica/noticia/2026/12/20/agenda-de-politica-camara-e-senado-devem-votar-regulamentacao-da-inteligencia-artificial.ghtml",
+        "imagem": "https://s2-valor.glbimg.com/2TlkqLWp12135dOKog9mAO7u1hE=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/B/h/bcoZHhRi2ovzunX8cjwA/img20261217165636513.jpg",
+        "fonte": "Valor Globo",
+        "data": "2026-12-20"
+      },
       {
         "id": "1138d7ff3fe9dad3a1375e5b55df67e7",
         "titulo": "Documento do carro em versão digital pode ser apresentado pelo celular na fiscalização, e a lei dispensa o porte do papel quando o agente consegue consultar o sistema",
@@ -19,245 +64,200 @@
         "imagem": "https://diariodocomercio.com.br/wp-content/uploads/2026/12/marcelo-neri.jpg",
         "fonte": "Diariodocomercio Br",
         "data": "2026-12-20"
-      },
-      {
-        "id": "4ba8ad8e5c3c75ada02215130044301b",
-        "titulo": "Automóveis, tecnologia e a conquista dos mercados",
-        "resumo": "Uma trajetória de mais de dois séculos revela como as montadoras usaram inovação, diferenciação e posicionamento para conquistar consumidores",
-        "link": "https://www.em.com.br/colunistas/rogerio-tobias/2026/12/7557178-automoveis-tecnologia-e-a-conquista-dos-mercados.html",
-        "imagem": "https://midias.em.com.br/_midias/jpg/2026/12/18/f-68469502.jpeg",
-        "fonte": "Jornal Estado De Minas",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "bcf3e9922ef7355e908fc16abb61e00b",
-        "titulo": "REDMAGIC 12 Pro: esse celular te ajuda a JOGAR MELHOR!",
-        "resumo": "REDMAGIC 12 Pro: como o celular gamer com refrigeração líquida e 185 Hz entrega desempenho extremo",
-        "link": "https://www.mundoconectado.com.br/smartphones/redmagic-12-pro-vale-a-pena/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/RedMagic-site-640x400.png",
-        "fonte": "Mundo Conectado",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "8a12668b3174cd17f5609590d320b6a7",
-        "titulo": "Tecnologia diferencia gêmeos no reconhecimento facial dos estádios",
-        "resumo": "Entenda como funciona a tecnologia que diferencia gêmeos idênticos no reconhecimento facial e evita bloqueios na entrada dos estádios.",
-        "link": "https://www.lance.com.br/futebol-nacional/tecnologia-diferencia-gemeos-no-reconhecimento-facial-dos-estadios-entenda.html",
-        "imagem": "https://lncimg.lance.com.br/cdn-cgi/image/width=1280,height=720,quality=75,format=webp/uploads/2026/12/Catraca-fonte-nova.jpeg",
-        "fonte": "Lance!",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "2ec995e810243e6ae4fdfff01bd1069e",
-        "titulo": "Jogador faz modificação no celular de GTA 6 e consegue rodar iOS 27 e jogos",
-        "resumo": "Jogador faz modificação no celular de GTA 6 e consegue rodar iOS 27 e jogos",
-        "link": "https://www.uol.com.br/flash/?c=6b256b4234b6656bf6d10e39",
-        "imagem": "https://imguol.com/c/noticias/fd/2026/12/14/mod-de-gta-6-permite-usar-ios-27-dentro-do-proprio-game-1797279847051_v2_300x225.png",
-        "fonte": "Uol",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "73573889fce8dd4b5f51f46fcabfe9ad",
-        "titulo": "Expansão da inteligência artificial exige marco legal no Brasil, diz Cueva",
-        "resumo": "A segurança jurídica para o uso de inteligência artificial no país só poderá ser garantida com a aprovação de um marco legal que estabeleça princípios e diretrizes para sua aplicação. Este é o entendimento de Ricardo…",
-        "link": "https://conjur.com.br/2026-dez-19/seguranca-juridica-para-uso-da-ia-no-pais-exige-marco-legal-diz-cueva/",
-        "imagem": "https://conjur.com.br/wp-content/uploads/2020/11/ricardo-villas-boas-cueva-tarja1.jpeg",
-        "fonte": "Consultor Jurídico",
-        "data": "2026-12-19"
       }
     ],
     "filmes": [
       {
-        "id": "73eb959cc60a166a82d81f20b1616db1",
-        "titulo": "Filme investigativo escondido na Netflix é ideal para domingo (20/12)",
-        "resumo": "Domingo, 20, é uma boa oportunidade para reservar algumas horas a uma história intensa, daquelas que fazem o espectador tentar desvendar cada detalhe antes dos personagens. Para quem gosta de investigações criminais,…",
-        "link": "https://atarde.com.br/cineinsite/filme-investigativo-escondido-na-netflix-e-ideal-para-domingo-2012-1412658",
-        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/filme-investigativo-escondido-na-netflix-e-ideal-p0141265800202612141809.jpg?xid=7494258",
-        "fonte": "A Tarde",
+        "id": "8c0da94f265bc6b68c905a853a410816",
+        "titulo": "The Pitt | 3ª temporada ganha novo teaser e anuncia trailer para esta segunda (21)",
+        "resumo": "The Pitt | 3ª temporada ganha novo teaser e anuncia trailer para esta segunda (21)",
+        "link": "https://www.omelete.com.br/series-tv/the-pitt-3a-temporada-novo-teaser-anuncio-trailer-completo-dezembro",
+        "imagem": "https://cdn.ome.lt/o_Dl0MbB-BLCisDcwdlLXXUSMZk=/970x0/smart/filters:format(webp)/extras/conteudos/the-pitt_2.webp",
+        "fonte": "Omelete",
         "data": "2026-12-20"
       },
       {
-        "id": "ddb500202ef17fe7c0f04cdf229ceeb0",
-        "titulo": "Akane-banashi: 2ª temporada ganha trailer oficial",
-        "resumo": "Nova temporada estreia na Netflix em 9 de janeiro O post Akane-banashi: 2ª temporada ganha trailer oficial apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/akane-banashi-2a-temporada-ganha-trailer-oficial/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261220-akane-banashi-natsuki-hanae-como-rokuro-kashiwaya-ovicio.webp",
-        "fonte": "O Vício",
+        "id": "08e1d39555eb3e73d5b69947eb5411d4",
+        "titulo": "'Vingadores: Doutor Destino' ignora críticas ruins e bate recorde histórico de bilheteria global",
+        "resumo": "Wyatt Russell, David Harbour, Florence Pugh, Sebastian Stan, Hannah John-Kamen, Pedro Pascal, Vanessa Kirby, Joseph Quinn, Ebon Moss-Bachrach, Paul Rudd, Anthony Mackie e Chris Hemsworth em cena de 'Vingadores:…",
+        "link": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/20/vingadores-doutor-destino-ignora-criticas-ruins-e-bate-recorde-historico-de-bilheteria-global.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/Cq83L__pHyxAjObIpo2lgfU2ZWc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/L/4/7f3rdbSp6cG7TWcGjE2Q/vingadores-doutor-destino-equipes.jpg",
+        "fonte": "G1 - O Portal",
         "data": "2026-12-20"
       },
       {
-        "id": "28ce90c4370bd3258272458c3c97da14",
-        "titulo": "Witch Watch: 2ª temporada ganha trailer oficial e previsão de estreia",
-        "resumo": "Mangá original chegou ao fim em novembro O post Witch Watch: 2ª temporada ganha trailer oficial e previsão de estreia apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/witch-watch-2a-temporada-ganha-trailer-oficial-e-previsao-de-estreia/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261220-20261220--t2jghypthrw.jpg",
-        "fonte": "O Vício",
+        "id": "c6fdf1a3a9492ccbebc1746bf44ad09d",
+        "titulo": "Domingo Maior: qual filme passa hoje (20/12/26), domingo, na TV Globo",
+        "resumo": "No Domingo Maior deste domingo (20/12) será exibido \"Duro de Matar\" que vai ao ar logo após o \"Fantástico\", com início previsto para as 23h35min, na TV Globo",
+        "link": "https://www.opovo.com.br/vidaearte/2026/12/20/domingo-maior-qual-filme-passa-hoje-20-12-26-domingo-na-tv-globo.html",
+        "imagem": "https://www.opovo.com.br/_midias/jpg/2026/12/17/duro_de_matar-43361545.jpg",
+        "fonte": "O Povo",
         "data": "2026-12-20"
       },
       {
-        "id": "333815035d348284ebf59e1be077b0d6",
-        "titulo": "Nue’s Exorcist: Anime ganha novo trailer",
-        "resumo": "Revelando duas adições ao elenco de dublagem original O post Nue’s Exorcist: Anime ganha novo trailer apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/nues-exorcist-anime-ganha-novo-trailer/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261220-nues-exorcist-elenco-ovicio.webp",
-        "fonte": "O Vício",
+        "id": "8eaef38ea612c806d32ecdee28284c65",
+        "titulo": "Disputa de filmes do \"Dunesday\" bate recorde em Hollywood",
+        "resumo": "A disputa nas bilheterias entre \"Duna: Parte Três\" e \"Vingadores: Doutor Destino\" resultou em ...",
+        "link": "https://www.terra.com.br/diversao/disputa-de-filmes-do-dunesday-bate-recorde-em-hollywood,618808676dedbf04f08dd249001ea57dp1c8u31p.html",
+        "imagem": "https://s1.trrsf.com/update-1698692222/fe/zaz-mod-t360-icons/svg/logos/terra-16x9-borda.png",
+        "fonte": "Terra",
         "data": "2026-12-20"
       },
       {
-        "id": "160631bab1334511858900b46d78511f",
-        "titulo": "SPY x FAMILY revela pôster do novo filme e previsão de estreia da 4ª temporada",
-        "resumo": "Ambos os lançamentos chegam em 2027 O post SPY x FAMILY revela pôster do novo filme e previsão de estreia da 4ª temporada apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/spy-x-family-revela-poster-do-novo-filme-e-previsao-de-estreia-da-4a-temporada/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261220-spy-x-family-filme-2-ovicio.webp",
-        "fonte": "O Vício",
+        "id": "1d97b86fc9a849fd6e57f7ee7a2e4cf0",
+        "titulo": "Florence Pugh | Atriz conquista recorde histórico de bilheteria com Dunesday",
+        "resumo": "Florence Pugh | Atriz conquista recorde histórico de bilheteria com Dunesday",
+        "link": "https://www.omelete.com.br/filmes/florence-pugh-atriz-recorde-historico-bilheteria-dunesday",
+        "imagem": "https://cdn.ome.lt/g1PkYcyc7L3byABBFpfOJKhIaBc=/970x0/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-20_144837.png",
+        "fonte": "Omelete",
         "data": "2026-12-20"
       },
       {
-        "id": "2e04092ee323055f3bd9ec94eb3a0e03",
-        "titulo": "DAN DA DAN: Filme em anime é anunciado para 2028",
-        "resumo": "Terceira temporada estreia em julho de 2027 O post DAN DA DAN: Filme em anime é anunciado para 2028 apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/dan-da-dan-filme-em-anime-e-anunciado-para-2028/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261220-dan-da-dan-poster-filme-ovicio.jpg",
-        "fonte": "O Vício",
+        "id": "9199779af025aaf385cc6922b8117970",
+        "titulo": "Duna: Parte 3 | Filme tem 2ª maior estreia da franquia com US$ 181 milhões nas bilheterias mundiais",
+        "resumo": "Duna: Parte 3 | Filme tem 2ª maior estreia da franquia com US$ 181 milhões nas bilheterias mundiais",
+        "link": "https://www.omelete.com.br/filmes/duna-parte-3-segunda-maior-estreia-franquia-bilheteria",
+        "imagem": "https://cdn.ome.lt/xKn_jfUv-LX3Rw7FzionKtf6lKI=/970x0/smart/filters:format(webp)/extras/conteudos/Captura_de_tela_2026-12-20_144516.png",
+        "fonte": "Omelete",
         "data": "2026-12-20"
       },
       {
-        "id": "9082f98851e26515ff2378b6b9768be8",
-        "titulo": "Mashle: Magia e Músculos | Assista ao novo trailer da 3ª temporada",
-        "resumo": "Apresentando novos temas de abertura e encerramento O post Mashle: Magia e Músculos | Assista ao novo trailer da 3ª temporada apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/mashle-magia-e-musculos-assista-ao-novo-trailer-da-3a-temporada/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261220-20261220--23igck5er1w.jpg",
-        "fonte": "O Vício",
+        "id": "bad14b649e756d9eec45c13c157bdd1b",
+        "titulo": "Vingadores: Doutor Destino faz US$ 975M e se torna a segunda maior estreia da história do cinema",
+        "resumo": "Vingadores: Doutor Destino faz US$ 975M e se torna a segunda maior estreia da história do cinema",
+        "link": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-faz-us-975m-e-se-torna-a-segunda-maior-estreia-da-historia-do-cinema",
+        "imagem": "https://cdn.ome.lt/R0b0KpbKR88x0NAznDEQkElENLg=/970x0/smart/filters:format(webp)/extras/conteudos/vingadores-doomsday-doom-2_gCRjNF8.jpg",
+        "fonte": "Omelete",
         "data": "2026-12-20"
       }
     ],
     "series": [
       {
-        "id": "1d29d8ddbf8b8fedd732c575a352aeb4",
-        "titulo": "Frisco King | \"A violência precisa ser justificada\", diz Samuel L. Jackson sobre a série",
-        "resumo": "Frisco King | \"A violência precisa ser justificada\", diz Samuel L. Jackson sobre a série",
-        "link": "https://www.omelete.com.br/series-tv/frisco-king-a-violencia-precisa-ser-justificada-diz-samuel-l-jackson-sobre-a-serie",
-        "imagem": "https://cdn.ome.lt/Wijw_SBVouANsuUxYCwJl-8KHFc=/970x0/smart/filters:format(webp)/extras/conteudos/FriscoKing_101_PB_0415_0975_RT2.JPG",
-        "fonte": "Omelete",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "295f6fa12ab7565a5825ee3f6ac0128b",
-        "titulo": "Atriz de 'Emily em Paris' não comparece a evento da série ao descobrir que vice-presidente dos EUA está entre convidados",
-        "resumo": "A atriz Lily Collins, que vive a protagonista de \"Emily em Paris\" (Netflix) decidiu não comparecer a um evento que promoveria a temporada final da série na última semana ao descobrir que o vice-presidente americano…",
-        "link": "https://oglobo.globo.com/cultura/noticia/2026/12/20/atriz-de-emily-em-paris-nao-comparece-a-evento-da-serie-ao-descobrir-que-vice-presidente-dos-eua-esta-entre-convidados.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/o6f3AOW_iOqCZaes0prhbadsDXY=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2025/E/l/BE9hPqQGyBWZG597TBZg/gettyimages-2235065958-1-.jpg",
-        "fonte": "O Globo",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "b2a51b8d114d329efeb7b432b7b2afe4",
-        "titulo": "Apple TV prepara janeiro com estreia de Neuromancer, documentário do Fleetwood Mac e novas séries",
-        "resumo": "Conheça as primeiras novidades do Apple TV em 2027 para o mês de Janeiro. O primeiro mês de 2027 chega com grandes estreias e produções imperdíveis: uma aguardada adaptação do premiado clássico da ficção científica…",
-        "link": "https://www.ouniversodatv.com/2026/12/apple-tv-prepara-janeiro-com-estreia-de.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEim6zJSXgC4lW7MBiMtLK3RQ4AAw9nR6vIvrI9DYoC-CsAfQ0uqIX4B7oduyBil4qr0V7WFNRav9N6WKj80yJyodlAWX3kwoPbiFTJLPDagDrUAfY8npxqYmGXUsuMALLhl1oS0AdZYgjT7zmrGMzJQqhqzyNwIDv2aZGThCc3k2v0N8uHXCdKNjvytzU7Z/s72-w640-h426-c/The_Wanted_Man_Photo_010101.jpg",
-        "fonte": "O Universo Da Tv",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "aec92d6e66af7c082fe79bbf100bec49",
-        "titulo": "Globo estreia três séries em janeiro com histórias de suspense, desaparecimento e relações humanas",
-        "resumo": "Foto: ReproduçãoO mês de janeiro será marcado por três estreias na programação da Globo. No dia 4, chegam à tela o thriller psicológico brasileiro ‘Antártida’, produzido pelos Estúdios Globo em formato de filme e…",
-        "link": "https://www.ouniversodatv.com/2026/12/globo-estreia-tres-series-em-janeiro.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhgaY9608ZTtJ6mGTlKfrq6Ik486vkDKHSN9MoIC4vb7Ixhfx1XPJkaYQbMm3n9r1cpqtgIKnZcbgzwhgl3YaZXTZUX2cGqQiHXT2QLNmoKSDExMtkjECrM8UDdeP4VsGfEwuNh6yPJy9xSJuHJ2e0CH1DdX7Tr2-LNQr3W7nj-kz00wn9adM0ayQYU-sHa/s72-w640-h430-c/tvglobo.jpg",
-        "fonte": "O Universo Da Tv",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "b258f7690d5058857a526d3e8b34b7f8",
-        "titulo": "Ex-empregada doméstica de Penha, em Santa Catarina, parou na 4ª série, voltou a estudar aos 40 anos, formou-se em Geografia aos 46 e deu aula por 16 anos",
-        "resumo": "Olania da Costa Martins, de Penha, no litoral norte de Santa Catarina, tem 68 anos e uma trajetória que começou longe da escola. Ex-empregada doméstica, ela parou de estudar na 4ª série, voltou aos 40 anos pelo EJA,…",
-        "link": "https://www.tupi.fm/entretenimento/ex-empregada-domestica-penha-santa-catarina-parou-4/",
-        "imagem": "https://www.tupi.fm/wp-content/uploads/2026/12/ex-empregada-domestica-penha-santa-catarina-parou-4-capa-r1.jpg",
-        "fonte": "Super Rádio Tupi",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "7af34b568eedc228a8d2ea44197a45ba",
-        "titulo": "Versão de Clark Gable feita por IA estrela novela vertical",
-        "resumo": "Versão de Clark Gable feita por IA estrela novela vertical; entenda",
-        "link": "https://www.omelete.com.br/filmes/versao-feita-por-ia-clark-gable-novela-vertical",
-        "imagem": "https://cdn.ome.lt/r1tKw4w0GqOOfN1fxTSQEyV55q8=/970x0/smart/filters:format(webp)/extras/conteudos/clarkgable.webp",
-        "fonte": "Omelete",
-        "data": "2026-12-19"
-      },
-      {
-        "id": "f023ba6ebd6110fa05adc3c3e331c8eb",
-        "titulo": "Dica de série: Netflix revisita assassinato de JonBenét Ramsey, caso que chocou os Estados Unidos. Veja o trailer",
-        "resumo": "Com seis episódios, produção estrelada por Melissa McCarthy e Clive Owen recupera a morte de uma menina de seis anos em 1996 e os mistérios de uma investigação que permanece sem solução. O post Dica de série: Netflix…",
-        "link": "https://www.folhabv.com.br/cotidiano/dica-de-serie-netflix-revisita-assassinato-de-jonbenet-ramsey-caso-que-chocou-os-estados-unidos/",
-        "imagem": "https://uploads.folhabv.com.br/2026/12/JonBenet-Ramsey-6-800x450-1.jpg",
-        "fonte": "Folha Bv",
-        "data": "2026-12-19"
-      }
-    ],
-    "shows": [
-      {
-        "id": "99fbc55d822b98116bf54c1f2e8eff46",
-        "titulo": "'Não querem a Bárbara Borges lá': ex-paquita pede para participar de show da Xuxa no Maracanã, recebe negativa e ganha ingresso para assistir. 'Não precisava passar por isso'",
-        "resumo": "Há mais de 3 anos, Xuxa deixou de seguir sua ex-paquita Bárbara Borges no Instagram após a ...",
-        "link": "https://www.terra.com.br/diversao/nao-querem-a-barbara-borges-la-ex-paquita-pede-para-participar-de-show-da-xuxa-no-maracana-recebe-negativa-e-ganha-ingresso-para-assistir-nao-precisava-passar-por-isso,82545a7dc64908e7502e19cb333c3a3akfnq66do.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/20/1968059672-5d0911cade84895a-1400x823-2.jpg",
+        "id": "a5a7f0fd105add8eb610d730c698e802",
+        "titulo": "Fernanda Vasconcellos será vilã em nova novela das dez da Globo após Três Graças",
+        "resumo": "Fernanda Vasconcellos já tem um novo trabalho na Globo após interpretar Samira em Três Graças. A ...",
+        "link": "https://www.terra.com.br/diversao/tv/fernanda-vasconcellos-sera-vila-em-nova-novela-das-dez-da-globo-apos-tres-gracas,63f24c048c68eb97054ff1226dadfd91fbo7cfzx.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/20/774166534-marina-ruy-barbosa-diz-que-seria-protagonista-amor-a-vida-1354.jpeg",
         "fonte": "Terra",
         "data": "2026-12-20"
       },
       {
-        "id": "d6585e944693b44bbc8d4e794f0bea35",
-        "titulo": "O último voo da nave: 12 momentos para ficar de olho no show da Xuxa",
-        "resumo": "Rainha que é, estrela do espetáculo, Xuxa é quem atrai todas as atenções nos shows que já fez da turnê \"O último voo da nave\". Tem sido assim desde o maiô cavado na estreia, em São Paulo (testemunhamos), até o mais…",
-        "link": "https://oglobo.globo.com/retratos-da-vida/noticia/2026/12/20/o-ultimo-voo-da-nave-12-momentos-para-ficar-de-olho-no-show-da-xuxa.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/ArJjtcn6wXEOTsyCTzCLlsIvE2E=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/4/c/ra1uKlRm2dX4mKPUXu5Q/montagem-1797713541046.jpg",
+        "id": "d74a9b9d3c30b56982ce6081ceaa1611",
+        "titulo": "Netflix tem novo candidato ao Oscar com fórmula de Guerreiras do K-Pop",
+        "resumo": "Netflix tem novo candidato ao Oscar com fórmula de Guerreiras do K-Pop",
+        "link": "https://tangerina.uol.com.br/filmes-series/netflix-tem-novo-candidato-ao-oscar-com-formula-de-guerreiras-do-k-pop/",
+        "imagem": "https://imguol.com/c/parceiros/1c/2026/12/20/sam-rockwell-em-ray-gunn-1797780208638_v2_300x225.jpg",
+        "fonte": "Uol",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "1c215bbd39011bc51dafb815077db76f",
+        "titulo": "Cachorra perua na novela e na vida real: conheça os bastidores de Meg Brandão, a cadela que dá vida à Maria Antonieta em 'Quem ama cuida'",
+        "resumo": "Quem vê Maria Antonieta com roupas extravagantes, penteados e óculos escuros em “Quem ama cuida”, nem imagina que, longe das câmeras, a cadela maltês que a interpreta leva uma vida... igual. Mas se na trama das nove,…",
+        "link": "https://oglobo.globo.com/cultura/televisao/noticia/2026/12/20/cachorra-perua-na-novela-e-na-vida-real-conheca-os-bastidores-de-meg-brandao-a-cadela-que-da-vida-a-maria-antonieta-em-quem-ama-cuida.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/Z4iUCUOMq-f58Idt0B-wXKbmuio=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/1/P/sgmR9XTDSKopPGQMzRAw/arte-12-.png",
         "fonte": "O Globo",
         "data": "2026-12-20"
       },
       {
-        "id": "11e87544f98a3be2b588987b6fc8e3e7",
-        "titulo": "Show de Armandinho lota Largo Irmãos Vetter no Natal da Integração e cantor fala do carinho recebido: “É uma conquista”",
-        "resumo": "Artista se apresentou para milhares de pessoas neste sábado (19) em Campo Bom",
-        "link": "https://www.abcmais.com/regiao/show-de-armandinho-lota-largo-irmaos-vetter-no-natal-da-integracao-e-cantor-fala-do-carinho-recebido-e-uma-conquista/",
-        "imagem": "https://midia.gruposinos.com.br/_midias/jpg/2026/12/20/img_5009_jpg-23004048.jpeg",
-        "fonte": "Abc+",
+        "id": "89dd454a14741495aa4ddf6b2282d3c0",
+        "titulo": "Integrante da série ‘Aeroporto: Área Restrita’, policial fala da fama e combate ao tráfico",
+        "resumo": "Anderson Leme lança livro que reúne episódios de sua trajetória na alfândega de Guarulhos (SP)",
+        "link": "https://veja.abril.com.br/cultura/integrante-da-serie-aeroporto-area-restrita-policial-fala-da-fama-e-combate-ao-trafico/",
+        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/Anderson-Leme_divulgacao.jpeg",
+        "fonte": "Veja",
         "data": "2026-12-20"
       },
       {
-        "id": "827125f00e13568bd88ed56cb7047a13",
-        "titulo": "Marcos e Belutti, talentos do Show de Calouros e pegadinhas natalinas são destaques do Programa Silvio Santos neste domingo (20)",
-        "resumo": "Fotos: Gabriel Cardoso/SBTO Programa Silvio Santos com Patricia Abravanel deste domingo (20) recebe a dupla Marcos e Belutti no ''Jogo das 3 Pistas''. Os cantores participam do desafio, no qual precisam demonstrar…",
-        "link": "https://www.ouniversodatv.com/2026/12/marcos-e-belutti-talentos-do-show-de.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgPpfeZCaM3QfJUO7yBDQxtqTeSJaBDk1jtVPyZFRvdR_eWeIFxi605m3HgDIxjfehGWKkddeQX6FH6uKyxZPcYpxmYS7oRimLe6c9CTgf8rwBLKucI7iY7D4SLxc1w2O60K4zi7Q1QgC5KbcqU3I4JPVrAnOnrzxaGa51x-Yc-mJbeVDYru68IG79rKCH4/s72-w640-h426-c/301126_Programa%20Silvio%20Santos%20com%20Patricia%20Abravanel_PGM%20965_Fotos_Gabriel%20Cardoso_SBT-8747.jpg",
-        "fonte": "O Universo Da Tv",
+        "id": "8e32711aa20129051abfc1858c64628c",
+        "titulo": "Fernanda Vasconcellos serĂĄ par de vilĂŁo em nova novela das 22h na Globo",
+        "resumo": "ApĂłs ter sido Samira em \"TrĂŞs GraĂ§as\", Fernanda Vasconcellos terĂĄ um novo papel na prĂłxima novela das 22h da Globo, chamada \"Romance em SP\". Ela serĂĄ o par do vilĂŁo interpretado por Emilio Dantas, e os dois…",
+        "link": "https://www.diariodecuiaba.com.br/ilustrado/fernanda-vasconcellos-sera-par-de-vilao-em-nova-novela-das-22h-na-globo/768553",
+        "imagem": "https://diariodecuiaba.nyc3.digitaloceanspaces.com/storage/webdisco/2026/12/18/1200x900/27a1980e14b9ad932977e77117fe71b6-diariodecuiaba-com-br.jpg",
+        "fonte": "Diariodecuiaba",
         "data": "2026-12-20"
       },
       {
-        "id": "bdc0b156119219cf46a92565c8a55cfc",
-        "titulo": "Show de Ana Castela para Réveillon 2027 de Florianópolis com contrato milionário é analisado pelo Tribunal de Contas",
-        "resumo": "O show da cantora Ana Castela anunciado para o Réveillon 2027 de Florianópolis é alvo de análise do Tribunal de Contas...",
-        "link": "https://www.osul.com.br/show-da-ana-castela-para-reveillon-2027-de-florianopolis-com-contrato-milionario-e-analisado-pelo-tribunal-de-contas/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2025/11/Ana-Castela-18_11zon-e1780367237120.jpeg",
-        "fonte": "O Sul",
+        "id": "bf55dbb3ef1bc52ec18ac139b9b3ffb5",
+        "titulo": "Série especial do podcast Estação Bem Viver mergulha em Natais marcantes",
+        "resumo": "Apresentada pelas jornalistas Gabrielly Gentil e Luyza Rodrigues, a série recebe Baby Rizzato, Brunoso, Dona Rai (William Mello) e Luiz Rodrigues em conversas sobre filmes natalinos, memórias afetivas, costumes e…",
+        "link": "https://www.acritica.com/entretenimento/serie-especial-do-podcast-estacao-bem-viver-mergulha-em-natais-marcantes/",
+        "imagem": "https://www.acritica.com/wp-content/uploads/2026/12/transferir.png",
+        "fonte": "A Critica",
         "data": "2026-12-20"
       },
       {
-        "id": "8e175288021f94319eeba5caf6553227",
-        "titulo": "CMG apresenta mascotes da Gala do Festival da Primavera de 2027",
-        "resumo": "O Grupo de Mídia da China (CMG) apresentou nesta quinta-feira (17), em Beijing, os mascotes da Gala do Festival da Primavera de 2027, durante a cerimônia de lançamento do do plano de cooperação",
-        "link": "https://www.brasil247.com/china/cmg-apresenta-mascotes-da-gala-do-festival-da-primavera-de-2027/",
-        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/1797563791094_816.jpg",
+        "id": "fb020de44941add4f45dd6fdd80905b7",
+        "titulo": "Há 23 anos, surgiu a série de ficção científica que revolucionou a televisão: o renascimento de um mito esquecido",
+        "resumo": "O que começou lá atrás como uma simples tentativa de resgatar uma franquia meio esquecida acabou ...",
+        "link": "https://www.terra.com.br/diversao/gente/ha-23-anos-surgiu-a-serie-de-ficcao-cientifica-que-revolucionou-a-televisao-o-renascimento-de-um-mito-esquecido,41f35ca65153a4b5cb8185b5668ab6b9xyyl81ye.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/20/666231443-7ce710eb4634c8a3-1400x823-1.png",
+        "fonte": "Terra",
+        "data": "2026-12-20"
+      }
+    ],
+    "shows": [
+      {
+        "id": "1c60774fac0b0cfb43687e50d00e7552",
+        "titulo": "Letícia Spiller se prepara para o show da Xuxa no Maracanã",
+        "resumo": "Letícia Spiller mostrou a preparação para o show de Xuxa no Maracanã neste domingo (20). A atriz e ex-paquita publicou nas redes sociais a frase “Começando os trabalhos” enquanto era maquiada para o espetáculo “O…",
+        "link": "https://www.mixvale.com.br/2026/12/20/leticia-spiller-se-prepara-para-o-show-da-xuxa-no-maracana/",
+        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/12/leticia-spiller-reproducao-instagram.jpg",
+        "fonte": "Mix Vale",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "778b045ac584cbd2b201a699ba63c3e7",
+        "titulo": "MC Poze cancela shows no DF e em BH e causa prejuízos a organizadores",
+        "resumo": "MC Poze Reprodução/Instagram O cantor MC Poze do Rodo cancelou pelo menos três apresentações previstas para este fim de semana em diferentes cidades do país. No Distrito Federal, um show marcado para este domingo…",
+        "link": "https://g1.globo.com/df/distrito-federal/noticia/2026/12/20/shows-de-mc-poze-sao-cancelados-no-df-e-em-belo-horizonte-produtores-relatam-prejuizos.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/61AIwkKAgv1IL5BgY-1ZdUVCMP8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/i/X/v1ympgRQuaFNp7oBCVCw/foto-g1-3-.jpg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "6d99c14489c3352b0a94948effee160f",
+        "titulo": "Show de Xuxa no Maracanã no Natal de 1989 com Paquitas e Papai Noel: público acima de 200 mil pessoas, coreografia com 1.100 alunos, 5 palcos, presépio vivo e forte esquema de segurança",
+        "resumo": "Xuxa volta ao Maracanã neste domingo (20) para mais um show da sua turnê de despedida \"O Último ...",
+        "link": "https://www.terra.com.br/diversao/show-de-xuxa-no-maracana-no-natal-de-1989-com-paquitas-e-papai-noel-publico-acima-de-200-mil-pessoas-coreografia-com-1100-alunos-5-palcos-presepio-vivo-e-forte-esquema-de-seguranca,2d0c960be9f8bd504b832fd63416e723pixp06xw.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/20/1389222852-3bd60ff2a668937d-1400x823-2.jpg",
+        "fonte": "Terra",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "410a1fbc133ef36d2962366c65d30f88",
+        "titulo": "Novos artistas são anunciados para o festival da posse de Lula; Confira",
+        "resumo": "Mais de 70 nomes integram a programação cultural gratuita em Brasília sem pagamento de cachês aos participantes",
+        "link": "https://www.brasil247.com/cultura/novos-artistas-sao-anunciados-para-o-festival-da-posse-de-lula-confira/",
+        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/photo-desk-1796926641860-pauta-pauta.jpg",
         "fonte": "Brasil 247",
         "data": "2026-12-20"
       },
       {
-        "id": "bbf5cb45e95e83ee268d8b592db7a4a9",
-        "titulo": "Show do CPM 22 expõe demanda por eventos de rock em Salvador",
-        "resumo": "O cenário do rock em Salvador voltou ao centro do debate na noite deste sábado, 19, durante a passagem da turnê de 30 anos do CPM 22 pela Arena A TARDE. Dentro do espaço, o público e profissionais ligados à música…",
-        "link": "https://atarde.com.br/musica/show-do-cpm-22-expoe-demanda-por-eventos-de-rock-em-salvador-1413232",
-        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/show-do-cpm-22-expoe-demanda-por-eventos-de-rock-e0141323200202612192124.jpg?xid=7525584",
-        "fonte": "A Tarde",
+        "id": "7fef474d38b858163ace03ebc5bb4cac",
+        "titulo": "Paredões de pedra de até 46 metros à beira-mar dão nome a esta cidade gaúcha, que recebe o festival de balonismo apontado como o maior da América Latina",
+        "resumo": "No extremo norte do litoral gaúcho, onde o Rio Mampituba separa o Rio Grande do Sul de Santa Catarina, Torres quebra a paisagem de praias retas do estado. Ali, morros de pedra escura descem até a areia e dividem a…",
+        "link": "https://www.tupi.fm/entretenimento/paredoes-de-pedra-de-ate-46-metros-a-beira-mar-dao-nome-a-esta-cidade-gaucha-que-recebe-o-festival-de-balonismo-apontado-como-o-maior-da-america-latina/",
+        "imagem": "https://www.tupi.fm/wp-content/uploads/2026/12/torres-2012-capa.jpg",
+        "fonte": "Super Rádio Tupi",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "53e00ad74188c4375d5125cbf7873e56",
+        "titulo": "Posse de Lula em 2027 terá mais de 70 artistas em festival",
+        "resumo": "Ney Matogrosso, Pabllo Vittar e Alceu Valença estão entre os novos nomes dos 8 shows previstos na Esplanada",
+        "link": "https://www.poder360.com.br/poder-governo/posse-de-lula-em-2027-tera-mais-de-70-artistas-em-festival/",
+        "imagem": "https://static.poder360.com.br/uploads/2026/12/Show-posse-Lula-1600x686.png",
+        "fonte": "Poder360",
+        "data": "2026-12-20"
+      },
+      {
+        "id": "a9f1fe7b075253795fa8b1f11897c241",
+        "titulo": "Show de Xuxa terá transmissão no streaming e na TV; confira as datas",
+        "resumo": "Quem não puder acompanhar de perto o show de Xuxa no Maracanã, neste domingo (20), poderá assistir à apresentação pela televisão e pelo streaming. O espetáculo “O Último Voo da…",
+        "link": "https://contilnetnoticias.com.br/universo-pop/show-de-xuxa-tera-transmissao-no-streaming-e-na-tv-confira-as-datas/",
+        "imagem": "https://cdn-img.contilnetnoticias.com.br/2026/12/xuxa-ensaio.avif",
+        "fonte": "Contilnet Notícias",
         "data": "2026-12-20"
       }
     ]
