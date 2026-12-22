@@ -1,202 +1,238 @@
 {
-  "atualizadoEm": "2026-12-22T14:37:31.663Z",
+  "atualizadoEm": "2026-12-22T23:32:59.166Z",
   "categorias": {
     "tecnologia": [
       {
-        "id": "14d2b94a4cd59c69874ef82fbc15d919",
-        "titulo": "Rival do ChatGPT, Claude ganha nova geração de modelos de inteligência artificial",
-        "resumo": "Claude Opus 5.6 e Sonnet 5.6: Anthropic lança modelos com mais desempenho em programação, preços mantidos e regras de segurança rígidas!",
-        "link": "https://www.mundoconectado.com.br/inteligencia-artificial/rival-do-chatgpt-claude-ganha-nova-geracao-de-modelos-de-inteligencia-artificial/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/rival-do-chatgpt-claude-ganha-nova-geracao-de-modelos-de-inteligencia-artificial-cover-640x400.jpg",
-        "fonte": "Mundo Conectado",
+        "id": "b574cbe08640592925f89379b6e6ac0f",
+        "titulo": "Herdeira do Walmart diz que não quer inteligência artificial e critica impacto ambiental da tecnologia",
+        "resumo": "Empresária é contra uso da tecnologia O post Herdeira do Walmart diz que não quer inteligência artificial e critica impacto ambiental da tecnologia apareceu primeiro em Jornal DCI.",
+        "link": "https://www.dci.com.br/tecnologia-e-games/herdeira-do-walmart-diz-que-nao-quer-inteligencia-artificial-e-critica-impacto-ambiental-da-tecnologia/",
+        "imagem": "https://www.dci.com.br/wp-content/uploads/2026/12/wallmart.jpg",
+        "fonte": "Dci",
         "data": "2026-12-22"
       },
       {
-        "id": "498341f7505e3758d16382ef973fa0c3",
-        "titulo": "Google lança app que permite desenvolver softwares com IA mesmo com o PC desligado",
-        "resumo": "App do Google Antigravity para Android e iOS gerencia agentes de desenvolvimento, com controle remoto e notificações em tempo real!",
-        "link": "https://www.mundoconectado.com.br/inteligencia-artificial/google-lanca-app-que-permite-desenvolver-softwares-com-ia-mesmo-com-o-pc-desligado/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/google-lanca-app-que-permite-desenvolver-softwares-com-ia-mesmo-com-o-pc-desligado-cover-640x400.jpg",
-        "fonte": "Mundo Conectado",
+        "id": "f707fc0fd185d89fdb4f7b44199a06bb",
+        "titulo": "Votação da Lei Geral da Inteligência Artificial fica para fevereiro",
+        "resumo": "Falta de acordo entre os deputados levou Hugo Motta a adiar a análise do projeto, que estava entre as prioridades do governo antes do recesso parlamentar",
+        "link": "https://www.brasil247.com/brasilia/votacao-da-lei-geral-da-inteligencia-artificial-fica-para-fevereiro/",
+        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/2026-03-11T223552Z_1967111588_RC2L2KA1OUCT_RTRMADP_3_ATLASSIAN-US-LAYOFFS_red-pauta_a33e92.jpg",
+        "fonte": "Brasil 247",
         "data": "2026-12-22"
       },
       {
-        "id": "4164d8355630a50061c81df93473e94c",
-        "titulo": "Data centers de inteligência artificial no espaço: melhor para o planeta ou um experimento arriscado? Entenda",
-        "resumo": "É uma ideia que, até há pouco tempo, parecia ficção científica: construir uma vasta rede de data centers para inteligência artificial...",
-        "link": "https://www.osul.com.br/data-centers-de-inteligencia-artificial-no-espaco-melhor-para-o-planeta-ou-um-experimento-arriscado-entenda/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/12/elon.png",
-        "fonte": "O Sul",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "0f44a23d25e84b0ded46fa85079d7a97",
-        "titulo": "MBRF identifica mais de 2,5 mil oportunidades de eficiência com Inteligência Artificial",
-        "resumo": "Mapeamento global envolveu todas as áreas da companhia e servirá de base para iniciativas previstas a partir de 2027",
-        "link": "https://www.cnnbrasil.com.br/agro/mbrf-identifica-mais-de-25-mil-oportunidades-de-eficiencia-com-inteligencia-artificial/",
-        "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/05/MBRF.jpg?w=1200&h=1200&crop=1",
-        "fonte": "Cnn Brasil",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "c186ff18006c6404b55dfd00ed4baded",
-        "titulo": "Agilon health nomeia Varun Anand como diretor de tecnologia",
-        "resumo": "",
-        "link": "https://br.investing.com/news/sec-filings/agilon-health-nomeia-varun-anand-como-diretor-de-tecnologia-93CH-2159251",
-        "imagem": "https://content-media.investing.com/news/moved_LYNXMPEM3T1K3_1200_L.jpg",
-        "fonte": "Investing Brasil",
-        "data": "2026-12-21"
-      },
-      {
-        "id": "87802a3e17b6057d99e5597807406723",
-        "titulo": "Celular poderá identificar mosquito da dengue pelo som das asas",
-        "resumo": "Pesquisa da UFRGS desenvolve aplicativo que usa inteligência artificial para reconhecer o som das asas do Aedes aegypti pelo celular e indicar a presença do mosquito. O post Celular poderá identificar mosquito da…",
-        "link": "https://diariodopara.com.br/cotidiano/celular-podera-identificar-mosquito-da-dengue-pelo-som-das-asas/",
-        "imagem": "https://diariodopara.com.br/wp-content/uploads/2024/04/1804-A6-Aedes-aegypti-001-NIAID-scaled.jpg",
-        "fonte": "Diário Do Pará",
-        "data": "2026-12-21"
-      },
-      {
-        "id": "4c74c345e5ea0256cd8b05e3017e45a6",
-        "titulo": "A inteligência artificial está tirando os hipócritas do armário",
-        "resumo": "Polêmica envolvendo a Epic Games expõe as contradições de empresas que defendem a inteligência artificial, mas impõem limites quando seus próprios interesses estão em jogo.",
-        "link": "https://www.mundoconectado.com.br/inteligencia-artificial/inteligencia-artificial-hipocritas-armario-epic-games-nvidia-openai/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/epic-games-rocket-league-fortnite-fall-guys-edited-640x400.png",
-        "fonte": "Mundo Conectado",
-        "data": "2026-12-21"
-      }
-    ],
-    "filmes": [
-      {
-        "id": "ad0f9421d19a1a4afda4a50576aac0c8",
-        "titulo": "HBO Max revela trailer da terceira temporada de The Pitt, que chega em janeiro de 2027",
-        "resumo": "A HBO Max apresentou o trailer oficial da terceira temporada de THE PITT, a aclamada série dramática Max Original vencedora do prêmio Emmy®, da John Wells Productions (JWP) e Warner Bros. Television, criada por R.…",
-        "link": "https://www.ouniversodatv.com/2026/12/hbo-max-revela-trailer-da-terceira.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiIYpJ_A7XdBw-YlFF17D_C9lQweX2nUk30cMBVWnD9LlWV0eIBfkZZCHaCwFU3aplM45lI0RZhILI8Ldj_B0OEyUWBSq1ihmiu76BbxO8eAyT7RZNsjWwCACYlaPulCcpkz3A0QAxlb40oGnnTlziyPxYTbU40h_6Lj6wuzsN3Am5fZlJiDb3gzS4WjBTv/s72-w640-h360-c/PITT-S3_Main-Key-Art_16x9_pt-BR__Pre.jpg",
-        "fonte": "O Universo Da Tv",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "e0f67c134efb58625063004ea72fc857",
-        "titulo": "O Exorcista: Mártires ganha novo trailer e cartaz com Scarlett Johansson em trama de terror",
-        "resumo": "Uma das principais franquias de terror do cinema está prestes a ganhar um novo capítulo e hoje, 21 de dezembro, a Universal Pictures divulga trailer e cartaz inéditos de \"O Exorcista: Mártires\" (The Exorcist:…",
-        "link": "https://www.ouniversodatv.com/2026/12/o-exorcista-martires-ganha-novo-trailer.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiwiTd0oiOmLcjVrf93hLQMIMVHMlVLFT8-Lhn5GsTtXS7Ge6Xlq3uQqzt3-0yHxRnHuNCw5IoYjynBPyVV2fwS-jMjxz9xXvnr2xzHVhtzwQ6ryxNkCzpCRcfZvBZCNe43Rxky8qKMXjXWbwdgda2pUMvxBufSSR8aA6anPl9S2PmUOGCOGRcdDOPis5A8/s72-w432-h640-c/Digital_EX2_crt.1Sheet_crn.Payoff-Cross-Non-SafeOneSheet_siz.1013x1500_cta.Release-Date_cou.BR_Portuguese.des.jpg",
-        "fonte": "O Universo Da Tv",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "6a544dad2b1fbbfd258a5d7dc5b4d20c",
-        "titulo": "KAGURABACHI ganha trailer oficial e confirma estreia na Crunchyroll em abril de 2027",
-        "resumo": "©Takeru Hokazono/SHUEISHA,Project Kagurabachi KAGURABACHI, adaptação em anime do aclamado mangá de Takeru Hokazono, acaba de ganhar seu trailer oficial e novas artes promocionais. Com batalhas intensas e poderes…",
-        "link": "https://www.ouniversodatv.com/2026/12/kagurabachi-ganha-trailer-oficial-e.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhtUw3yYB2ZcqQSwZnHnTpcxfu_OoztY5xPd8-nhuMEn7OISrJHvUAMj4x7eeOTef7T6MSlqYk5vGDNEn_MmfCE6bPjvD4yQVtpTcbaODLI7KaAwXEKNpeiYIu9JbMu_pa87k_qCTz6YCrgQvrSqgVdFY-VYTJoLqeLOrsCuocZ1SenWmv657l9Jz0Yq2hZ/s72-w640-h356-c/Screenshot-2026-12-21-102020.jpg",
-        "fonte": "O Universo Da Tv",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "c2237ba70d35c49776a3c2ea377845be",
-        "titulo": "Veja teaser trailer do traje crossover de Rainbow Six Siege com DOOM",
-        "resumo": "Como anunciado anteriormente, um traje do Doom Slayer de DOOM será lançado para Rainbow Six Siege amanhã, 22 de dezembro. O traje é para o operador Tachanka. Veja o teaser trailer a seguir.",
-        "link": "https://psxbrasil.com.br/veja-teaser-trailer-do-traje-crossover-de-rainbow-six-siege-com-doom/",
-        "imagem": "https://psxbrasil.com.br/wp-content/uploads/2026/12/Rainbow-Six-DOOM.jpg",
-        "fonte": "Psx Br",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "af8131d32e4f60de5d93429ef0cd336c",
-        "titulo": "Duna: Parte Três estreia com R$ 13 milhões em bilheteria e conquista público brasileiro",
-        "resumo": "O público brasileiro escolheu viajar à Arrakis para começar as férias. Entre quinta-feira (17) e domingo (20), Duna: Parte Três, lançamento da da Warner Bros. Pictures, levou mais de 500 mil espectadores aos cinemas…",
-        "link": "https://www.ouniversodatv.com/2026/12/duna-parte-tres-estreia-com-r-13.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjenm60MjJQBdcEIPMO1qdiSN5R6smAdm9UyxpV4VV07DtgCk3aJmUyV_4yvOrVWVtJ_QvbeIuzBb2mKIyDx-fRpLEla0UypGUOeokJusLELepjM0ALq4zyvJM3NmlOS5Y4LoB48lGttUYgSAkk1NksFOqi858OzBQBabypmlExquanyFke7lc9PhN1JozF/s72-w640-h292-c/Captura-de-tela-2026-12-21-152820.jpg",
-        "fonte": "O Universo Da Tv",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "6c3668978f311b079a6b2c87e0d4a381",
-        "titulo": "Universal Pictures e Illumination apresentam três alienígenas atrapalhados em novo trailer de Interligados",
-        "resumo": "As criaturinhas de outro planeta Dunk, Welly e Shirm prometem agitar a Terra e são as estrelas do novo trailer de \"Interligados\" (Not Alone), próxima animação original da Universal Pictures e Illumination, estúdio…",
-        "link": "https://www.ouniversodatv.com/2026/12/universal-pictures-e-illumination.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj70bp1nirAHnxGY5an5R2SCblse26I5IQAwN5vM0LldN0IEJvWyaY4MvbSF_4qtx_qcgcFgSV6Q3rKfQj3uNvsTTonK6mqoXkhkn0_T0vhgAB-DixLTEqDN9UjzDGsClzT3n-UnFZvM1XcLPfOLNtstKvd_Mj2Zon5Wj8RUfLGa_7VUDrqinImeoRLQXgG/s72-w640-h344-c/2567_FP_1144542U_00348776.jpg",
-        "fonte": "O Universo Da Tv",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "bc451d0603f5ec209cbb0063d95fe1e9",
-        "titulo": "Akane-banashi | 2ª temporada ganha trailer deslumbrante; assista",
-        "resumo": "Akane-banashi | 2ª temporada ganha trailer deslumbrante; assista",
-        "link": "https://www.omelete.com.br/mangas-animes/akane-banashi-2a-temporada-ganha-trailer-deslumbrante-assista",
-        "imagem": "https://cdn.ome.lt/IgItUsT0sSVIbdedUNeilwhN_sw=/970x0/smart/filters:format(webp)/extras/conteudos/TV_Anime_Akane-banashi_Season_2_Main_Trailer__Premieres_January_9_2027_-_0-1-24.png",
-        "fonte": "Omelete",
-        "data": "2026-12-21"
-      }
-    ],
-    "series": [
-      {
-        "id": "b8292f39e59d34dbffb552fe74178320",
-        "titulo": "Corte de Adriana Bombom em show de Xuxa no Globoplay gera queixas de fãs",
-        "resumo": "Público notou a remoção do bloco de Planeta Xuxa na gravação disponibilizada pelo streaming após o show no Maracanã.",
-        "link": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7558149-corte-de-adriana-bombom-em-show-de-xuxa-no-globoplay-gera-queixas-de-fas.html",
-        "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/21/1797903913301-f86r84-68483717.jpg",
-        "fonte": "Correio Braziliense",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "d682577e9fb4371f2723816562d34a26",
-        "titulo": "Globoplay teria cortado participação de Adriana Bombom de especial de Xuxa e gera críticas na web",
-        "resumo": "Corte do bloco sobre o Planeta Xuxa gerou queixas de assinantes nas redes sociais.",
-        "link": "https://www.tupi.fm/entretenimento/globoplay-teria-cortado-participacao-de-adriana-bombom-de-especial-de-xuxa-e-gera-criticas-na-web/",
-        "imagem": "https://www.tupi.fm/wp-content/uploads/2026/12/TMJ-Brazil_1797904355773-9lgedq.webp",
-        "fonte": "Super Rádio Tupi",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "638cd6953012f84afb8c5697a1c49b95",
-        "titulo": "Fãs apontam boicote a Adriana Bombom em show de Xuxa no Globoplay",
-        "resumo": "A participação de Adriana Bombom no espetáculo \"O Último Voo da Nave\", de Xuxa, realizado na ...",
-        "link": "https://www.terra.com.br/diversao/fas-apontam-boicote-a-adriana-bombom-em-show-de-xuxa-no-globoplay,bc3b964a2345b5f78b626c46e6c7b02fw1r6va6u.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/22/186926158-1797903749340-3jbumg.jpg",
+        "id": "227b232f33540afa8583f527987a5a90",
+        "titulo": "'A tecnologia tem que resolver um problema': como o agro usa a IA para antever riscos climáticos e adaptar a produção",
+        "resumo": "No momento em que o planeta registra o El Niño mais forte dos últimos 100 anos, as empresas do ...",
+        "link": "https://www.terra.com.br/byte/negocios-e-ti/a-tecnologia-tem-que-resolver-um-problema-como-o-agro-usa-a-ia-para-antever-riscos-climaticos-e-adaptar-a-producao,d9280deb729bac4db35e55ae19bbef55h2tscfoq.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/15/lider-com-lider-atvos-s1jyr0uws9yb.png",
         "fonte": "Terra",
         "data": "2026-12-22"
       },
       {
-        "id": "96e7008d1c030ad983d8aae3c0cbc593",
-        "titulo": "Prime Box Brazil estreia documentários e séries chinesas inéditas a partir de janeiro de 2027",
-        "resumo": "'China Através do seu Patrimônio Cultural Imaterial - Província de Fujian'A partir de janeiro de 2027, o canal Prime Box Brazil apresenta uma nova seleção de produções internacionais, com conteúdos inéditos que…",
-        "link": "https://www.ouniversodatv.com/2026/12/prime-box-brazil-estreia-documentarios.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjtkgOqc22WwIrOGEOFbTN3lmHe9Rm4tNHircjS7OdHHdxYt1LuDkAUWGljTGlodnfcAms8cRjxCn8H0G1gUfKx-ayTRAjiuZRSeoJXs6MG7S9Qj2DhCZc2YcqB6OteOXRe7SbVbMRJLnmsjIev3GZHQslp49M0f4Bs8cXCnOwyyr6rjEIWLn19d2oEyUdO/s72-w640-h360-c/CHINA%20ATRAV%C3%89S%20DO%20SEU%20PATRIM%C3%94NIO%20CULTURAL%20-%20PROVINCIA%20DE%20FUJIAN.png",
-        "fonte": "O Universo Da Tv",
+        "id": "8801f8ef18da1eb375b648df2926c485",
+        "titulo": "IA: Câmara adia votação do marco legal da inteligência artificial",
+        "resumo": "Votação do projeto de lei que regulamenta a tecnologia fica para a primeira semana de fevereiro. Proposta sofre resistência de setores empresariais",
+        "link": "https://www.correiobraziliense.com.br/politica/2026/12/7558117-ia-camara-adia-votacao-do-marco-legal-da-inteligencia-artificial.html",
+        "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/21/img20260224232917984-68482020.jpg",
+        "fonte": "Correio Braziliense",
         "data": "2026-12-22"
       },
       {
-        "id": "d5f8694f32fee9bb0f269174eb5c2ab1",
-        "titulo": "HBO Max usa Batman para fazer piada com críticas negativas de Vingadores: Doutor Destino",
-        "resumo": "Usando um vídeo de Batman: A Queda do Morcego Parte I, a HBO Max fez piada com a recepção de Vingadores: Doutor Destino O post HBO Max usa Batman para fazer piada com críticas negativas de Vingadores: Doutor Destino…",
-        "link": "https://ovicio.com.br/hbo-max-usa-batman-para-fazer-piada-com-criticas-negativas-de-vingadores-doutor-destino/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/06/20260623-image-3.png",
-        "fonte": "O Vício",
-        "data": "2026-12-21"
+        "id": "c9689e2d47b10d24e2bf515f4e0b81fb",
+        "titulo": "Vai viajar no fim do ano? Veja como proteger seus dados em caso de roubo ou perda do celular",
+        "resumo": "Celular Seguro Reprodução/TV Globo Antes de viajar ou participar das festas de fim de ano, uma forma de reduzir os prejuízos em caso de roubo, furto ou perda do celular é cadastrar o aparelho no Celular Seguro. A…",
+        "link": "https://g1.globo.com/tecnologia/noticia/2026/12/22/vai-viajar-no-fim-do-ano-veja-como-proteger-seus-dados-em-caso-de-roubo-ou-perda-do-celular.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/r4AZ0o54LrFCsiQlGgRJwRfc7d4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/x/M1kOzNT8KwaWQ39TVjhQ/celular-seguro.jpg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-22"
       },
       {
-        "id": "d1fc125eae74c41c3cd6e8db78179383",
-        "titulo": "Globo, Globoplay, Telecine e Megapix apostam em maratonas e estreias para o Natal",
-        "resumo": "Foto: DivulgaçãoO clima de Natal toma conta das telas da Globo neste mês de dezembro, com uma programação especial de filmes para reunir toda a família. Entre clássicos natalinos, comédias românticas, animações,…",
-        "link": "https://www.ouniversodatv.com/2026/12/globo-globoplay-telecine-e-megapix.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj-jxOgiGmuOzszukYaLqTRnbYtbUjBsCUVD1KFDhdmw50g8WKfk1ARtj943uApwUu5fsa7vqRI7HN9yrux1Vy0OL0NcsWK2R214xijgm8XtUhG1wmn8ZpssnnwWjeP8O5s7PSloMkIosdj8zuTENwSgUfrXxu4PSGiOJAJMVpFSJokbf_Fi1AHpo4lDpg-/s72-w640-h426-c/tv-globo-globoplay-telecine-e-megapix-celebram-o-natal-com-programacao-especial-de-filmes-8a1cac268f26.jpg",
-        "fonte": "O Universo Da Tv",
-        "data": "2026-12-21"
+        "id": "c08b9950cb88d7f3738aa4369152efc1",
+        "titulo": "Águas Dançantes unem tecnologia e inclusão na Lagoa de Imboassica",
+        "resumo": "Espetáculo combina jatos de água coreografados, música, iluminação e drones na Lagoa de Imboassica Arquivo Secom O espetáculo das Águas Dançantes, um dos principais atrativos do Natal Magia 2026 em Macaé, segue com…",
+        "link": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/brk-ambiental/noticia/2026/12/22/aguas-dancantes-unem-tecnologia-e-inclusao-na-lagoa-de-imboassica.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/R7SjVrdLpEbDlU7skHcnBdDL8Vw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/X/vamRsOQtGGpFy7ppnbBw/foto-1-aguas-dancantes.jpg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-22"
       },
       {
-        "id": "653e70a46348ae68513c3fd458057dcf",
-        "titulo": "Betty Gilpin se junta ao elenco de ‘The Corrections’, minissérie da Netflix com Meryl Streep",
-        "resumo": "De acordo com o Deadline, Betty Gilpin (‘A Caçada’) foi confirmada no elenco de ‘The Corrections‘, nova minissérie que está sendo desenvolvida pela Netflix. A atriz interpretará Caroline Lambert, a esposa assertiva…",
-        "link": "https://cinepop.com.br/betty-gilpin-se-junta-ao-elenco-de-the-corrections-minisserie-da-netflix-com-meryl-streep-780274/",
-        "imagem": "https://cinepop.com.br/wp-content/uploads/2022/03/Betty-Gilpin.webp",
+        "id": "05e0e583470947d4204ccdad54278e03",
+        "titulo": "Apple libera iOS 27.3.1, iPadOS 27.3.1 e macOS 27.3.1 para corrigir falha explorada em ataques",
+        "resumo": "A Apple liberou o iOS 27.3.1, o iPadOS 27.3.1 e o macOS Golden Gate 27.3.1 na segunda-feira (21) para corrigir três falhas graves de segurança. Entre os problemas resolvidos está uma brecha no sistema de backup que…",
+        "link": "https://www.mixvale.com.br/2026/12/22/apple-libera-ios-27-3-1-ipados-27-3-1-e-macos-27-3-1-para-corrigir-falha-explorada-em-ataques/",
+        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/09/apple-ozgurdonmaz-istock-com.jpg",
+        "fonte": "Mix Vale",
+        "data": "2026-12-22"
+      }
+    ],
+    "filmes": [
+      {
+        "id": "b2ed6b5d74e9d2401e1de163bb455b1b",
+        "titulo": "Cinema apela ao retrô, livro acolhe robô",
+        "resumo": "Ryan Gosling em cena de \"Star Wars: Starfighter\", décimo quarto filme da saga criada por George Lucas e primeiro com o ator, que estreia em 28 de maio Disney/Divulgação O consumo de entretenimento no mundo, com…",
+        "link": "https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/22/cinema-apela-ao-retro-livro-acolhe-robo.ghtml",
+        "imagem": "https://s2-valor.glbimg.com/UxPFq4DpZTtjGlZKu1gvmKP8EAU=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/U/q/YA1lqdS8WMMl2EuG9kCA/22rel-200-entrete-g8-img01.jpg",
+        "fonte": "Valor Globo",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "cce39fd0797b3894e4818ed35fa73778",
+        "titulo": "'Não estamos tentando refazer os filmes', diz Nick Frost, Hagrid da série 'Harry Potter'",
+        "resumo": "g1 entrevista Nick Frost e Daniel Rigby, o Hagrid e o Válter da nova série Harry Potter Em \"Harry Potter e a Pedra Filosofal\", dois personagens funcionam logo de início como contrapontos diretos na vida do…",
+        "link": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/22/nao-estamos-tentando-refazer-os-filmes-diz-nick-frost-hagrid-da-serie-harry-potter.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/UD6Wj85HKk9F44dEPrI75AE0Pwo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/C/K/z55j3cQ5OAA0UVAM8s0g/harrypotter-hagrid2.jpg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "96421837541defaea347b2039a9e5b2a",
+        "titulo": "“Hakuna matata”: o verdadeiro significado da expressão de O Rei Leão que já era cantada 12 anos antes do filme",
+        "resumo": "Doze anos antes de Timão e Pumba apresentarem ao mundo uma filosofia de vida sem preocupações em O Rei Leão, a expressão “hakuna matata” já fazia parte de",
+        "link": "https://www.nsctotal.com.br/entretenimento/hakuna-matata-o-verdadeiro-significado-da-expressao-de-o-rei-leao-que-ja-era-cantada-12-anos-antes-do-filme",
+        "imagem": "https://img.nsctotal.com.br/wp-content/uploads/2026/08/hakuna-matata-o-rei-leao.png",
+        "fonte": "Nsc Total",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "6f5c0395db0e16b025bc35e970833dbf",
+        "titulo": "Filme de ficĂ§ĂŁo cientĂfica encerra gravaĂ§Ăľes em CuiabĂĄ",
+        "resumo": "As paisagens e os contrastes ambientais de Mato Grosso servem de cenĂĄrio para uma produĂ§ĂŁo cinematogrĂĄfica que combina drama e ficĂ§ĂŁo cientĂfica para abordar as relaĂ§Ăľes entre o ser humano e a natureza. O…",
+        "link": "https://www.diariodecuiaba.com.br/ilustrado/filme-de-ficcao-cientifica-encerra-gravacoes-em-cuiaba/768917",
+        "imagem": "https://diariodecuiaba.nyc3.digitaloceanspaces.com/storage/webdisco/2026/12/20/1200x900/3ccc86d3901047aeaccc2b2cf5c163a8-diariodecuiaba-com-br.png",
+        "fonte": "Diariodecuiaba",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "d336d75efb2c35242beb39e9bdd1decb",
+        "titulo": "Sessão da Tarde hoje: que filme passa na TV Globo terça, 22/12/2026",
+        "resumo": "Um filme de comédia vai passar na Sessão da Tarde hoje, terça, 22 de dezembro de 2026, (22/12/2026) às 15h25 (horário de Brasília), na TV Globo",
+        "link": "https://www.opovo.com.br/vidaearte/2026/12/22/sessao-da-tarde-hoje-que-filme-passa-na-tv-globo-terca-22-12-2026.html",
+        "imagem": "https://www.opovo.com.br/_midias/jpg/2026/12/21/vigiando_o_papai_noel_1024x593-43383549.jpg",
+        "fonte": "O Povo",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "485ca252827e524a8e4159b0cb8946a5",
+        "titulo": "O filme de um natal eterno",
+        "resumo": "Domingo passado eu assisti pela enésima vez o filme “A Felicidade não se Compra”, do gênio Frank Capra, estrelado por James Stewart e Donna Reed. E dessa vez havia um componente especial no desejo da reprise: os 80…",
+        "link": "https://tribunadonorte.com.br/colunas/o-filme-de-um-natal-eterno/",
+        "imagem": "https://storage.tribunadonorte.com.br/2026/12/20261222_5PO01_ALEX.jpg",
+        "fonte": "Tribuna Do Norte",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "704c96fe8caa99fb0cf13de783202a91",
+        "titulo": "Crítica | ‘O Último Pedido’ – O afeto e a ternura do pequenos gestos marcam ótimo filme na NETFLIX",
+        "resumo": "Você já parou pra pensar qual é a sua importância no lugar onde vive? Ao longo da vida, mesmo com as dificuldades batendo à porta a todo instante, a nossa noção de coletivo pode nos levar a acreditar que, se fizermos…",
+        "link": "https://cinepop.com.br/critica-o-ultimo-pedido-o-afeto-e-a-ternura-do-pequenos-gestos-marcam-otimo-filme-na-netflix-780279/",
+        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/12/ondelastorder1.jpg",
         "fonte": "Cinepop",
-        "data": "2026-12-21"
+        "data": "2026-12-22"
+      }
+    ],
+    "series": [
+      {
+        "id": "134646f9bf08080249372cd3ed9bb5be",
+        "titulo": "Drayson Menezzes, de 'Beleza fatal', fará série do Disney+ sobre o jogo do bicho. Confira o papel",
+        "resumo": "Drayson Menezzes, o médico Marcelo de “Beleza fatal”, fará a série “Virando o jogo”, do Disney+, como Sapo. O personagem é irmão de Natasha (Gabz) e chefe da segurança de Luara (Carolina Dieckmmann). Após 'Tapas &…",
+        "link": "https://oglobo.globo.com/play/series/noticia/2026/12/22/drayson-menezzes-de-beleza-fatal-fara-serie-do-disney-sobre-o-jogo-do-bicho-confira-o-papel.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/LWQ82vVdjFjbTm3CtXDCaPdrmeU=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/C/y/KuhGuAR5yAMp2F2A47zA/drayson.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "d6a47327b9f447d18de114dca6e86830",
+        "titulo": "Começam os testes para a série de ficção sobre Ronald Biggs, que participou do assalto ao trem pagador na Inglaterra",
+        "resumo": "Já começaram os testes para a série “Biggs: o maior ladrão do mundo”, sobre Ronald Biggs, que participou do assalto ao trem pagador na Inglaterra, nos anos 1960, e depois fugiu para o Brasil. True crime: Disney+ terá…",
+        "link": "https://oglobo.globo.com/play/series/noticia/2026/12/22/comecam-os-testes-para-a-serie-de-ficcao-sobre-ronald-biggs-que-participou-do-assalto-ao-trem-pagador-na-inglaterra.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/bRCQLyEsEKlxzfv_9rRpBPkXoaw=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2024/p/C/LeVpYaRpWCHEHdbNSLGQ/biggs.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "d0d44d40293c88411384e2bc105599bc",
+        "titulo": "Último episódio do especial 'Paulo Gustavo em 3 atos', no Globoplay, mostrará minidocumentário e exibirá o espetáculo 'Minha mãe é uma peça'",
+        "resumo": "Nesta quinta-feira (24), às 22h30, chegará ao Globoplay o terceiro e último episódio de “Paulo Gustavo em 3 atos”, do Multishow. Entrevista: Miguel Falabella fala de projeto de novela que apresentou à Globo com…",
+        "link": "https://oglobo.globo.com/play/noticia/2026/12/22/ultimo-episodio-do-especial-paulo-gustavo-em-3-atos-no-globoplay-mostrara-minidocumentario-e-exibira-o-espetaculo-minha-mae-e-uma-peca.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/4F4vnD1NtP9VGTdEG0iJei9p2FE=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/j/o/r8qw4rTEeqQLyJYUE9SA/photo-2026-12-21-14-15-25.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "cd7d6e0f5bbc6e3fd1ab9ba6de45c1dd",
+        "titulo": "Isabelle Drummond e Daniel Rocha serão irmãos em série da Netflix",
+        "resumo": "Isabelle Drummond e Daniel Rocha viverão irmãos em “Deixa nevar”, série da Netflix baseada no livro cristão de Camila Antunes. A atriz estrela a trama no papel de uma designer de joias que se apaixona por um…",
+        "link": "https://oglobo.globo.com/play/series/noticia/2026/12/22/isabelle-drummond-e-daniel-rocha-serao-irmaos-em-serie-da-netflix.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/Xu5bBzpu14fVPKTHuwj5i9B3XUc=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/7/f/aAYb95SFKO14lYmjMTLQ/montagem-ig-1797868301181.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "8d50ba03a055632ce9f77028f93cb482",
+        "titulo": "'Romance em SP': Gabriela Medvedovsky e Jaffar Bambirra serão noivos no início da novela das 22h",
+        "resumo": "Na novela das 22h “Romance em SP”, Gabriela Medvedovsky e Jaffar Bambirra começarão a história como noivos, mas acabarão se separando. O rapaz será estilista da empresa da família, uma gigante varejista de roupas.…",
+        "link": "https://oglobo.globo.com/play/novelas/noticia/2026/12/22/romance-em-sp-gabriela-medvedovsky-e-jaffar-bambirra-serao-noivos-no-inicio-da-novela-das-22h.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/94B1qjlYeBtXfc-IDdyDf5dIfho=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/Y/J/P8QJ4JRGGbQ0lBoRUg8Q/montagem-ig-1797865436681.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "329766be0a1ea43cf10bbca2b66aa73c",
+        "titulo": "Série francesa 'Dix pour cent' vai ganhar versão brasileira. Saiba em qual plataforma de streaming",
+        "resumo": "A maravilhosa série francesa “Dix pour cent” ganhará uma versão brasileira no Globoplay. O trabalho de produção ficará a cargo da Kromaki. A comédia, atualmente disponível na Netflix, acompanha a rotina na…",
+        "link": "https://oglobo.globo.com/play/series/noticia/2026/12/22/serie-francesa-dix-pour-cent-vai-ganhar-versao-brasileira-saiba-em-qual-plataforma-de-streaming.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/NnkpUcSoR1OnFA6P1OAY2n6ReRg=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/5/B/f4kGAZRQ2SCQS4Eu4ygw/serie2.jpeg",
+        "fonte": "O Globo",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "be6f78e8afcf6bd047689b10fd570468",
+        "titulo": "Crítica | ‘Ray Gunn’ – Empolgante animação na NETFLIX dá um salto imaginativo em uma piscina de possibilidades",
+        "resumo": "Correndo com força por uma vaguinha na próxima edição do Oscar, na categoria de melhor animação, o empolgante longa-metragem de ficção científica Ray Gunn, que utiliza técnicas de animação 3D, nos convida para uma…",
+        "link": "https://cinepop.com.br/critica-ray-gunn-empolgante-animacao-na-netflix-da-um-salto-imaginativo-em-uma-piscina-de-possibilidades-780288/",
+        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/12/raygunn5.jpg",
+        "fonte": "Cinepop",
+        "data": "2026-12-22"
       }
     ],
     "shows": [
+      {
+        "id": "c537e15e8d7e6b56cad6dd33a442bbd4",
+        "titulo": "Xuxa alça voo em 2026, em turnê com nave acionada pela nostalgia da infância",
+        "resumo": "Xuxa na apresentação da turnê 'O último voo da nave' em Belo Horizonte (MG) Blad Meneghel / Reprodução Facebook Xuxa ♫ RETROSPECTIVA 2026 ♬ Xuxa Meneghel se confirmou um duradouro fenômeno de comunicação de massa e…",
+        "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/22/xuxa-alca-voo-em-2026-em-turne-com-nave-acionada-pela-nostalgia-da-infancia.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/5wwHo75hf8wobYBsL1ErvaKOYic=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/L/JtSMSBQB2D2xmg62d6hg/xuxa-bladmeneghel1.jpg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "e2fc4a197ce19719afe7c859ec1ade13",
+        "titulo": "Katy Perry foi só o começo? Rock in Rio e Corona fecham parceria até 2032",
+        "resumo": "Um show surpresa de Katy Perry realizado no sábado, 19, na Marina da Glória, no Rio, e ...",
+        "link": "https://www.terra.com.br/diversao/musica/rock-in-rio/katy-perry-foi-so-o-comeco-rock-in-rio-e-corona-fecham-parceria-ate-2032,dead44386574ee71eb27e34051d02add6a4i5ie8.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/22/1836465821-4jx2gap3yfcndet4c6uboirm5i.jpg",
+        "fonte": "Terra",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "94b9859d4c11028045d1cc5b4cd9a98c",
+        "titulo": "Corona assume o lugar da Heineken no Rock in Rio, em novo capítulo da disputa das cervejas 'premium'",
+        "resumo": "A próxima edição do Rock in Rio será apenas em 2028, mas a preparação para o festival já começou com a chegada de sua primeira atração: a cerveja Corona. A Ambev fechou uma parceria com o evento e tornou a marca a…",
+        "link": "https://oglobo.globo.com/economia/negocios/noticia/2026/12/22/corona-assume-o-lugar-da-heineken-no-rock-in-rio-em-novo-capitulo-da-disputa-das-cervejas-premium.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/-614qG6PlrgQzO7mHSSDd9ekRLc=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2024/X/2/2x4PwnTfmBRYomvL1EZA/thumbnail-image001.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "343f253c19adf6bc0098ba0b0bee4196",
+        "titulo": "Ministro do Planejamento vai ao show da Xuxa no Rio; assista",
+        "resumo": "Bruno Moretti prestigiou a cantora no domingo (20.dez); estava acompanhado de Samara Castro, que atua na Secom",
+        "link": "https://www.poder360.com.br/poder-gente/ministro-do-planejamento-vai-ao-show-da-xuxa-no-rio-assista/",
+        "imagem": "https://static.poder360.com.br/uploads/2026/12/bruno-moretti-xuxa-1600x686.jpg",
+        "fonte": "Poder360",
+        "data": "2026-12-22"
+      },
       {
         "id": "2969e06fac7356e6c4ca1e9990d60a5f",
         "titulo": "Palco do show da posse de Lula é montado na Esplanada",
@@ -223,42 +259,6 @@
         "imagem": "https://ac24horas.com/wp-content/uploads/2026/12/03022025-6dmkii-_mg_2067_raphagarcia-1170x658.jpg",
         "fonte": "Ac24horas",
         "data": "2026-12-22"
-      },
-      {
-        "id": "3c33e804172f7cae8cfbc0cd7f80c6fd",
-        "titulo": "Adriana Bombom explica dificuldade para dançar em show de Xuxa",
-        "resumo": "Adriana Bombom voltou a dividir o palco com Xuxa durante o espetáculo \"O Último Voo da Nave\", ...",
-        "link": "https://www.terra.com.br/diversao/adriana-bombom-explica-dificuldade-para-dancar-em-show-de-xuxa,39f5bbec13715cd7522d8d0e9f124f1dmfb6hwyb.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/22/1749840578-1797899177268-xl12h3.jpg",
-        "fonte": "Terra",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "ae582a711844b401170f09928358a3cc",
-        "titulo": "Posse de Lula terá shows de 70 artistas: Ney Matogrosso e Pabllo Vittar estão na lista; veja",
-        "resumo": "A primeira-dama Janja Lula da Silva confirmou no domingo (20) que nomes como Ney Matogrosso, Pabllo Vittar e Alceu Valença farão...",
-        "link": "https://www.osul.com.br/posse-de-lula-tera-shows-de-70-artistas-ney-matogrosso-e-pabllo-vittar-estao-na-lista-veja/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/12/jmegafesta-1.jpg",
-        "fonte": "O Sul",
-        "data": "2026-12-21"
-      },
-      {
-        "id": "48598dce93f55c3f7ea0fe9af5cf85f6",
-        "titulo": "Réveillon de Florianópolis terá 16 balsas e shows de Ana Castela",
-        "resumo": "A Prefeitura de Florianópolis prevê um espetáculo de fogos com 16 balsas e uma cascata luminosa na Ponte Hercílio Luz na virada de 31 de dezembro de 2026 para 1º de janeiro de 2027. A cascata terá 350 metros de…",
-        "link": "https://www.mixvale.com.br/2026/12/21/reveillon-de-florianopolis-tera-16-balsas-e-shows-de-ana-castela/",
-        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/12/ana-castela-instagram.jpg",
-        "fonte": "Mix Vale",
-        "data": "2026-12-21"
-      },
-      {
-        "id": "35af81242e80e0ae4c5178172b59991a",
-        "titulo": "Bloco do Prazer faz show de aquecimento para o Carnaval no Abaeté",
-        "resumo": "Em clima de Carnaval, Lidia Maria e o Bloco do Prazer se apresentam no Abaeté Boteco nesta terça-feira, 22",
-        "link": "https://www.opovo.com.br/vidaearte/agenda/2026/12/21/lidia-maria-e-o-bloco-do-prazer-fazem-aquecimento-para-o-carnaval.html",
-        "imagem": "https://www.opovo.com.br/_midias/jpg/2026/12/21/img_4741-43386957.jpeg",
-        "fonte": "O Povo",
-        "data": "2026-12-21"
       }
     ]
   }
