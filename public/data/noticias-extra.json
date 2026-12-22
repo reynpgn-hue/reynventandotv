@@ -1,264 +1,264 @@
 {
-  "atualizadoEm": "2026-12-21T16:13:09.047Z",
+  "atualizadoEm": "2026-12-22T00:59:41.415Z",
   "categorias": {
     "tecnologia": [
       {
-        "id": "5c9069effd0c3df7ba64cd14fda21e54",
-        "titulo": "Inteligência artificial identifica amostras de urina sem infecção",
-        "resumo": "Um modelo de inteligência artificial pode identificar, antes mesmo de iniciar a cultura laboratorial, quais amostras de urina têm baixa […]",
-        "link": "https://www.tribunapr.com.br/saude-e-bem-estar/inteligencia-artificial-identifica-amostras-de-urina-sem-infeccao/",
-        "imagem": "https://www.tribunapr.com.br/wp-content/uploads/2026/10/23135201/procedimento-medico-na-maca.jpg",
-        "fonte": "Tribuna Pr",
+        "id": "facdc80e19e8d92e720811f451ce1d54",
+        "titulo": "Marco Legal da inteligência artificial deve ser votado nesta segunda e pode mudar o uso de ChatGPT, Gemini e Claude no Brasil",
+        "resumo": "A Câmara dos Deputados pode votar nesta segunda-feira (21) o marco legal da inteligência artificial (IA). O projeto de lei prevê obrigações para as",
+        "link": "https://www.nsctotal.com.br/politica/marco-legal-da-inteligencia-artificial-deve-ser-votado-nesta-segunda-e-pode-mudar-o-uso-de-chatgpt-gemini-e-claude-no-brasil",
+        "imagem": "https://img.nsctotal.com.br/wp-content/uploads/2026/12/sessao-camara-dos-deputados.jpg",
+        "fonte": "Nsc Total",
         "data": "2026-12-21"
       },
       {
-        "id": "f9aecbf68645755f6a075fd83b3ad150",
-        "titulo": "Cansado de receber ligações indesejadas? Saiba como seu celular pode te ajudar",
-        "resumo": "Para muitos brasileiros, receber ligações de números desconhecidos já virou parte da rotina. Em meio ao grande volume de chamadas, nem...",
-        "link": "https://www.osul.com.br/cansado-de-receber-ligacoes-indesejadas-saiba-como-seu-celular-pode-te-ajudar/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/01/smartphones.jpg",
-        "fonte": "O Sul",
+        "id": "4f293ed4d2990020b36a05fe040afcab",
+        "titulo": "Be My Eyes: aplicativo conecta pessoas cegas a voluntários que emprestam a visão pelo celular",
+        "resumo": "Plataforma gratuita permite chamadas de vídeo com pessoas de diferentes países para ajudar em tarefas cotidianas e também utiliza inteligência artificial para descrever imagens O post Be My Eyes: aplicativo conecta…",
+        "link": "https://diariodopara.com.br/cotidiano/be-my-eyes-aplicativo-conecta-pessoas-cegas-a-voluntarios-que-emprestam-a-visao-pelo-celular/",
+        "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/social-1237924-746671.jpg",
+        "fonte": "Diário Do Pará",
         "data": "2026-12-21"
       },
       {
-        "id": "2b12bba117b48b3afa637f8b9cf3a951",
-        "titulo": "Motorista esquece a carteira em casa, é parado numa blitz e descobre que o documento do carro e a CNH no celular já bastam para seguir viagem",
-        "resumo": "Quem esquece a carteira em casa não precisa entrar em pânico ao ver uma blitz. A CNH digital e o documento do carro no celular, o CRLV digital, têm a mesma validade da versão em papel, e a dispensa do porte da…",
-        "link": "https://oantagonista.com.br/ladooa/entretenimento/motorista-esquece-a-carteira-em-casa-e-parado-numa-blitz-e-descobre-que-o-documento-do-carro-e-a-cnh-no-celular-ja-bastam-para-seguir-viagem/",
-        "imagem": "https://cdn.oantagonista.com/uploads/2026/12/motorista-esquece-a-carteira-em-casa-e-parado-capa.jpg",
+        "id": "70dc6dbe117a42a16a262ff1b7ac3b4f",
+        "titulo": "Essa startup cria personas sintéticas com AI – e acaba de atrair o Google",
+        "resumo": "A Galaxies – uma startup brasileira que usa inteligência artificial para criar ‘personas sintéticas’ capazes de simular comportamentos e preferências de consumidores – atraiu o Google numa rodada seed que vai bancar…",
+        "link": "https://braziljournal.com/essa-startup-cria-personas-sinteticas-com-ai-e-acaba-de-atrair-o-google",
+        "imagem": "https://codex-braziljournal.codexcdn.net/assets/asDt1ZPwmYv15qA29.jpg?width=1200&height=675&quality=85&resize=fill",
+        "fonte": "Brazil Journal",
+        "data": "2026-12-21"
+      },
+      {
+        "id": "e2a7a84f7970c5dbd7c6b3a40bfd1b4d",
+        "titulo": "Adeus aos caixas: supermercado usa inteligência artificial, elimina caixas e cobra clientes automaticamente",
+        "resumo": "Inaugurado em Curitiba, o Muffato Go 2.0 usa inteligência artificial, câmeras e sensores para registrar compras sem caixas convencionais, em loja de 700 metros quadrados. O post Adeus aos caixas: supermercado usa…",
+        "link": "https://diariodopara.com.br/noticias/brasil/adeus-aos-caixas-supermercado-usa-inteligencia-artificial-elimina-caixas-e-cobra-clientes-automaticamente/",
+        "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_supermercadoIA6.jpg",
+        "fonte": "Diário Do Pará",
+        "data": "2026-12-21"
+      },
+      {
+        "id": "590c06d70e2478a32718d69dc3029241",
+        "titulo": "Câmara pode votar hoje regras para inteligência artificial",
+        "resumo": "Projeto de lei está entre prioridades do governo para ser aprovado antes do recesso parlamentar",
+        "link": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/camara-pode-votar-hoje-regras-para-inteligencia-artificial/",
+        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/21090301/fonte-01a2987a-e7e2-7680-a767-87c587eb22de.jpg",
+        "fonte": "Jornal De Brasília",
+        "data": "2026-12-21"
+      },
+      {
+        "id": "6c93dc5ccf5b730c05f09d0eb6d08677",
+        "titulo": "Bolsas da Ásia fecham em alta sustentadas por otimismo no setor de tecnologia",
+        "resumo": "Ações da TSMC e da Samsung sobem com força e valorização das gigantes de chips impulsionou principais índices de Taiwan e da Coreia do Sul",
+        "link": "https://www.cnnbrasil.com.br/economia/money/mercado/bolsas-da-asia-fecham-em-alta-ajudadas-por-renovacao-de-otimismo-com-setor-de-tecnologia/",
+        "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2021/08/41888_5008D82006DAC01B-3.jpg?w=1200&h=1200&crop=1",
+        "fonte": "Cnn Brasil",
+        "data": "2026-12-21"
+      },
+      {
+        "id": "939c361a0644da476bce3675d706592a",
+        "titulo": "Gi Blanco na Crusoé: A bandeira vermelha da inteligência artificial no Brasil",
+        "resumo": "Em 1865, o Parlamento britânico aprovou uma lei para disciplinar as locomotivas a vapor que circulavam pelas estradas. Eram máquinas pesadas, barulhentas, que estragavam o calçamento e assustavam os cavalos. A lei,…",
+        "link": "https://oantagonista.com.br/ladooa/tecnologia/gi-blanco-na-crusoe-a-bandeira-vermelha-da-inteligencia-artificial-no-brasil/",
+        "imagem": "https://cdn.oantagonista.com/uploads/2026/12/Bandeira-vermelha-IA.jpg",
         "fonte": "O Antagonista",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "8436c721e3635cc919c284a52841c7ec",
-        "titulo": "Duna 3 não usou inteligência artificial, afirma diretor",
-        "resumo": "Denis Villeneuve defende a criatividade humana, mas a própria franquia já utilizou machine learning para acelerar a produção de efeitos visuais.",
-        "link": "https://www.mundoconectado.com.br/inteligencia-artificial/duna-3-nao-usou-inteligencia-artificial-afirma-diretor/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/Duna-Parte-3-Warner-Bros-Divulgacao-640x360.jpg",
-        "fonte": "Mundo Conectado",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "f922e470b40c6c12c5538153bd5ba3eb",
-        "titulo": "Entidades gaúchas de tecnologia pedem adiamento da votação do Marco Legal da IA",
-        "resumo": "Assespro-RS divulgou carta aberta à bancada gaúcha neste domingo; votação do PL 2338/2023 está marcada para segunda-feira na Câmara e no Senado",
-        "link": "https://www.abcmais.com/economia/entidades-gauchas-de-tecnologia-pedem-adiamento-da-votacao-do-marco-legal-da-ia/",
-        "imagem": "https://midia.gruposinos.com.br/_midias/jpg/2026/12/20/ia-23004374.jpg",
-        "fonte": "Abc+",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "ba31546e479a1f9df63bfda538d7ddef",
-        "titulo": "Tandem OLED: como funciona a tecnologia de tela que estreou no Brasil com o Motorola Signature 27?",
-        "resumo": "Entenda como funciona o Tandem OLED nos celulares, seus ganhos de brilho, eficiência e durabilidade e as diferenças em relação às TVs OLED.",
-        "link": "https://www.mundoconectado.com.br/smartphones/tandem-oled-como-funciona-motorola-signature-27/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/Motorola_Signature27_Tandem_OLED_capa-640x360.jpg",
-        "fonte": "Mundo Conectado",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "30f5d59f909899fdb2905b3d85e44c03",
-        "titulo": "O roteiro de lancamentos da apple para 2027 que promete mudar o visual do iphone",
-        "resumo": "O planejamento da Apple para 2027 projeta um iPhone com vidro curvado para marcar os 20 anos do dispositivo. Segundo Mark Gurman, da Bloomberg, o…",
-        "link": "https://www.jornalcruzeiro.com.br/trends/2026/12/769827-o-roteiro-de-lancamentos-da-apple-para-2027-que-promete-mudar-o-visual-do-iphone.html",
-        "imagem": "https://www.jornalcruzeiro.com.br/_midias/jpg/2026/12/15/o_roteiro_de_lancamentos_da_apple_para_2027_que_promete_px_13844013-1799298.jpg",
-        "fonte": "Jornal Cruzeiro",
-        "data": "2026-12-20"
+        "data": "2026-12-21"
       }
     ],
     "filmes": [
       {
-        "id": "98a7ad1a171d82bc82ea8dcadcd18b9a",
-        "titulo": "Sessão da Tarde hoje: que filme passa na TV Globo segunda, 21/12/2026",
-        "resumo": "Um filme de comédia vai passar na Sessão da Tarde hoje, segunda, 21 de dezembro de 2026, (21/12/2026) às 15h25 (horário de Brasília), na TV Globo",
-        "link": "https://www.opovo.com.br/vidaearte/2026/12/21/sessao-da-tarde-hoje-que-filme-passa-na-tv-globo-segunda-21-12-2026.html",
-        "imagem": "https://www.opovo.com.br/_midias/jpg/2026/12/17/primeiro_natal_do_mundo-43362621.jpg",
-        "fonte": "O Povo",
+        "id": "1b4bf5ab884eb6fee1c2a6961b52e15b",
+        "titulo": "‘Vingadores: Doutor Destino’ quebra recorde de bilheteria e já chega perto do bilhão",
+        "resumo": "Épico da Marvel foi além do sucesso esperado, apesar de ser alvo das críticas mais severas da franquia até então",
+        "link": "https://veja.abril.com.br/cultura/vingadores-doutor-destino-quebra-recorde-de-bilheteria-e-ja-chega-perto-do-bilhao/",
+        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/09/vingadores-doutor-destino-capa-1.jpg",
+        "fonte": "Veja",
         "data": "2026-12-21"
       },
       {
-        "id": "675fdf971d9da8117ed66d405728a7d7",
-        "titulo": "Novo trailer de HOSHiN ENGi Re:surrection",
-        "resumo": "A publisher Shueisha Games e a desenvolvedora LASTWONDER divulgaram um novo trailer de HOSHiN ENGi Re:surrection, um jogo de ação roguelite baseado na fantasia da mitologia chinesa HOSHiN ENGi. O novo trailer oferece…",
-        "link": "https://psxbrasil.com.br/novo-trailer-de-hoshin-engi-resurrection/",
-        "imagem": "https://psxbrasil.com.br/wp-content/uploads/2026/12/GR8c9utoQM_maxres.jpg",
-        "fonte": "Psx Br",
-        "data": "2026-12-21"
-      },
-      {
-        "id": "a9d57417fe64860f3774fd2f0b9ab094",
-        "titulo": "Harley-Davidson Fat Boy foi lançada em 1990 com rodas fechadas e visual robusto, apareceu num filme de ação de sucesso e virou uma das custom mais famosas do mundo",
-        "resumo": "Para muitos motociclistas, nenhuma moto representa tão bem o estilo custom americano quanto as grandes Harley-Davidson. A Harley-Davidson Fat Boy, lançada em 1990, virou ícone com suas rodas fechadas, visual robusto…",
-        "link": "https://oantagonista.com.br/ladooa/entretenimento/harley-davidson-fat-boy-foi-lancada-em-1990-com-rodas-fechadas-e-visual-robusto-apareceu-num-filme-de-acao-de-sucesso-e-virou-uma-das-custom-mais-famosas-do-mundo/",
-        "imagem": "https://cdn.oantagonista.com/uploads/2026/12/a-fat-boy-e-uma-das-custom-mais-famosas-3069-1.jpg",
-        "fonte": "O Antagonista",
-        "data": "2026-12-21"
-      },
-      {
-        "id": "95d6bda2edbfd3a896b94eda1efb01a1",
-        "titulo": "De Papai Noel justiceiro à comédia romântica, veja cinco filmes para entrar no clima do Natal",
-        "resumo": "Além da ceia, dos panetones e dos momentos em família, os filmes de Natal também são uma espécie de tradição de final de ano. Otimistas, humorados e adocicados em sua maioria, os títulos natalinos dão sentimento de…",
-        "link": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://guia.folha.uol.com.br/cinema/2026/12/de-papai-noel-justiceiro-a-comedia-romantica-veja-cinco-filmes-para-entrar-no-clima-do-natal.shtml",
-        "imagem": "https://f.i.uol.com.br/fotografia/2026/12/18/17976155416b256fb519289_1797615541_3x2_rt.jpg",
-        "fonte": "Folha",
-        "data": "2026-12-21"
-      },
-      {
-        "id": "58bd35d0406b21703d291d603171a265",
-        "titulo": "Obra de escritor gaúcho será adaptada ao cinema",
-        "resumo": "A editora Dublinense assinou contrato negociando os direitos para adaptação audiovisual do romance “Pasta senza vino”, do escritor gaúcho Eduardo Krause. Quem adquiriu a opção para adaptar o livro às telas foi a…",
-        "link": "https://guaiba.com.br/obra-de-escritor-gacho-ser-adaptada-ao-cinema/",
-        "imagem": "https://guaiba.com.br/wp-content/uploads/2026/12/image-196.png",
-        "fonte": "Radio Guaiba Brazil",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "7befb361ccc1a369e22d63bb4064a136",
-        "titulo": "Com Rodrigo Santoro, filme de ação ´Três Horas Para Viver´ é dica para assistir no Prime Video",
-        "resumo": "Longa mistura suspense, perseguições e uma corrida contra o tempo em uma história protagonizada por Alan Ritchson O post Com Rodrigo Santoro, filme de ação ´Três Horas Para Viver´ é dica para assistir no Prime Video…",
-        "link": "https://www.folhabv.com.br/cotidiano/com-rodrigo-santoro-filme-de-acao-tres-horas-para-viver-e-dica-para-assistir-no-prime-video/",
-        "imagem": "https://uploads.folhabv.com.br/2026/12/wpzq-vu9shg.jpg",
-        "fonte": "Folha Bv",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "ca7f4eb328532eb461b2cbae6699a9bb",
-        "titulo": "Vila de 15 mil m² onde vivem veteranos da Globo tem cerca de 50 casas, cinema, piscina, salão de beleza e ganhou até estúdio de dublagem da Netflix",
-        "resumo": "Conheça o Retiro dos Artistas, complexo de 15 mil m² no Rio que acolhe veteranos da cultura e oferece casas, teatro, piscina e estúdio de dublagem O post Vila de 15 mil m² onde vivem veteranos da Globo tem cerca de…",
-        "link": "https://www.gazetasp.com.br/entretenimento/vila-de-15-mil-m%C2%B2-onde-vivem-veteranos-da-globo-tem-cerca-de-50-casas-cinema-piscina-salao-de-beleza-e-ganhou-ate-estudio-de-dublagem-da-netflix/",
-        "imagem": "https://cdn.gazetasp.com.br/uploads/2026/12/1-8-649x365.jpg",
-        "fonte": "Gazetasp Br",
-        "data": "2026-12-20"
-      }
-    ],
-    "series": [
-      {
-        "id": "6c36fdb60f8b060f9550a3442da113db",
-        "titulo": "Série de ficção do Globoplay sobre o jogo do bicho tem gravações adiadas",
-        "resumo": "Por questões de planejamento, “A doutrina”, série do Globoplay sobre o jogo do bicho, teve as gravações adiadas. Previstas para o início do ano que vem, elas agora começarão só no carnaval de 2028. 'Resposta ao…",
-        "link": "https://oglobo.globo.com/play/series/noticia/2026/12/21/serie-de-ficcao-do-globoplay-sobre-o-jogo-do-bicho-tem-gravacoes-adiadas.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/vA2FyYlpbjIkzuzKkidFwykpK5E=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/I/E/OZIV8wRNemULNDsQGfVg/whatsapp-image-2026-08-22-at-01.02.18.jpeg",
-        "fonte": "O Globo",
-        "data": "2026-12-21"
-      },
-      {
-        "id": "9a260406b675c2d7757c100814f648c8",
-        "titulo": "‘O Espetáculo Vai Começar’: 3ª parte do DRAMA sul-coreano da Netflix ganha trailer; Confira!",
-        "resumo": "A Netflix divulgou o trailer oficial da 3ª e última parte de ‘O Espetáculo Vai Começar’ (‘Tantara’), novo drama de época sul-coreano. A nova leva de episódios chega à plataforma de streaming em 25 de dezembro.…",
-        "link": "https://cinepop.com.br/o-espetaculo-vai-comecar-3a-parte-do-drama-sul-coreano-da-netflix-ganha-trailer-confira-780117/",
-        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/11/tantara.jpg",
+        "id": "7d7fba09a0c8c616e90bfe8cb1f6fc16",
+        "titulo": "‘The Batman 2’: Scarlett Johansson revela que entrou para o filme por causa de Robert Pattinson",
+        "resumo": "Embora venha mantendo sigilo absoluto sobre os detalhes de sua personagem em ‘Batman: Parte II’, Scarlett Johansson finalmente revelou o principal motivo que a levou a aceitar o papel na aguardada sequência da DC: a…",
+        "link": "https://cinepop.com.br/the-batman-2-scarlett-johansson-revela-que-entrou-para-o-filme-por-causa-de-robert-pattinson-780132/",
+        "imagem": "https://cinepop.com.br/wp-content/uploads/2025/12/scarlett-johansson.jpg",
         "fonte": "Cinepop",
         "data": "2026-12-21"
       },
       {
-        "id": "da2a603fa730c2b97b534119388690aa",
-        "titulo": "Série Monster Hunter Stories alcança 5 milhões de unidades vendidas",
-        "resumo": "A Capcom anunciou que a série Monster Hunter Stories alcançou a marca de 5 milhões de unidades vendidas. Na lista Platinum Titles (jogos que venderam mais de 1 milhão), a Capcom lista o seguinte para cada jogo:…",
-        "link": "https://psxbrasil.com.br/serie-monster-hunter-stories-alcanca-5-milhoes-de-unidades-vendidas/",
-        "imagem": "https://psxbrasil.com.br/wp-content/uploads/2026/12/mhstories.jpg",
-        "fonte": "Psx Br",
+        "id": "b384d4da598b32924c08953d4b9c9d62",
+        "titulo": "Com 'Vingadores: Doutor Destino', Marvel domina o ranking das 5 maiores estreia da história do cinema",
+        "resumo": "Apesar de ter se tornado a produção pior avaliada pela crítica na história do Universo ...",
+        "link": "https://www.terra.com.br/diversao/entre-telas/com-vingadores-doutor-destino-marvel-domina-o-ranking-das-5-maiores-estreia-da-historia-do-cinema,9531034c207bb05206a7e127fd14a0dd6dnscqs3.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/21/1163064880-com-vingadores-doutor-destino-marvel-domina-o-ranking-das-5-maiores-estreia-da-historia-do-cinema-divulgacaomarvel-studios.jpg",
+        "fonte": "Terra",
         "data": "2026-12-21"
       },
       {
-        "id": "9686c46373262696a64e46d7abb6e951",
-        "titulo": "Resultado Tele Sena de Natal 2026: quarto sorteio da série (20/12/26)",
-        "resumo": "Acompanhe a série especial de Natal de 2027 O post Resultado Tele Sena de Natal 2026: quarto sorteio da série (20/12/26) apareceu primeiro em Jornal DCI.",
-        "link": "https://www.dci.com.br/financas/loterias/tele-sena/resultado-tele-sena-de-natal-2026-quarto-sorteio-da-serie-20-12-26/",
-        "imagem": "https://www.dci.com.br/wp-content/uploads/2026/12/resultado-tele-sena-de-natal.jpg",
-        "fonte": "Dci",
-        "data": "2026-12-20"
+        "id": "ba7388b2849936f7de8c852eb65cc7c9",
+        "titulo": "3ª temporada de Dandadan ganha janela de lançamento em 2027 e filme em 2028",
+        "resumo": "Boas notícias para os fãs A Jump Festa 27 foi recheado de novidades e boas notícias para fãs de Dandadan, que ganharam uma janela de lançamento para a 3ª temporada do anime, assim como um filme adaptando um dos arcos…",
+        "link": "https://br.ign.com/dandadan/158697/3a-temporada-de-dandadan-ganha-janela-de-lancamento-em-2027-e-filme-em-2028",
+        "imagem": "https://sm.ign.com/ign_br/screenshot/default/re-20261221-092305-0000_tqvr.jpg",
+        "fonte": "Ign Brasile",
+        "data": "2026-12-21"
       },
       {
-        "id": "9d048864e67fe76c84f3abcb5c1ae2f7",
-        "titulo": "Paulo Henrique Fontenelle prepara séries sobre Roberto Menescal e Renato Russo para 2027",
-        "resumo": "O cineasta Paulo Henrique Fontenelle prepara duas séries documentais sobre música para 2027. Ele finaliza uma sobre o compositor Roberto Menescal, um dos nomes da bossa nova, para o Canal Brasil e o Globoplay. A…",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/monicabergamo/2026/12/paulo-henrique-fontenelle-prepara-series-sobre-roberto-menescal-e-renato-russo-para-2027.shtml",
-        "imagem": "https://f.i.uol.com.br/fotografia/2026/12/17/17975562446b248814c4b71_1797556244_3x2_md.jpg",
-        "fonte": "Folha",
-        "data": "2026-12-20"
+        "id": "a3a728644b028e4d5933c2ae20cc763c",
+        "titulo": "Filmes natalinos preservam a nostalgia e o encanto de dezembro",
+        "resumo": "Assistir novamente a produções marcantes durante esse período permite reviver memórias da infância, reunir pessoas queridas e preservar o clima de Natal que atravessa gerações.",
+        "link": "https://www.correiodobrasil.com.br/a/filmes-natalinos-preservam-nostalgia-encanto-dezembro",
+        "imagem": "https://www.correiodobrasil.com.br/img/1837454_big-filme.jpg",
+        "fonte": "Correio Do Brasil",
+        "data": "2026-12-21"
       },
       {
-        "id": "395ee8951ef80a15a1a9aa36530e808f",
-        "titulo": "Paolla Oliveira, Bella Campos e Emílio Dantas vivem triângulo amoroso em novo suspense da Netflix",
-        "resumo": "Suspense sensual baseado no best-seller de Raphael Montes, A Estranha na Cama reúne Paolla Oliveira, Emílio Dantas e Bella Campos e estreia na Netflix em 20 de janeiro de 2027. O post Paolla Oliveira, Bella Campos e…",
-        "link": "https://diariodopara.com.br/noticias/paolla-oliveira-bella-campos-e-emilio-dantas-vivem-triangulo-amoroso-em-novo-suspense-da-netflix/",
-        "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_AAAAQSx-THbiC0drT08yycV4oNA7clHahFb6IstcVpG9p7a-1hEkw4sKNEnSt1mLAEhRZC2j0MfSBjJIr0fmw5hCChLOYpScyE_V4KIylusaE0KlaFlQY0fs.jpg",
-        "fonte": "Diário Do Pará",
-        "data": "2026-12-20"
+        "id": "919c4f7d3d20ab06fd1519fac8d33f41",
+        "titulo": "Though I Am an Inept Villainess: Parte 2 ganha trailer oficial",
+        "resumo": "Anime retorna em 10 de janeiro O post Though I Am an Inept Villainess: Parte 2 ganha trailer oficial apareceu primeiro em O Vício.",
+        "link": "https://ovicio.com.br/though-i-am-an-inept-villainess-parte-2-ganha-trailer-oficial/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261221-20261221--qtikkr-rim4.jpg",
+        "fonte": "O Vício",
+        "data": "2026-12-21"
       },
       {
-        "id": "47c41f21c75843603538938352fa5d02",
-        "titulo": "Equipe de Harry Potter quebra o silêncio sobre quem será o novo Voldemort na série da HBO",
-        "resumo": "Em apenas uma semana, os fãs de Harry Potter terão a nova adaptação em mãos. A série, que já ...",
-        "link": "https://www.terra.com.br/diversao/entre-telas/equipe-de-harry-potter-quebra-o-silencio-sobre-quem-sera-o-novo-voldemort-na-serie-da-hbo,abd9297380309622a854782d87c281c6ab2vlmyb.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/20/1729480043-a8d75a878933568d623f5e237b99855e.jpg",
+        "id": "4d30277f92deb6ee763e3c02a285f9f8",
+        "titulo": "Em fim de semana de estreia, 'Vingadores: Doutor Destino' arrecada mais de 5 vezes a bilheteria de 'Duna 3'",
+        "resumo": "O Dunesday não conseguiu repetir o sucesso de Barbenheimer: apesar de dominarem as salas de ...",
+        "link": "https://www.terra.com.br/diversao/entre-telas/em-fim-de-semana-de-estreia-vingadores-doutor-destino-arrecada-mais-de-5-vezes-a-bilheteria-de-duna-3,0429dffebeb1d668bee6e5d4960857137u9e5ffi.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/21/1223688984-em-fim-de-semana-de-estreia-vingadores-doutor-destino-arrecada-mais-de-5-vezes-a-bilheteria-de-duna-3-divulgacaomarvel-studioswarner-bros-pictures.jpg",
         "fonte": "Terra",
-        "data": "2026-12-20"
+        "data": "2026-12-21"
+      }
+    ],
+    "series": [
+      {
+        "id": "6d1d3b0d30d7ea346c9064215b9f8488",
+        "titulo": "Roque Santeiro: confira o resumo da novela de 21 a 26/12",
+        "resumo": "Roque Santeiro é a atual novela da Edição Especial da Globo . Confira o resumo da semana de 21 a ...",
+        "link": "https://www.terra.com.br/diversao/tv/novelas/roque-santeiro-confira-o-resumo-da-novela-de-21-a-2612,ebeb30032bb0655ab09c3f7c2aadb1b8ivqqcryc.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/21/930367731-c60bd7d5roque-santeiro.jpg",
+        "fonte": "Terra",
+        "data": "2026-12-21"
+      },
+      {
+        "id": "ae2e1e8b674d509a734e633707ade31d",
+        "titulo": "Minha mãe recomendou e passei o fim de semana todo vidrado na TV: o dorama romântico e leve da Netflix, com Jeon Do-yeon e Jung Kyung-ho, que cura qualquer coração partido",
+        "resumo": "' Intensivão de Amor ', dorama sul-coreano de 2023 disponível na Netflix, é uma boa escolha para ...",
+        "link": "https://www.terra.com.br/diversao/gente/minha-mae-recomendou-e-passei-o-fim-de-semana-todo-vidrado-na-tv-o-dorama-romantico-e-leve-da-netflix-com-jeon-do-yeon-e-jung-kyung-ho-que-cura-qualquer-coracao-partido,73d9ad44f0bf98cac22e939cebf6339ddmuyxboy.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/21/1648469313-aacd9d425ce0ccfb-1400x823-1.jpg",
+        "fonte": "Terra",
+        "data": "2026-12-21"
+      },
+      {
+        "id": "b5bb08e78231bdfc0712312bb3a0c0d9",
+        "titulo": "Quem Ama Cuida: confira o resumo da novela de 21/12 a 02/01",
+        "resumo": "Quem Ama Cuida é a atual novela do horário das 21h da Globo . Confira o resumo da trama de 21 de ...",
+        "link": "https://www.terra.com.br/diversao/tv/novelas/quem-ama-cuida-confira-o-resumo-da-novela-de-2112-a-0201,706c0ea7a9fd2feb37fdd013c6537ec0pm1lj3z6.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/21/213686620-2c0713c6quem-ama-cuida-leticia-colin.jpg",
+        "fonte": "Terra",
+        "data": "2026-12-21"
+      },
+      {
+        "id": "d8072fc3f600f127d507a67220c9b30f",
+        "titulo": "Por Você: confira resumo da semana da novela das sete",
+        "resumo": "Sinopses de 14 a 19 de dezembro da novela das sete da Globo escrita por Dino Cantelli e Juliana Peres",
+        "link": "https://veja.abril.com.br/cultura/por-voce-confira-resumo-da-semana-da-novela-das-sete-16/",
+        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/11/images-9.jpg",
+        "fonte": "Veja",
+        "data": "2026-12-21"
+      },
+      {
+        "id": "a8d55704c48eb56446d370d632a3dc01",
+        "titulo": "Netflix revela k-dramas mais vistos de 2026; Coreia é 3º país mais presente no top 10 brasileiro",
+        "resumo": "Doramas mais vistos de 2026 na Netflix | Confira a lista completa, com My Royal Nemesis e Aprendendo a Lição",
+        "link": "https://www.omelete.com.br/korea/netflix-doramas-mais-vistos-de-2026-lista",
+        "imagem": "https://cdn.ome.lt/LbushAI438_NdDaXbgODCUBCaQk=/970x0/smart/filters:format(webp)/extras/conteudos/royal_AYV0XgQ.jpg",
+        "fonte": "Omelete",
+        "data": "2026-12-21"
+      },
+      {
+        "id": "e1a41511ddbfe3480adf8c7fc6b9e821",
+        "titulo": "Série de investigação da Netflix tem 5 episódios para segunda (21/12)",
+        "resumo": "A proximidade do fim do ano pode ser o convite perfeito para descobrir uma boa história sem precisar reservar muitas horas do dia. Para quem gosta de suspense criminal, a Netflix guarda uma produção sueca que combina…",
+        "link": "https://atarde.com.br/cineinsite/serie-de-investigacao-da-netflix-tem-5-episodios-para-segunda-2112-1412660",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/serie-de-investigacao-da-netflix-tem-5-episodios-p0141266000202612141824.jpg?xid=7494272",
+        "fonte": "A Tarde",
+        "data": "2026-12-21"
+      },
+      {
+        "id": "035af6cf67700ed1f4678af783e0e138",
+        "titulo": "Criadora da série de Harry Potter quis honrar a própria memória como fã ao adaptar a história",
+        "resumo": "Mais de 15 anos depois do lançamento do último filme da saga Harry Potter, os fãs da história ...",
+        "link": "https://www.terra.com.br/diversao/entre-telas/series/criadora-da-serie-de-harry-potter-quis-honrar-a-propria-memoria-como-fa-ao-adaptar-a-historia,159fe4c18dd06c8a63fbc3cc484a08b2bp6ix7s7.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/18/design-sem-nome-2026-12-17t233031-265-1iunnftwhhrg0.png",
+        "fonte": "Terra",
+        "data": "2026-12-21"
       }
     ],
     "shows": [
       {
-        "id": "269465b8865d2f184ada1f00f0fa9538",
-        "titulo": "Angra relança em LP em fevereiro o primeiro álbum, 'Angels cry', e estreia em abril a turnê de 25 anos de 'Rebirth'",
-        "resumo": "Imagem da reedição em LP duplo do primeiro álbum da banda Angra, 'Angels cry', lançado em 1993 Divulgação ♫ NOTÍCIA ♬ Banda paulistana de power metal formada em 1991, em São Paulo (SP), Angra revitaliza dois álbuns…",
-        "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/21/angra-relanca-em-lp-em-fevereiro-o-primeiro-album-angels-cry-e-estreia-em-abril-a-turne-de-25-anos-de-rebirth.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/eoK3qz30iMHbmBRpWsbLPLhiXZ8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/5/L/2tFragTfO9Ie9iJbEziA/angra-vinil-amarelo-angels-cry.jpeg",
-        "fonte": "G1 - O Portal",
-        "data": "2026-12-21"
-      },
-      {
-        "id": "6fae3f04798dab0b51d5cd474bebcb4a",
-        "titulo": "Curitiba dá início à turnê 2027 do Ballet de Kiev pelo Brasil",
-        "resumo": "O aclamado Ballet de Kiev apresenta “O Lago dos Cisnes” no Teatro Guaíra, em fevereiro de 2027, abrindo por Curitiba... O post Curitiba dá início à turnê 2027 do Ballet de Kiev pelo Brasil apareceu primeiro em Bem…",
-        "link": "https://www.bemparana.com.br/cultura/curitiba-da-inicio-a-turne-2027-do-ballet-de-kiev-pelo-brasil/",
-        "imagem": "https://www.bemparana.com.br/wp-content/uploads/2026/12/7f2-6.jpg",
-        "fonte": "Bemparana Br",
-        "data": "2026-12-21"
-      },
-      {
-        "id": "2029dd6a2431df8db318d229f8c8b593",
-        "titulo": "Gaby Amarantos e Fafá de Belém estão em lista de shows da posse de Lula",
-        "resumo": "Seu Jorge, Pabllo Vittar, Ney Matogrosso e outros nomes foram confirmados no Festival do Brasil, que integra as celebrações da posse de Lula, em 5 de janeiro de 2027. O post Gaby Amarantos e Fafá de Belém estão em…",
-        "link": "https://diariodopara.com.br/noticias/brasil/gaby-amarantos-e-fafa-de-belem-estao-em-lista-de-shows-da-posse-de-lula/",
-        "imagem": "https://diariodopara.com.br/wp-content/uploads/2025/12/imagem_otimizada-2025-12-23T175458.098.jpg",
-        "fonte": "Diário Do Pará",
-        "data": "2026-12-21"
-      },
-      {
-        "id": "8909dac6c9385b966017f83c4c011f58",
-        "titulo": "Ferrugem reúne multidão no último domingo de shows no Natal da Integração, em Campo Bom",
-        "resumo": "Grande nome da festa deste ano, cantor subiu ao palco por volta das 21h no Largo Irmãos Vetter e marcou a despedida da 39ª edição do evento",
-        "link": "https://www.abcmais.com/regiao/ferrugem-reune-multidao-no-ultimo-domingo-de-shows-no-natal-da-integracao-em-campo-bom/",
-        "imagem": "https://midia.gruposinos.com.br/_midias/jpg/2026/12/20/whatsapp_image_2026_12_20_at_20_57_44-23004389.jpeg",
-        "fonte": "Abc+",
-        "data": "2026-12-21"
-      },
-      {
-        "id": "d7b6329856041c149b1ddeb2fd7be97f",
-        "titulo": "Show da Xuxa ao vivo no Maracanã: onde assistir neste domingo",
-        "resumo": "Acompanhe a transmissão O post Show da Xuxa ao vivo no Maracanã: onde assistir neste domingo apareceu primeiro em Jornal DCI.",
-        "link": "https://www.dci.com.br/dci-mais/cinema-e-tv/show-da-xuxa-ao-vivo-no-maracana-onde-assistir-neste-domingo/",
-        "imagem": "https://www.dci.com.br/wp-content/uploads/2026/07/Show-da-Xuxa-hoje-em-Sao-Paul.jpg",
-        "fonte": "Dci",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "91d8e25465155f977c117b272d97352c",
-        "titulo": "De Roger Waters a Tati Quebra Barraco: veja os 77 shows já confirmados para a posse de Lula",
-        "resumo": "Novos 39 nomes foram anunciados neste domingo; artistas não receberão cachê e governo quer pagar despesas com patrocínio",
-        "link": "https://veja.abril.com.br/brasil/de-roger-waters-a-tati-quebra-barraco-veja-os-77-shows-ja-confirmados-para-a-posse-de-lula/",
-        "imagem": "https://veja.abril.com.br/wp-content/uploads/2025/04/GettyImages-2172809374.jpg.jpg",
-        "fonte": "Veja",
-        "data": "2026-12-20"
-      },
-      {
-        "id": "683272a934a4f92e4530bd78c1d6f954",
-        "titulo": "Marlene Mattos pediu ingresso para assistir ao show de Xuxa no Rio? Aos 76 anos, empresária quebra o silêncio sobre rumor e manda recado à cantora após polêmicas e acusações: 'Torcendo pelo...'",
-        "resumo": "Xuxa está prestes a fazer história com um megashow da turnê ' O Último Voo da Nave ', que agita ...",
-        "link": "https://www.terra.com.br/diversao/marlene-mattos-pediu-ingresso-para-assistir-ao-show-de-xuxa-no-rio-aos-76-anos-empresaria-quebra-o-silencio-sobre-rumor-e-manda-recado-a-cantora-apos-polemicas-e-acusacoes-torcendo-pelo,a8831afe1451c2bfab04c0f0f3010d7dqme05r9j.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/20/1290420075-d24932b38173fed4-1400x823-1.jpg",
+        "id": "dc701add177a411d236791aca21befc9",
+        "titulo": "Fora do palco, Bárbara Borges emociona ao prestigiar último show de Xuxa no Maracanã",
+        "resumo": "A ausência de Bárbara Borges no elenco de O Último Voo da Nave não impediu a atriz de participar ...",
+        "link": "https://www.terra.com.br/diversao/gente/fora-do-palco-barbara-borges-emociona-ao-prestigiar-ultimo-show-de-xuxa-no-maracana,7470d229b35af566a791c23cc803564fh7aeyxgv.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/21/1547077685-fora-do-palco-barbara-borges-emociona-ao-prestigiar-ultimo-show-de-xuxa-no-maracana.png",
         "fonte": "Terra",
-        "data": "2026-12-20"
+        "data": "2026-12-21"
+      },
+      {
+        "id": "4ca54b07a95d8e61ba4f8ff63c1a90c7",
+        "titulo": "Ivete Sangalo faz participação em turnê de Xuxa e confunde artista ao revelar que vai ser avó: \"Meu Deus? O Marcelinho?\"",
+        "resumo": "A artista, que fez questão de curtir o show na frente do palco antes de fazer a participação, circulou pelos bastidores e chegou a conhecer a família de Shawn Mendes.",
+        "link": "https://www.bahianoticias.com.br/holofote/noticia/86609-ivete-sangalo-faz-participacao-em-turne-de-xuxa-e-confunde-artista-ao-revelar-que-vai-ser-avo-meu-deusa-o-marcelinhoa",
+        "imagem": "https://www.bahianoticias.com.br/fotos/holofote_noticias/86609/IMAGEM_NOTICIA_original.jpg",
+        "fonte": "Bahia Notícias",
+        "data": "2026-12-21"
+      },
+      {
+        "id": "2426b88a948bea3570fb9ab127d911e0",
+        "titulo": "Pediu ingresso? Marlene Mattos se pronuncia sobre show de Xuxa no Maracanã",
+        "resumo": "A ex-empresária Marlene Mattos, de 76 anos, rebateu os boatos de que teria pedido ingressos para ...",
+        "link": "https://www.terra.com.br/diversao/gente/pediu-ingresso-marlene-mattos-se-pronuncia-sobre-show-de-xuxa-no-maracana,e46e89d6185ea6827d286370667c214du2d6bvxr.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/21/394387501-pediu-ingresso-marlene-mattos-se-pronuncia-sobre-show-de-xuxa-no-maracana.jpg",
+        "fonte": "Terra",
+        "data": "2026-12-21"
+      },
+      {
+        "id": "828d3295baccb43ba0a14fcd38af097e",
+        "titulo": "Mesmo afastadas, ex-Paquita campeã de A Fazenda confirma ida a show de Xuxa",
+        "resumo": "A decisão de comparecer ao evento aconteceu após uma grande mobilização de admiradores nas redes sociais",
+        "link": "https://www.dgabc.com.br/Noticia/4375543/mesmo-afastadas-ex-paquita-campea-de-a-fazenda-confirma-ida-a-show-de-xuxa",
+        "imagem": "https://www.dgabc.com.br/Imagens/Home/Index/20261220153951.jpg?altura=100",
+        "fonte": "Diário Do Grande Abc",
+        "data": "2026-12-21"
+      },
+      {
+        "id": "c4f306f45e479854c81385e8c6eff3fe",
+        "titulo": "Show de Xuxa no Maracanã é interrompido após falha na nave e público relata medo: \"Quase tombou\"",
+        "resumo": "O show, que contou com a participação de Ivete Sangalo e Adriana Bombom, levou 56 mil pessoas para o Maracanã, esgotando ingressos.",
+        "link": "https://www.bahianoticias.com.br/holofote/noticia/86610-show-de-xuxa-no-maracana-e-interrompido-apos-falha-na-nave-e-publico-relata-medo-quase-tombou",
+        "imagem": "https://www.bahianoticias.com.br/fotos/holofote_noticias/86610/IMAGEM_NOTICIA_original.jpg",
+        "fonte": "Bahia Notícias",
+        "data": "2026-12-21"
+      },
+      {
+        "id": "81959fee307fe326b4b56dd0db156cfa",
+        "titulo": "Participação de Sasha Meneghel marca show de Xuxa no Maracanã",
+        "resumo": "Além da herdeira da apresentadora, Adriana Bombom e as ex-paquitas subiram ao palco da turnê 'O Último Voo da Nave'",
+        "link": "https://odia.ig.com.br/diversao/celebridades/2026/12/7333618-participacao-de-sasha-meneghel-marca-show-de-xuxa-no-maracana.html",
+        "imagem": "https://odia.ig.com.br/_midias/jpg/2026/12/21/saveclip_app_966506042_18601110856079322_4224338017392810865_n-39877880.jpg",
+        "fonte": "Odia Ig Br",
+        "data": "2026-12-21"
+      },
+      {
+        "id": "1351b5f8ed3d5fd1fdd93182218d14bc",
+        "titulo": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
+        "resumo": "Relação tem 77 atrações; artistas não receberão cachês",
+        "link": "https://tribunaonline.com.br/politica/festival-do-brasil-posse-lula/",
+        "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/Nova-dimensao1-7-2.jpg",
+        "fonte": "Tribuna Online",
+        "data": "2026-12-21"
       }
     ]
   }
