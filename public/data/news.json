@@ -1,5 +1,37 @@
 [
   {
+    "id": "66df691e-0a50-4f05-bff4-4296fe8bfab9",
+    "titulo": "Vingadores: O Dia do Juízo Final está recebendo todos os tipos de cenas excluídas feitas por fãs graças aos vídeos de \"AI slop\"",
+    "resumo": "Parece claro que Vingadores: O Dia do Juízo Final deixou muitas coisas de fora, então os fãs estão criando todo tipo de conteúdo gerado por IA para juntar as peças.",
+    "tituloOriginal": "Avengers: Doomsday Is Getting All Kinds of Fan-Made Deleted Scenes Thanks to AI Slop Videos",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-22",
+    "link": "https://www.ign.com/articles/avengers-doomsday-is-getting-all-kinds-of-fan-made-deleted-scenes-thanks-to-ai-slop-videos",
+    "imagem": "https://assets-prd.ignimgs.com/2026/11/23/avengers-doomsday-mask-poster-1795452633173.png",
+    "destaque": true,
+    "sigla": "AD",
+    "tema": "tema-a"
+  },
+  {
+    "id": "d466be56-81be-46d6-8a27-ff7ec5de7e4e",
+    "titulo": "\"Não quero voltar a ser o Harry\" — Daniel Radcliffe não tem \"desejo\" de retornar na peça da Broadway \"Harry Potter e a Criança Amaldiçoada\"",
+    "resumo": "Daniel Radcliffe oficialmente não vai mais interpretar o Menino Que Sobreviveu, dizendo que não tem interesse em voltar a viver o personagem em \"Harry Potter e a Criança Amaldiçoada\" na Broadway.",
+    "tituloOriginal": "'I Don't Want to Be Harry Again' — Daniel Radcliffe Has No 'Desire' to Return in The Cursed Child Broadway Play",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-22",
+    "link": "https://www.ign.com/articles/i-dont-want-to-be-harry-again-daniel-radcliffe-has-no-desire-to-return-in-the-cursed-child-broadway-play",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/22/daniel-radcliffe-uninterested-in-return-harry-potter-cursed-child-1797903212824.jpg",
+    "destaque": false,
+    "sigla": "DW",
+    "tema": "tema-b"
+  },
+  {
     "id": "ed75546e-a368-406b-81a0-5ec0c3f05b50",
     "titulo": "A Disney não quer que o público saiba exatamente quanto custou produzir Vingadores: Dia do Juízo Final",
     "resumo": "Os Vingadores: O Dia do Juízo Final pode ser um dos filmes de maior bilheteria de todos os tempos, mas, se você quiser saber quanto custou para produzi-lo, não vai ter sorte.",
@@ -11,9 +43,9 @@
     "data": "2026-12-22",
     "link": "https://www.ign.com/articles/disney-doesnt-want-the-public-to-know-exactly-how-much-avengers-doomsday-cost-to-make",
     "imagem": "https://assets-prd.ignimgs.com/2026/08/15/doomthumb-1786767136045.png",
-    "destaque": true,
+    "destaque": false,
     "sigla": "DD",
-    "tema": "tema-a"
+    "tema": "tema-c"
   },
   {
     "id": "c29a055b-b3c4-4834-8e03-585bef9de16d",
@@ -29,7 +61,7 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/11/24/mixcollage-23-nov-2026-11-43-pm-3459-1795495388581.jpg",
     "destaque": false,
     "sigla": "AD",
-    "tema": "tema-b"
+    "tema": "tema-d"
   },
   {
     "id": "edf5f372-f740-480e-8382-ff6be015479d",
@@ -43,38 +75,6 @@
     "data": "2026-12-21",
     "link": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-now-reportedly-included-in-all-showings-not-just-infinity-vision",
     "imagem": "https://assets-prd.ignimgs.com/2026/12/18/avengersdoomsday-blogroll-04-1797629431665.jpg",
-    "destaque": false,
-    "sigla": "AD",
-    "tema": "tema-c"
-  },
-  {
-    "id": "8eef4022-2fc4-4d02-a4e5-eaaf7b7ba48d",
-    "titulo": "Vingadores: Os fãs dizem que o enredo de Doomsday é um pouco parecido demais com o modo de história de Super Smash Bros. Brawl",
-    "resumo": "O enredo de Avengers: Doomsday e o modo de história Emissário do Subespaço de Super Smash Bros. Brawl aparentemente têm algumas coisas em comum, com os fãs indo à internet para apontar mais do que algumas semelhanças marcantes.",
-    "tituloOriginal": "Avengers: Doomsday Plot Is a Little Too Similar to Super Smash Bros. Brawl's Story Mode, Fans Say",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-21",
-    "link": "https://www.ign.com/articles/avengers-doomsday-plot-is-a-little-too-similar-to-super-smash-bros-brawls-story-mode-fans-say",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/21/avengers-smash-bros-1797893698648.png",
-    "destaque": false,
-    "sigla": "AD",
-    "tema": "tema-d"
-  },
-  {
-    "id": "bf3ffc2a-47d5-4be4-9479-885fe590524c",
-    "titulo": "Avengers: Doomsday Marketing confirma os destinos com spoilers de vários heróis da Marvel e dá esperança para o retorno de um personagem morto",
-    "resumo": "Vingadores: O Dia do Juízo Final mudou completamente o MCU para sempre, mas muitos personagens ficaram sem explicação. Felizmente, a Marvel aparentemente confirmou o destino de vários personagens por meio de suas respectivas redes sociais.",
-    "tituloOriginal": "Avengers: Doomsday Marketing Confirms Spoilery Fates of Various Marvel Heroes and Gives Hope for the Return of a Dead Character",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-21",
-    "link": "https://www.ign.com/articles/avengers-doomsday-marketing-confirms-spoilery-fates-of-various-marvel-heroes-and-gives-hope-for-the-return-of-a-dead-character",
-    "imagem": "https://assets-prd.ignimgs.com/2026/08/15/doomthumb-1786767136045.png",
     "destaque": false,
     "sigla": "AD",
     "tema": "tema-e"
