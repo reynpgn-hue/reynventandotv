@@ -1,263 +1,263 @@
 {
-  "atualizadoEm": "2026-12-23T06:32:45.568Z",
+  "atualizadoEm": "2026-12-23T14:20:48.676Z",
   "categorias": {
     "tecnologia": [
       {
-        "id": "d0d70d396c380119e5c3aea1c51b59a2",
-        "titulo": "OPPO confirma celular com bateria de 12.000 mAh e promete sete anos de durabilidade",
-        "resumo": "A7 Ultra será apresentado na China em 24 de dezembro, supera em 20% a capacidade do antecessor e intensifica a disputa por baterias gigantes.",
-        "link": "https://www.mundoconectado.com.br/smartphones/oppo-a7-ultra-bateria-12000-mah-lancamento/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/oppo-a7-ultra-branco-vermelho-divulgacao-horizontal-640x360.jpg",
-        "fonte": "Mundo Conectado",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "8794c1b0aa2d1c4bce7c680bf33e8aa7",
-        "titulo": "Apple, Samsung e Motorola: a guerra dos celulares dobráveis em 2027",
-        "resumo": "Mesmo com a chegada da Apple, o mercado de dobráveis enfrenta dificuldades para crescer no ritmo esperado. A Motorola pode surpreender, mas no Brasil é o preço quem manda.",
-        "link": "https://www.mundoconectado.com.br/smartphones/apple-samsung-motorola-guerra-celulares-dobraveis-2027/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/MC_Capa_Dobraveis_2027_Grafite-640x400.png",
-        "fonte": "Mundo Conectado",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "f96476fb1f5d6fd5ee1306e9454c12cd",
-        "titulo": "HP adota RTX Spark para novo notebook gamer HyperX OMEN, revela vazamento",
-        "resumo": "HyperX OMEN Transcend 14 está entre os primeiros notebooks gamer com RTX Spark",
-        "link": "https://www.adrenaline.com.br/nvidia/hp-adota-rtx-spark-para-novo-notebook-gamer-hyperx-omen-revela-vazamento/",
-        "imagem": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/notebook-gamer-hp-hyperx-rtx-spark-640x400.jpg",
+        "id": "1b610fe9a7d114c2c944c34eb932d636",
+        "titulo": "Notebook gamer sem GeForce ou Radeon dedicada? MSI aposta nos novos gráficos da Intel",
+        "resumo": "MSI lança Cyborg 15 C3M com Core Ultra X7 358H e gráficos Arc B390 integrados, sem GPU dedicada. Modelo tem tela de 144 Hz e chega à Europa!",
+        "link": "https://www.adrenaline.com.br/notebook/notebook-gamer-sem-geforce-ou-radeon-dedicada-msi-aposta-nos-novos-graficos-da-intel/",
+        "imagem": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/notebook-gamer-sem-geforce-ou-radeon-dedicada-msi-aposta-nos-novos-graficos-da-intel-cover-640x400.jpg",
         "fonte": "Adrenaline",
-        "data": "2026-12-22"
+        "data": "2026-12-23"
       },
       {
-        "id": "8498b93cd0266a6b819479d711024dc5",
-        "titulo": "Aplicativo Google Antigravity chega ao iOS e iPadOS para gerir agentes",
-        "resumo": "O Google lançou em 21 de dezembro de 2026 o aplicativo nativo do Antigravity para iOS, iPadOS e Android, levando o controle de agentes de programação com inteligência artificial para celulares e tablets. A ferramenta…",
-        "link": "https://www.mixvale.com.br/2026/12/22/aplicativo-google-antigravity-chega-ao-ios-e-ipados-para-gerir-agentes/",
-        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/12/google-antigravity-divulgacao.jpg",
-        "fonte": "Mix Vale",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "1141cb614a1cefbf0d7cfba5cabfeeed",
-        "titulo": "Pesquisador deixa Google e diz que IA está avançando rápido em uma 'aposta insana'",
-        "resumo": "Um importante pesquisador de inteligência artificial do Google deixou a empresa na semana passada, alertando na última sexta-feira (18) que os modelos de IA estão avançando mais rapidamente do que a capacidade dos…",
-        "link": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/pesquisador-deixa-google-e-diz-que-ia-esta-avancando-rapido-em-uma-aposta-insana.shtml",
-        "imagem": "https://f.i.uol.com.br/fotografia/2026/12/22/17979467406b2a7d74b615b_1797946740_3x2_xl.jpg",
-        "fonte": "Folha",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "57cffc1f1f19bec5dfd8ddd91ca19769",
-        "titulo": "Computador da Apple de 36 anos passa dois anos na chuva e na neve e ainda funciona",
-        "resumo": "Youtuber canadense deixou um Macintosh Classic exposto a 38 °C no verão, -18 °C no inverno; a máquina ligou lá em cima. Assista ao teste completo.",
-        "link": "https://www.mundoconectado.com.br/apple/macintosh-classic-apple-36-anos-dois-anos-telhado-chuva-neve-funciona/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/macintosh-classic-apple-36-anos-dois-anos-telhado-chuva-neve-funciona-640x400.jpg",
+        "id": "cb4cac3d3761b2f06b20b278608326c5",
+        "titulo": "Moto AI Pin: vazamento revela novo dispositivo vestível de inteligência artificial da Motorola",
+        "resumo": "Vazamento revela o Moto AI Pin, câmera vestível 4K da Motorola com tampa automática de lente e integração ao Qira, listado para a CES 2027!",
+        "link": "https://www.mundoconectado.com.br/gadgets/moto-ai-pin-vazamento-revela-novo-dispositivo-vestivel-de-inteligencia-artificial-da-motorola/",
+        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/moto-ai-pin-vazamento-revela-novo-dispositivo-vestivel-de-inteligencia-artificial-da-motorola-cover-640x400.jpg",
         "fonte": "Mundo Conectado",
-        "data": "2026-12-22"
+        "data": "2026-12-23"
       },
       {
-        "id": "b4d47e727e6b8299df854e3dd71c26a3",
-        "titulo": "Adeus, OLED? Samsung pode abandonar tecnologia em seus próximos smartwatches",
-        "resumo": "Divisão móvel da marca testa painéis microLED, padrão que já rendeu tela para relógio com 6.000 nits. Entenda os obstáculos antes da estreia.",
-        "link": "https://www.mundoconectado.com.br/vestiveis/samsung-galaxy-watch-microled-substituir-oled-testes-smartwatch/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/samsung-galaxy-watch-microled-substituir-oled-testes-smartwatch-640x400.jpg",
+        "id": "568d5cc033ffe88c04f8b383f20f89f3",
+        "titulo": "Apple libera versão revisada do iOS 27.4 beta 1 para iPhones",
+        "resumo": "Beta público do iOS 27.4 chega dias após a versão para desenvolvedores e adiciona busca por imagem no Safari e controles de voz no Siri AI!",
+        "link": "https://www.mundoconectado.com.br/apple/apple-libera-versao-revisada-do-ios-27-4-beta-1-para-iphones/",
+        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/apple-libera-versao-revisada-do-ios-27-4-beta-1-para-iphones-cover-640x400.jpg",
         "fonte": "Mundo Conectado",
+        "data": "2026-12-23"
+      },
+      {
+        "id": "effdb522e0fd627a35d8f05da0b404c5",
+        "titulo": "Gigante da tecnologia de SC cria trava inteligente contra furtos de Ozempic e Mounjaro e evita perdas em 85% dos casos",
+        "resumo": "Uma tecnologia desenvolvida pela Intelbras, empresa com sede em São José, na Grande Florianópolis, está sendo utilizada por grandes redes de farmácias",
+        "link": "https://www.nsctotal.com.br/economia/gigante-da-tecnologia-de-sc-cria-trava-inteligente-contra-furtos-de-ozempic-e-mounjaro-e-evita-perdas-em-85-dos-casos",
+        "imagem": "https://img.nsctotal.com.br/wp-content/uploads/2026/12/Gigante-da-tecnologia-de-SC-cria-trava-inteligente-contra-furtos-de-Ozempic-e-Mounjaro-e-evita-perdas-em-85-dos-casos.jpg",
+        "fonte": "Nsc Total",
+        "data": "2026-12-23"
+      },
+      {
+        "id": "3fb8a13b92cc2393810dcc52232d90c7",
+        "titulo": "Google Play agora vende gift cards de lojas e restaurantes",
+        "resumo": "Google Play vende vales-presente de moda, restaurantes, entretenimento e viagens, com descontos de até 20% na estreia; entenda!",
+        "link": "https://www.mundoconectado.com.br/google/google-play-agora-vende-gift-cards-de-lojas-e-restaurantes/",
+        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/google-play-agora-vende-gift-cards-de-lojas-e-restaurantes-cover-640x400.jpg",
+        "fonte": "Mundo Conectado",
+        "data": "2026-12-23"
+      },
+      {
+        "id": "6afabdca354d263d834fb9fd50c04e4c",
+        "titulo": "Trump avalia sanção a pacote de controle de chips de inteligência artificial",
+        "resumo": "O presidente norte-americano Donald Trump afirmou nesta terça-feira (22) que está analisando se vai sancionar o pacote de controle sobre […]",
+        "link": "https://www.tribunapr.com.br/noticias/economia/trump-avalia-sancao-a-pacote-de-controle-de-chips-de-inteligencia-artificial/",
+        "imagem": "https://www.tribunapr.com.br/wp-content/uploads/2026/04/15094205/Donald-Trump-2.webp",
+        "fonte": "Tribuna Pr",
+        "data": "2026-12-23"
+      },
+      {
+        "id": "3ae9101185cab6060dfa852a4c2b720c",
+        "titulo": "O que os brasileiros mais pesquisaram no Google e pediram no iFood em 2026",
+        "resumo": "A Copa do Mundo, as eleições e a política brasileira estiveram entre os assuntos que mais despertaram a curiosidade dos usuários...",
+        "link": "https://www.osul.com.br/o-que-os-brasileiros-mais-pesquisaram-no-google-e-pediram-no-ifood-em-2026/",
+        "imagem": "https://www.osul.com.br/wp-content/uploads/2023/03/ifood.jpg",
+        "fonte": "O Sul",
         "data": "2026-12-22"
       }
     ],
     "filmes": [
       {
-        "id": "96bd8e7b90de3f3d94b3321e778578fe",
-        "titulo": "PARA TUDO! Sony Pictures dá presente de Natal pra gente ao lançar trailer de “A Lenda de Zelda”",
-        "resumo": "CHAMANDO TODAS AS GAYMERS! A Sony Pictures e a Nintendo acabam de divulgar o primeiro trailer da aguardada adaptação live-action de “A Lenda de Zelda”, uma das franquias de videogame mais populares do mundo. A prévia…",
-        "link": "https://www.papelpop.com/2026/12/para-tudo-sony-pictures-da-presente-de-natal-pra-gente-ao-lancar-trailer-de-a-lenda-de-zelda/",
-        "imagem": "https://assets.papelpop.com/wp-content/uploads/2026/12/958302757_1162348846793677_1897052984500434491_n-scaled.jpeg",
-        "fonte": "Papelpop",
-        "data": "2026-12-22"
+        "id": "c46e9a2724ab4217c2eae19d2e94f40e",
+        "titulo": "Clint Eastwood morre aos 96 anos; relembre filmes e carreira",
+        "resumo": "Morre Clint Eastwood, ator de Dirty Harry e vencedor de dois Oscars como diretor. O post Clint Eastwood morre aos 96 anos; relembre filmes e carreira apareceu primeiro em Jornal DCI.",
+        "link": "https://www.dci.com.br/dci-mais/celebridades/clint-eastwood-morre-aos-96-anos-relembre-filmes-e-carreira/",
+        "imagem": "https://www.dci.com.br/wp-content/uploads/2026/12/clint-eastwood.jpg",
+        "fonte": "Dci",
+        "data": "2026-12-23"
       },
       {
-        "id": "a392440ff445ccd437431de139e4b77f",
-        "titulo": "Filme de animação produzido em Curitiba é selecionado por festivais internacionais",
-        "resumo": "O curta-metragem de animação “Espaços“, produzido em Curitiba, começa a ganhar o circuito internacional. O filme foi selecionado pelo WILDsound... O post Filme de animação produzido em Curitiba é selecionado por…",
-        "link": "https://www.bemparana.com.br/cultura/filme-de-animacao-produzido-em-curitiba-e-selecionado-por-festivais-internacionais/",
-        "imagem": "https://www.bemparana.com.br/wp-content/uploads/2026/12/image5.png",
-        "fonte": "Bemparana Br",
-        "data": "2026-12-22"
+        "id": "959679786e0db0d578d39eecbab6fad4",
+        "titulo": "Morre Clint Eastwood, ícone do cinema, aos 96 anos",
+        "resumo": "Com oito décadas de sucesso no cinema como ator e diretor, ficou conhecido por filmes como Gran Torino, Menina de Ouro e Os Imperdoáveis",
+        "link": "https://www.metropoles.com/entretenimento/cinema/morre-clint-eastwood",
+        "imagem": "https://images.metroimg.com/2026/12/29821351033_1a8bfa6102_b.jpg",
+        "fonte": "Metropoles",
+        "data": "2026-12-23"
       },
       {
-        "id": "8436fbf41384c69097469f452efa24bd",
-        "titulo": "A Lenda de Zelda’, com papel póstumo de Sam Neill, ganha trailer",
-        "resumo": "Dirigido por Wes Ball, que adaptou a saga \"Maze Runner\" para os cinemas, \"A Lenda de Zelda\" chega aos cinemas no dia 29 de abril pela Sony Pictures",
-        "link": "https://jornaldebrasilia.com.br/viva/cinema/a-lenda-de-zelda-com-papel-postumo-de-sam-neill-ganha-trailer/",
-        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/22131347/IMG_8731.webp",
-        "fonte": "Jornal De Brasília",
-        "data": "2026-12-22"
+        "id": "e8333c98945535cf3f836fd1b8d1ceb0",
+        "titulo": "Vá ao Nordeste visceral dos filmes de Cláudio Assis e Matheus Nachtergaele",
+        "resumo": "'Amarelo manga', marco do cinema brasileiro, e 'Big Jato' chegam à plataforma Reserva Imovision, ressaltando a bem-sucedida parceria do diretor com o ator",
+        "link": "https://www.em.com.br/cultura/2026/12/7558582-va-ao-nordeste-visceral-dos-filmes-de-claudio-assis-e-matheus-nachtergaele.html",
+        "imagem": "https://midias.em.com.br/_midias/jpg/2026/12/22/1600x900/1_wmc4capadupla-68488356.jpg",
+        "fonte": "Jornal Estado De Minas",
+        "data": "2026-12-23"
       },
       {
-        "id": "8937d0f4215f445eafdb49f799b13716",
-        "titulo": "FANTÁSTICO! Confira o primeiro trailer do live-action de ‘A Lenda de Zelda’",
-        "resumo": "A Sony Pictures divulgou o primeiro trailer da adaptação live-action de ‘A Lenda de Zelda‘ (The Legend of Zelda). Confira, dublado e legendado: O longa chegará aos cinemas nacionais no dia 29 de abril. Benjamin Evan…",
-        "link": "https://cinepop.com.br/fantastico-confira-o-primeiro-trailer-do-live-action-de-a-lenda-de-zelda-780299/",
-        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/12/a-lenda-de-zelda-live-action.jpg",
-        "fonte": "Cinepop",
-        "data": "2026-12-22"
+        "id": "f73157426bc74bda78e2faa3f09c9c02",
+        "titulo": "Clint Eastwood morre aos 96 anos; relembre o legado da lenda do cinema",
+        "resumo": "Ícone de Hollywood encerra sete décadas de clássicos diante e atrás das câmeras O post Clint Eastwood morre aos 96 anos; relembre o legado da lenda do cinema apareceu primeiro em O Vício.",
+        "link": "https://ovicio.com.br/clint-eastwood-morre-96-anos/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261222-c1-f3jm_udbs.webp",
+        "fonte": "O Vício",
+        "data": "2026-12-23"
       },
       {
-        "id": "7481af69c9f2734415a065c59166642b",
-        "titulo": "Sam Neill é confirmado como Rei Rhoam no trailer de Zelda",
-        "resumo": "O primeiro trailer do filme live-action de The Legend of Zelda confirmou Sam Neill como o Rei Rhoam. A apresentação foi feita pela Nintendo, que também anunciou novos nomes do elenco. Não há data nem local…",
-        "link": "https://www.mixvale.com.br/2026/12/22/sam-neill-e-confirmado-como-rei-rhoam-no-trailer-de-zelda/",
-        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/07/sam-neill.jpg",
-        "fonte": "Mix Vale",
-        "data": "2026-12-22"
+        "id": "b2b8ebbfd2051abcc2b8b4fb5da2aec1",
+        "titulo": "Clint Eastwood, astro e diretor de cinema, morre aos 96 anos",
+        "resumo": "Clint Eastwood, astro e diretor de cinema, morre aos 96 anos",
+        "link": "https://www.omelete.com.br/filmes/clint-eastwood-astro-e-diretor-de-cinema-morre-aos-96-anos",
+        "imagem": "https://cdn.ome.lt/_GzY1t2fZjR-z3PicxZX-RnjRpw=/970x0/smart/filters:format(webp)/extras/conteudos/Clint-Eastwood_dIU3kgO.jpg",
+        "fonte": "Omelete",
+        "data": "2026-12-23"
       },
       {
-        "id": "4b414bb55cb32d9f8fbc128dfeb11795",
-        "titulo": "Cinema em Fortaleza: Filmes em cartaz de hoje, 22 de dezembro(22/12)",
-        "resumo": "Veja programação - com estreia, horários de hoje, terça, 22 de dezembro(22/12), dos cinemas de Fortaleza.",
-        "link": "https://www.opovo.com.br/vidaearte/cinema/2026/12/22/cinema-em-fortaleza-filmes-em-cartaz-de-hoje-22-de-dezembro-22-12.html",
-        "imagem": "https://www.opovo.com.br/reboot/includes/assets/img/logo_og.webp",
-        "fonte": "O Povo",
-        "data": "2026-12-22"
+        "id": "a570b7159c8dcf7ec12b5abae76f57e7",
+        "titulo": "Morre Clint Eastwood, lenda do cinema e diretor vencedor do Oscar, aos 96 anos",
+        "resumo": "O ator, diretor e produtor Clint Eastwood, um dos maiores nomes da história do cinema norte-americano, morreu nesta terça-feira (22), aos 96 anos, em sua residência em Carmel, na Califórnia. A informação foi…",
+        "link": "https://www.diariodocentrodomundo.com.br/morre-clint-eastwood-lenda-do-cinema-e-diretor-vencedor-do-oscar-aos-96-anos/",
+        "imagem": "https://www.diariodocentrodomundo.com.br/wp-content/uploads/2026/12/images-1-5-1200x900.jpeg",
+        "fonte": "Dcm",
+        "data": "2026-12-23"
       },
       {
-        "id": "b2ed6b5d74e9d2401e1de163bb455b1b",
-        "titulo": "Cinema apela ao retrô, livro acolhe robô",
-        "resumo": "Ryan Gosling em cena de \"Star Wars: Starfighter\", décimo quarto filme da saga criada por George Lucas e primeiro com o ator, que estreia em 28 de maio Disney/Divulgação O consumo de entretenimento no mundo, com…",
-        "link": "https://valor.globo.com/publicacoes/especiais/tendencias-do-futuro/noticia/2026/12/22/cinema-apela-ao-retro-livro-acolhe-robo.ghtml",
-        "imagem": "https://s2-valor.glbimg.com/UxPFq4DpZTtjGlZKu1gvmKP8EAU=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/U/q/YA1lqdS8WMMl2EuG9kCA/22rel-200-entrete-g8-img01.jpg",
-        "fonte": "Valor Globo",
-        "data": "2026-12-22"
+        "id": "ad1ef02e96bb7a8d9251944c1a9c1f70",
+        "titulo": "Morre Clint Eastwood, astro maior do cinema americano e mundial, aos 96 anos",
+        "resumo": "Morreu nesta terça-feira (22), aos 96 anos, Clint Eastwood, um dos maiores astros de Hollywood desde os anos 1960, que redefiniu o cinema americano na frente e atrás das câmeras, seja como ator de faroestes e filmes…",
+        "link": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/morre-clint-eastwood-astro-maior-do-cinema-americano-e-mundial-aos-95-anos.shtml",
+        "imagem": "https://f.i.uol.com.br/fotografia/2025/09/22/175854926868d155149ea79_1758549268_3x2_md.jpg",
+        "fonte": "Folha",
+        "data": "2026-12-23"
       }
     ],
     "series": [
       {
-        "id": "0f9e0d7e6fe04a4384ee46669e6606c9",
-        "titulo": "Os Melhores do Mundo anunciam novela vertical baseado em peça",
-        "resumo": "Intitulada Tormentas da Paixão, a produção combina suspense, situações absurdas e humor",
-        "link": "https://www.metropoles.com/entretenimento/os-melhores-do-mundo-anunciam-novela-vertical-baseado-em-peca",
-        "imagem": "https://images.metroimg.com/2026/07/os-melhores-do-mundo1.jpeg",
-        "fonte": "Metropoles",
-        "data": "2026-12-22"
+        "id": "90e700d917e6955953a8210d2470a959",
+        "titulo": "Disney+ revela primeiras imagens de sete lançamentos coreanos para 2027",
+        "resumo": "Disney+ e Hulu revelam primeiras imagens de sete lançamentos coreanos para 2027",
+        "link": "https://www.omelete.com.br/korea/disney-plus-revela-primeiras-imagens-lancamentos-coreanos-2027",
+        "imagem": "https://cdn.ome.lt/eSlFILqhsHvsBS5HggVuI9XPQCY=/970x0/smart/filters:format(webp)/extras/conteudos/The-Koreans_FOlxd3P.webp",
+        "fonte": "Omelete",
+        "data": "2026-12-23"
       },
       {
-        "id": "2ee685daa19165c0956c15e2d05806be",
-        "titulo": "Popular série com Lily Collins retorna com NOVOS episódios esta semana!",
-        "resumo": "A popular série de comédia ‘Emily em Paris’, estrelada pela indicada ao Globo de Ouro Lily Collins (‘Espelho, Espelho Meu’), está caminhando para seu encerramento e retorna com sua 6ª e última temporada muito em…",
-        "link": "https://cinepop.com.br/popular-serie-com-lily-collins-retorna-com-novos-episodios-esta-semana-780348/",
-        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/08/emily-em-paris7.webp",
-        "fonte": "Cinepop",
-        "data": "2026-12-22"
+        "id": "48d9c659fecfb8facdb9b95fd20a562b",
+        "titulo": "HBO Max espalha experiências de 'Harry Potter' por São Paulo e Rio de Janeiro",
+        "resumo": "A magia inspirada no universo de Hogwarts vai ocupar espaços em São Paulo e no Rio de Janeiro para celebrar o lançamento de HARRY POTTER E A PEDRA FILOSOFAL, nova série HBO Original que estreia com dois episódios em…",
+        "link": "https://www.ouniversodatv.com/2026/12/hbo-max-espalha-experiencias-de-harry.html",
+        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjj02tTfnrPcnXeiRUocJ1bBmCDMCJbb3RZhyCImZYgmorNWrWpwBtSGpcJBYPENHRjMgxz3IeAGizf-C_wsdwHGiuUtVQiq9hZbVNmW1DVIgwir9Pi4IIXgM9vsvsi4dr-7GkKQSTuV1H_r0SUkITuUKVHPkXlEpDiFM046Q7mWgvJruEK-rk5jzVFcZkG/s72-w640-h426-c/C%C3%B3pia%20de%20_HBO3406.jpg",
+        "fonte": "O Universo Da Tv",
+        "data": "2026-12-23"
       },
       {
-        "id": "7371dd1836139bbe2110a944c597ad26",
-        "titulo": "‘RAULS’: Série NACIONAL da Netflix sobre golpes virtuais é renovada para a 2ª temporada!",
-        "resumo": "A Netflix revelou, através das redes sociais, que a série nacional ‘RAULS’, que fala sobre golpes virtuais, foi oficialmente renovada para a 2ª temporada. Detalhes sobre o próximo ciclo não foram divulgados. Na…",
-        "link": "https://cinepop.com.br/rauls-serie-nacional-da-netflix-sobre-golpes-virtuais-e-renovada-para-a-2a-temporada-780332/",
-        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/11/Rauls_n_S1_E5_00_41_21_09-R.jpg",
-        "fonte": "Cinepop",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "d5c28143ac981372c1b7e1d7fce40e2b",
-        "titulo": "Rauls é renovada para a segunda temporada pela Netflix",
-        "resumo": "Rauls fez sucesso em seu primeiro ano e somou mais de 6 milhões de visualizações em sua primeira semana no streaming",
-        "link": "https://www.metropoles.com/entretenimento/rauls-e-renovada-para-a-segunda-temporada-pela-netflix",
-        "imagem": "https://images.metroimg.com/2026/12/rauls-101-sc56-vb-00004-r.jpg",
-        "fonte": "Metropoles",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "87c058837181dab107c1cc8c59e8a802",
-        "titulo": "Mel Lisboa, Gabriel Sater e três bancos se metem no mato em série da Globoplay",
-        "resumo": "Biomas do Brasil e a Bioeconomia teve os últimos episódios gravados e deve estrear em abril de 2027. Fafá de Belém e Lucy Alves também estão no elenco.",
-        "link": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/mel-lisboa-gabriel-sater-e-tres-bancos-se-metem-no-mato-em-serie-da-globoplay/",
-        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/22093654/Mel-Lisboa-e-Gabriel-Sater-terminam-as-gravacoes-de-documentario-sobre-os-biomas-brasileiros.jpg",
+        "id": "2dbdc62e995c04619f187ff137df96a0",
+        "titulo": "Nova série de ‘Harry Potter’, da HBO, terá documentário divido em oito episódios",
+        "resumo": "“Making Magic” estreia no dia 28, com oito episódios sobre a produção da adaptação de “A Pedra Filosofal”",
+        "link": "https://jornaldebrasilia.com.br/entretenimento/nova-serie-de-harry-potter-da-hbo-tera-documentario-divido-em-oito-episodios/",
+        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/13095904/WhatsApp-Image-2026-12-13-at-09.52.15-2.jpeg",
         "fonte": "Jornal De Brasília",
+        "data": "2026-12-23"
+      },
+      {
+        "id": "754f769def7e0870236e022857012c45",
+        "titulo": "Caio Vegatti estreia como protagonista em série da RECORD inspirada em história real",
+        "resumo": "Foto: Léo RosárioCaio Vegatti fez sua estreia como protagonista na televisão aberta na noite desta segunda-feira (21), com a chegada de Até Onde Ele Vai, nova série da Record exibida às 22h. Escrita por Raphaela…",
+        "link": "https://www.ouniversodatv.com/2026/12/caio-vegatti-estreia-como-protagonista.html",
+        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHvQ3c4vztmBKg88e8OW0JzsC9iqzU3vwInTW9Rx7gW9y4HHuTiLJTe5Kui4R6kRlsPIoBwfUBTDyyMz1dUmb5Q1Nm5RAnAOkGZLzA65JLg3YmvOOIeyhAQSMkaE8EsiC_JdjyML8NB3LTWk0zUx7prpj7IpLkdjaWdR3hLcXeQZowIji75TWbe5cbwdUV/s72-w426-h640-c/mail%20-%202026-12-22T211557.813.jpg",
+        "fonte": "O Universo Da Tv",
+        "data": "2026-12-23"
+      },
+      {
+        "id": "f22d08d6d60472cb08852194981dc419",
+        "titulo": "YAIBA: Samurai Legend terá 2ª temporada com lançamento simultâneo exclusivo no Disney+",
+        "resumo": "YAIBA: Samurai Legend terá 2ª temporada com lançamento simultâneo exclusivo no Disney+",
+        "link": "https://www.omelete.com.br/mangas-animes/yaiba-samurai-legend-2-temporada-lancamento-simultaneo-disney-plus",
+        "imagem": "https://cdn.ome.lt/m8zPJjrZm97O-Zcfg_JOfEsMlS0=/970x0/smart/filters:format(webp)/extras/conteudos/Ready_for_more_YAIBA__-_0-1-22.png",
+        "fonte": "Omelete",
         "data": "2026-12-22"
       },
       {
-        "id": "fb1b57ac10c25507881d532023bb2dae",
-        "titulo": "Britney Spears defende Justin Timberlake após polêmica de série documental",
-        "resumo": "Mesmo com a internet inteira apontando o dedo para o ex, a princesinha do pop deu uma aula de maturidade, pediu o fim dos ataques e admitiu arrependimento sobre livro",
-        "link": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/britney-spears-defende-justin-timberlake-apos-polemica-de-serie-documental/",
-        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/22091859/WhatsApp-Image-2026-12-22-at-09.02.35.jpeg",
-        "fonte": "Jornal De Brasília",
+        "id": "7d236b4da12c1026f0c6b0a333361f3e",
+        "titulo": "Netflix confirma segunda temporada de 'RAULS' após sucesso mundial da série brasileira",
+        "resumo": "Foto: Vans Bumbeers/NetflixA Netflix confirmou hoje (22) que RAULS está renovada para a segunda temporada. A novidade foi anunciada no melhor estilo Raul, em um vídeo especial com parte da Tropa dos 7 (Samuel Naor,…",
+        "link": "https://www.ouniversodatv.com/2026/12/netflix-confirma-segunda-temporada-de.html",
+        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFrykFGBALzJ6yhp2gZAqrP_RwSYAZ185mr-CphSRKJiPfXvzOFeAGaGl0NbZtr_jfxEOykPOrEApUylXPbyBwuga7iO7f9KOLLWbQCEAKVquhvp2sYyLDmY0_lu_Kv2YUIaNAYARLarqvG0dkCCXngXi-SE7G4loxnDMJYFUy4cUIyiTIc97Qh_2KWm40/s72-w640-h426-c/RAULS_103-SC44_VB-00037-R.jpg",
+        "fonte": "O Universo Da Tv",
         "data": "2026-12-22"
       },
       {
-        "id": "134646f9bf08080249372cd3ed9bb5be",
-        "titulo": "Drayson Menezzes, de 'Beleza fatal', fará série do Disney+ sobre o jogo do bicho. Confira o papel",
-        "resumo": "Drayson Menezzes, o médico Marcelo de “Beleza fatal”, fará a série “Virando o jogo”, do Disney+, como Sapo. O personagem é irmão de Natasha (Gabz) e chefe da segurança de Luara (Carolina Dieckmmann). Após 'Tapas &…",
-        "link": "https://oglobo.globo.com/play/series/noticia/2026/12/22/drayson-menezzes-de-beleza-fatal-fara-serie-do-disney-sobre-o-jogo-do-bicho-confira-o-papel.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/LWQ82vVdjFjbTm3CtXDCaPdrmeU=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/C/y/KuhGuAR5yAMp2F2A47zA/drayson.jpg",
-        "fonte": "O Globo",
+        "id": "4653c9781fb6d4d2ffe7d12d18e6dbc2",
+        "titulo": "'Ti-Ti-Ti', 'Gülcemal: Amor Proibido' e 'Sensacional' chegam à programação de janeiro do Globoplay Novelas",
+        "resumo": "A programação de janeiro do Globoplay Novelas traz três grandes novidades para o público. Ao longo do mês, o canal mistura humor, drama e cultura com as estreias das novelas 'Ti-Ti-Ti' (2010) e 'Gülcemal: Amor…",
+        "link": "https://www.ouniversodatv.com/2026/12/ti-ti-ti-gulcemal-amor-proibido-e.html",
+        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgESSVMPXGOm8hfsGB_l9T6eVhbbJb1YKfmHE3ws8LhJX39PG371uvoPYupIvaDSuF9st6lzxyQEOryZuhuCbT5-WlomoPpQXQueDQDJqxV8K4VcHAZSdDz01pt_CN5mchtvwD3JqaJtrStv_hRoGCcEeqSkLauMXE4irNk72dxASqP7Wruxwi9CyOWD7nK/s72-w640-h360-c/globoplay-novelas%20(1).jpg",
+        "fonte": "O Universo Da Tv",
         "data": "2026-12-22"
       }
     ],
     "shows": [
       {
-        "id": "700a10981b3198655f894e1e48cf5647",
-        "titulo": "Caetano Veloso é confirmado no Nômade Festival 2027; veja outros nomes",
-        "resumo": "Cantor se apresenta no evento em 25 de abril, no mesmo dia de Gilberto Gil e BaianaSystem",
-        "link": "https://www.estadao.com.br/cultura/musica/caetano-veloso-e-confirmado-no-nomade-festival-2027-veja-outros-nomes/",
-        "imagem": "https://www.estadao.com.br/resizer/v2/HQQFF3IWWFDAPFQX3LUEETEX4Y.jpg?quality=80&auth=888592b7d5d8193342e8726c5e9a02bd494b75a28f0062cc270b8b5e491f9b1d&width=1200&height=1200&smart=true",
-        "fonte": "Estadao Br",
+        "id": "ec7086a42dce0890a38e6a9d2e057f30",
+        "titulo": "Baile da Santinha 2027 contará com show de Henry Freitas; saiba mais",
+        "resumo": "Henry Freitas vive uma fase de destaque na música nacional, conquistando o público com um repertório que mistura forró eletrônico e romantismo.",
+        "link": "https://www.bahianoticias.com.br/holofote/noticia/86622-baile-da-santinha-2027-contara-com-show-de-henry-freitas-saiba-mais",
+        "imagem": "https://www.bahianoticias.com.br/fotos/holofote_noticias/86622/IMAGEM_NOTICIA_original.jpg",
+        "fonte": "Bahia Notícias",
+        "data": "2026-12-23"
+      },
+      {
+        "id": "5818d02391e6ca459596ea649e2cc85f",
+        "titulo": "Procon-ES notifica empresas e cobra reembolso de ingressos para show de Shakira",
+        "resumo": "Empresas terão 24 horas para esclarecer situação do evento e apresentar plano de atendimento ao público e de reembolso",
+        "link": "https://www.folhavitoria.com.br/cotidiano/procon-es-notifica-empresas-e-cobra-reembolso-de-ingressos-para-show-de-shakira/",
+        "imagem": "https://uploads.folhavitoria.com.br/imagens/2026/12/shakira-no-es.jpg",
+        "fonte": "Folha Vitória",
         "data": "2026-12-22"
       },
       {
-        "id": "e6c89d270a908aef2d4acc34803a9258",
-        "titulo": "Sesc Verão 2027 leva shows e recreação de graça a 25 cidades do Rio, e a Costa Verde entra no roteiro com Angra dos Reis, Mangaratiba e Paraty",
-        "resumo": "O Sesc Verão 2027 vai ocupar praias, praças, parques e unidades do Sesc em 25 municípios do estado do Rio de 15 a 31 de janeiro, com esporte, recreação e shows gratuitos. A Costa Verde está na lista com Angra dos…",
-        "link": "https://www.tupi.fm/entretenimento/sesc-verao-2027-leva-shows-e-recreacao-de-graca-a-25-cidades-do-rio-e-a-costa-verde-entra-no-roteiro-com-angra-dos-reis-mangaratiba-e-paraty/",
-        "imagem": "https://www.tupi.fm/wp-content/uploads/2026/12/sesc-verao-2027-leva-shows-e-recreacao-de-graca-a-25-ci.jpg",
-        "fonte": "Super Rádio Tupi",
+        "id": "0d9e0c146f4c11be0a22e9d628c5b241",
+        "titulo": "Fernanda Takai fará show gratuito no Festival Jazz & Blues",
+        "resumo": "Artista sobe à Escadaria da Igreja Matriz no dia 8 de fevereiro, com repertório dedicado a Tom Jobim",
+        "link": "https://www.opovo.com.br/vidaearte/2026/12/22/fernanda-takai-fara-show-gratuito-no-festival-jazz-blues.html",
+        "imagem": "https://www.opovo.com.br/_midias/jpg/2026/12/22/fernanda_takai2-43399477.jpg",
+        "fonte": "O Povo",
         "data": "2026-12-22"
       },
       {
-        "id": "02c1bc0653d4d843509dc701e979eda4",
-        "titulo": "Bianca Andrade e Giovana Cordeiro dançam coladinhas em show de pagode",
-        "resumo": "Colegas no 'Dança dos Famosos', a influenciadora e a atriz surgiram em clima de romance no fim de semana",
-        "link": "https://odia.ig.com.br/diversao/celebridades/2026/12/7333913-bianca-andrade-e-giovana-cordeiro-dancam-coladinhas-em-show-de-pagode.html",
-        "imagem": "https://odia.ig.com.br/_midias/jpg/2026/12/14/img_9337-39850616.jpg",
-        "fonte": "Odia Ig Br",
+        "id": "9fb3b1454770ac36f4b68b8f9b09c052",
+        "titulo": "Selvagens à Procura de Lei anuncia pré-venda de novo álbum em LP",
+        "resumo": "Sexto disco da banda cearense ganhará edição dupla autografada, com nomes dos apoiadores no encarte",
+        "link": "https://www.opovo.com.br/vidaearte/2026/12/22/selvagens-a-procura-de-lei-anuncia-pre-venda-de-novo-album-em-vinil.html",
+        "imagem": "https://www.opovo.com.br/_midias/jpg/2026/10/16/image__1_-42901846.jpeg",
+        "fonte": "O Povo",
         "data": "2026-12-22"
       },
       {
-        "id": "c537e15e8d7e6b56cad6dd33a442bbd4",
-        "titulo": "Xuxa alça voo em 2026, em turnê com nave acionada pela nostalgia da infância",
-        "resumo": "Xuxa na apresentação da turnê 'O último voo da nave' em Belo Horizonte (MG) Blad Meneghel / Reprodução Facebook Xuxa ♫ RETROSPECTIVA 2026 ♬ Xuxa Meneghel se confirmou um duradouro fenômeno de comunicação de massa e…",
-        "link": "https://g1.globo.com/pop-arte/musica/blog/mauro-ferreira/post/2026/12/22/xuxa-alca-voo-em-2026-em-turne-com-nave-acionada-pela-nostalgia-da-infancia.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/5wwHo75hf8wobYBsL1ErvaKOYic=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/P/L/JtSMSBQB2D2xmg62d6hg/xuxa-bladmeneghel1.jpg",
-        "fonte": "G1 - O Portal",
+        "id": "c1f7ea5e993d29f5a6bb5fac8f732cd3",
+        "titulo": "Procon notifica empresa após cancelamento de show de Shakira",
+        "resumo": "Após receber a notificação, a Fever informou que fará o reembolso integral a todos os compradores de ingressos para o show de Shakira",
+        "link": "https://www.metropoles.com/entretenimento/procon-notifica-empresa-apos-cancelamento-de-show-de-shakira",
+        "imagem": "https://images.metroimg.com/2026/04/shakira-experimenta-pratos-classicos-da-culinaria-brasileira-veja.png",
+        "fonte": "Metropoles",
         "data": "2026-12-22"
       },
       {
-        "id": "e2fc4a197ce19719afe7c859ec1ade13",
-        "titulo": "Katy Perry foi só o começo? Rock in Rio e Corona fecham parceria até 2032",
-        "resumo": "Um show surpresa de Katy Perry realizado no sábado, 19, na Marina da Glória, no Rio, e ...",
-        "link": "https://www.terra.com.br/diversao/musica/rock-in-rio/katy-perry-foi-so-o-comeco-rock-in-rio-e-corona-fecham-parceria-ate-2032,dead44386574ee71eb27e34051d02add6a4i5ie8.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/22/1836465821-4jx2gap3yfcndet4c6uboirm5i.jpg",
-        "fonte": "Terra",
+        "id": "b7a5bd57f0797c5c6b1608b0a2c2cb33",
+        "titulo": "Caetano Veloso é confirmado no Nômade Festival 2027; veja outras atrações",
+        "resumo": "Caetano Veloso é confirmado no Nômade Festival; veja atrações",
+        "link": "https://www.uol.com.br/toca/noticias/2026/12/22/caetano-veloso-e-confirmado-no-nomade-festival-2027-veja-outras-atracoes.ghtm",
+        "imagem": "https://imguol.com/c/toca/8d/2025/11/04/caetano-veloso-no-rock-the-mountain-1762225908908_v2_300x225.jpg",
+        "fonte": "Uol",
         "data": "2026-12-22"
       },
       {
-        "id": "94b9859d4c11028045d1cc5b4cd9a98c",
-        "titulo": "Corona assume o lugar da Heineken no Rock in Rio, em novo capítulo da disputa das cervejas 'premium'",
-        "resumo": "A próxima edição do Rock in Rio será apenas em 2028, mas a preparação para o festival já começou com a chegada de sua primeira atração: a cerveja Corona. A Ambev fechou uma parceria com o evento e tornou a marca a…",
-        "link": "https://oglobo.globo.com/economia/negocios/noticia/2026/12/22/corona-assume-o-lugar-da-heineken-no-rock-in-rio-em-novo-capitulo-da-disputa-das-cervejas-premium.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/-614qG6PlrgQzO7mHSSDd9ekRLc=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2024/X/2/2x4PwnTfmBRYomvL1EZA/thumbnail-image001.jpg",
-        "fonte": "O Globo",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "343f253c19adf6bc0098ba0b0bee4196",
-        "titulo": "Ministro do Planejamento vai ao show da Xuxa no Rio; assista",
-        "resumo": "Bruno Moretti prestigiou a cantora no domingo (20.dez); estava acompanhado de Samara Castro, que atua na Secom",
-        "link": "https://www.poder360.com.br/poder-gente/ministro-do-planejamento-vai-ao-show-da-xuxa-no-rio-assista/",
-        "imagem": "https://static.poder360.com.br/uploads/2026/12/bruno-moretti-xuxa-1600x686.jpg",
-        "fonte": "Poder360",
+        "id": "d00a0fc3e7db459451c956b18f388417",
+        "titulo": "Após vender doces nas ruas, Ferrugem chega aos 38 anos com mansão de R$ 4 milhões, shows de R$ 500 mil e novo álbum com 50 milhões de reproduções",
+        "resumo": "Ex-vendedor de doces e jornais, Ferrugem possui mansão de R$ 4 milhões, tem shows de R$ 500 mil e alcançou 50 milhões com novo álbum O post Após vender doces nas ruas, Ferrugem chega aos 38 anos com mansão de R$ 4…",
+        "link": "https://www.gazetasp.com.br/entretenimento/apos-vender-doces-nas-ruas-ferrugem-chega-aos-38-anos-com-mansao-de-r-4-milhoes-shows-de-r-500-mil-e-novo-album-com-50-milhoes-de-reproducoes/",
+        "imagem": "https://cdn.gazetasp.com.br/uploads/2026/12/apos-vender-doces-e-jornais-nas-ruas-ferrugem-chega-aos-38-anos-com-mansao-de-r-4-milhoes-shows-de-r-500-mil-e-novo-album-com-50-milhoes-de-reproducoes-15-649x365.jpg",
+        "fonte": "Gazetasp Br",
         "data": "2026-12-22"
       }
     ]
