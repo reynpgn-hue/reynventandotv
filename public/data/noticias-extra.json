@@ -1,72 +1,126 @@
 {
-  "atualizadoEm": "2026-12-22T23:32:59.166Z",
+  "atualizadoEm": "2026-12-23T06:32:45.568Z",
   "categorias": {
     "tecnologia": [
       {
-        "id": "b574cbe08640592925f89379b6e6ac0f",
-        "titulo": "Herdeira do Walmart diz que não quer inteligência artificial e critica impacto ambiental da tecnologia",
-        "resumo": "Empresária é contra uso da tecnologia O post Herdeira do Walmart diz que não quer inteligência artificial e critica impacto ambiental da tecnologia apareceu primeiro em Jornal DCI.",
-        "link": "https://www.dci.com.br/tecnologia-e-games/herdeira-do-walmart-diz-que-nao-quer-inteligencia-artificial-e-critica-impacto-ambiental-da-tecnologia/",
-        "imagem": "https://www.dci.com.br/wp-content/uploads/2026/12/wallmart.jpg",
-        "fonte": "Dci",
+        "id": "d0d70d396c380119e5c3aea1c51b59a2",
+        "titulo": "OPPO confirma celular com bateria de 12.000 mAh e promete sete anos de durabilidade",
+        "resumo": "A7 Ultra será apresentado na China em 24 de dezembro, supera em 20% a capacidade do antecessor e intensifica a disputa por baterias gigantes.",
+        "link": "https://www.mundoconectado.com.br/smartphones/oppo-a7-ultra-bateria-12000-mah-lancamento/",
+        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/oppo-a7-ultra-branco-vermelho-divulgacao-horizontal-640x360.jpg",
+        "fonte": "Mundo Conectado",
         "data": "2026-12-22"
       },
       {
-        "id": "f707fc0fd185d89fdb4f7b44199a06bb",
-        "titulo": "Votação da Lei Geral da Inteligência Artificial fica para fevereiro",
-        "resumo": "Falta de acordo entre os deputados levou Hugo Motta a adiar a análise do projeto, que estava entre as prioridades do governo antes do recesso parlamentar",
-        "link": "https://www.brasil247.com/brasilia/votacao-da-lei-geral-da-inteligencia-artificial-fica-para-fevereiro/",
-        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/2026-03-11T223552Z_1967111588_RC2L2KA1OUCT_RTRMADP_3_ATLASSIAN-US-LAYOFFS_red-pauta_a33e92.jpg",
-        "fonte": "Brasil 247",
+        "id": "8794c1b0aa2d1c4bce7c680bf33e8aa7",
+        "titulo": "Apple, Samsung e Motorola: a guerra dos celulares dobráveis em 2027",
+        "resumo": "Mesmo com a chegada da Apple, o mercado de dobráveis enfrenta dificuldades para crescer no ritmo esperado. A Motorola pode surpreender, mas no Brasil é o preço quem manda.",
+        "link": "https://www.mundoconectado.com.br/smartphones/apple-samsung-motorola-guerra-celulares-dobraveis-2027/",
+        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/MC_Capa_Dobraveis_2027_Grafite-640x400.png",
+        "fonte": "Mundo Conectado",
         "data": "2026-12-22"
       },
       {
-        "id": "227b232f33540afa8583f527987a5a90",
-        "titulo": "'A tecnologia tem que resolver um problema': como o agro usa a IA para antever riscos climáticos e adaptar a produção",
-        "resumo": "No momento em que o planeta registra o El Niño mais forte dos últimos 100 anos, as empresas do ...",
-        "link": "https://www.terra.com.br/byte/negocios-e-ti/a-tecnologia-tem-que-resolver-um-problema-como-o-agro-usa-a-ia-para-antever-riscos-climaticos-e-adaptar-a-producao,d9280deb729bac4db35e55ae19bbef55h2tscfoq.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/15/lider-com-lider-atvos-s1jyr0uws9yb.png",
-        "fonte": "Terra",
+        "id": "f96476fb1f5d6fd5ee1306e9454c12cd",
+        "titulo": "HP adota RTX Spark para novo notebook gamer HyperX OMEN, revela vazamento",
+        "resumo": "HyperX OMEN Transcend 14 está entre os primeiros notebooks gamer com RTX Spark",
+        "link": "https://www.adrenaline.com.br/nvidia/hp-adota-rtx-spark-para-novo-notebook-gamer-hyperx-omen-revela-vazamento/",
+        "imagem": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/notebook-gamer-hp-hyperx-rtx-spark-640x400.jpg",
+        "fonte": "Adrenaline",
         "data": "2026-12-22"
       },
       {
-        "id": "8801f8ef18da1eb375b648df2926c485",
-        "titulo": "IA: Câmara adia votação do marco legal da inteligência artificial",
-        "resumo": "Votação do projeto de lei que regulamenta a tecnologia fica para a primeira semana de fevereiro. Proposta sofre resistência de setores empresariais",
-        "link": "https://www.correiobraziliense.com.br/politica/2026/12/7558117-ia-camara-adia-votacao-do-marco-legal-da-inteligencia-artificial.html",
-        "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/21/img20260224232917984-68482020.jpg",
-        "fonte": "Correio Braziliense",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "c9689e2d47b10d24e2bf515f4e0b81fb",
-        "titulo": "Vai viajar no fim do ano? Veja como proteger seus dados em caso de roubo ou perda do celular",
-        "resumo": "Celular Seguro Reprodução/TV Globo Antes de viajar ou participar das festas de fim de ano, uma forma de reduzir os prejuízos em caso de roubo, furto ou perda do celular é cadastrar o aparelho no Celular Seguro. A…",
-        "link": "https://g1.globo.com/tecnologia/noticia/2026/12/22/vai-viajar-no-fim-do-ano-veja-como-proteger-seus-dados-em-caso-de-roubo-ou-perda-do-celular.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/r4AZ0o54LrFCsiQlGgRJwRfc7d4=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/s/x/M1kOzNT8KwaWQ39TVjhQ/celular-seguro.jpg",
-        "fonte": "G1 - O Portal",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "c08b9950cb88d7f3738aa4369152efc1",
-        "titulo": "Águas Dançantes unem tecnologia e inclusão na Lagoa de Imboassica",
-        "resumo": "Espetáculo combina jatos de água coreografados, música, iluminação e drones na Lagoa de Imboassica Arquivo Secom O espetáculo das Águas Dançantes, um dos principais atrativos do Natal Magia 2026 em Macaé, segue com…",
-        "link": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/brk-ambiental/noticia/2026/12/22/aguas-dancantes-unem-tecnologia-e-inclusao-na-lagoa-de-imboassica.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/R7SjVrdLpEbDlU7skHcnBdDL8Vw=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/X/vamRsOQtGGpFy7ppnbBw/foto-1-aguas-dancantes.jpg",
-        "fonte": "G1 - O Portal",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "05e0e583470947d4204ccdad54278e03",
-        "titulo": "Apple libera iOS 27.3.1, iPadOS 27.3.1 e macOS 27.3.1 para corrigir falha explorada em ataques",
-        "resumo": "A Apple liberou o iOS 27.3.1, o iPadOS 27.3.1 e o macOS Golden Gate 27.3.1 na segunda-feira (21) para corrigir três falhas graves de segurança. Entre os problemas resolvidos está uma brecha no sistema de backup que…",
-        "link": "https://www.mixvale.com.br/2026/12/22/apple-libera-ios-27-3-1-ipados-27-3-1-e-macos-27-3-1-para-corrigir-falha-explorada-em-ataques/",
-        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/09/apple-ozgurdonmaz-istock-com.jpg",
+        "id": "8498b93cd0266a6b819479d711024dc5",
+        "titulo": "Aplicativo Google Antigravity chega ao iOS e iPadOS para gerir agentes",
+        "resumo": "O Google lançou em 21 de dezembro de 2026 o aplicativo nativo do Antigravity para iOS, iPadOS e Android, levando o controle de agentes de programação com inteligência artificial para celulares e tablets. A ferramenta…",
+        "link": "https://www.mixvale.com.br/2026/12/22/aplicativo-google-antigravity-chega-ao-ios-e-ipados-para-gerir-agentes/",
+        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/12/google-antigravity-divulgacao.jpg",
         "fonte": "Mix Vale",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "1141cb614a1cefbf0d7cfba5cabfeeed",
+        "titulo": "Pesquisador deixa Google e diz que IA está avançando rápido em uma 'aposta insana'",
+        "resumo": "Um importante pesquisador de inteligência artificial do Google deixou a empresa na semana passada, alertando na última sexta-feira (18) que os modelos de IA estão avançando mais rapidamente do que a capacidade dos…",
+        "link": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/pesquisador-deixa-google-e-diz-que-ia-esta-avancando-rapido-em-uma-aposta-insana.shtml",
+        "imagem": "https://f.i.uol.com.br/fotografia/2026/12/22/17979467406b2a7d74b615b_1797946740_3x2_xl.jpg",
+        "fonte": "Folha",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "57cffc1f1f19bec5dfd8ddd91ca19769",
+        "titulo": "Computador da Apple de 36 anos passa dois anos na chuva e na neve e ainda funciona",
+        "resumo": "Youtuber canadense deixou um Macintosh Classic exposto a 38 °C no verão, -18 °C no inverno; a máquina ligou lá em cima. Assista ao teste completo.",
+        "link": "https://www.mundoconectado.com.br/apple/macintosh-classic-apple-36-anos-dois-anos-telhado-chuva-neve-funciona/",
+        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/macintosh-classic-apple-36-anos-dois-anos-telhado-chuva-neve-funciona-640x400.jpg",
+        "fonte": "Mundo Conectado",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "b4d47e727e6b8299df854e3dd71c26a3",
+        "titulo": "Adeus, OLED? Samsung pode abandonar tecnologia em seus próximos smartwatches",
+        "resumo": "Divisão móvel da marca testa painéis microLED, padrão que já rendeu tela para relógio com 6.000 nits. Entenda os obstáculos antes da estreia.",
+        "link": "https://www.mundoconectado.com.br/vestiveis/samsung-galaxy-watch-microled-substituir-oled-testes-smartwatch/",
+        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/samsung-galaxy-watch-microled-substituir-oled-testes-smartwatch-640x400.jpg",
+        "fonte": "Mundo Conectado",
         "data": "2026-12-22"
       }
     ],
     "filmes": [
+      {
+        "id": "96bd8e7b90de3f3d94b3321e778578fe",
+        "titulo": "PARA TUDO! Sony Pictures dá presente de Natal pra gente ao lançar trailer de “A Lenda de Zelda”",
+        "resumo": "CHAMANDO TODAS AS GAYMERS! A Sony Pictures e a Nintendo acabam de divulgar o primeiro trailer da aguardada adaptação live-action de “A Lenda de Zelda”, uma das franquias de videogame mais populares do mundo. A prévia…",
+        "link": "https://www.papelpop.com/2026/12/para-tudo-sony-pictures-da-presente-de-natal-pra-gente-ao-lancar-trailer-de-a-lenda-de-zelda/",
+        "imagem": "https://assets.papelpop.com/wp-content/uploads/2026/12/958302757_1162348846793677_1897052984500434491_n-scaled.jpeg",
+        "fonte": "Papelpop",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "a392440ff445ccd437431de139e4b77f",
+        "titulo": "Filme de animação produzido em Curitiba é selecionado por festivais internacionais",
+        "resumo": "O curta-metragem de animação “Espaços“, produzido em Curitiba, começa a ganhar o circuito internacional. O filme foi selecionado pelo WILDsound... O post Filme de animação produzido em Curitiba é selecionado por…",
+        "link": "https://www.bemparana.com.br/cultura/filme-de-animacao-produzido-em-curitiba-e-selecionado-por-festivais-internacionais/",
+        "imagem": "https://www.bemparana.com.br/wp-content/uploads/2026/12/image5.png",
+        "fonte": "Bemparana Br",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "8436fbf41384c69097469f452efa24bd",
+        "titulo": "A Lenda de Zelda’, com papel póstumo de Sam Neill, ganha trailer",
+        "resumo": "Dirigido por Wes Ball, que adaptou a saga \"Maze Runner\" para os cinemas, \"A Lenda de Zelda\" chega aos cinemas no dia 29 de abril pela Sony Pictures",
+        "link": "https://jornaldebrasilia.com.br/viva/cinema/a-lenda-de-zelda-com-papel-postumo-de-sam-neill-ganha-trailer/",
+        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/22131347/IMG_8731.webp",
+        "fonte": "Jornal De Brasília",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "8937d0f4215f445eafdb49f799b13716",
+        "titulo": "FANTÁSTICO! Confira o primeiro trailer do live-action de ‘A Lenda de Zelda’",
+        "resumo": "A Sony Pictures divulgou o primeiro trailer da adaptação live-action de ‘A Lenda de Zelda‘ (The Legend of Zelda). Confira, dublado e legendado: O longa chegará aos cinemas nacionais no dia 29 de abril. Benjamin Evan…",
+        "link": "https://cinepop.com.br/fantastico-confira-o-primeiro-trailer-do-live-action-de-a-lenda-de-zelda-780299/",
+        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/12/a-lenda-de-zelda-live-action.jpg",
+        "fonte": "Cinepop",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "7481af69c9f2734415a065c59166642b",
+        "titulo": "Sam Neill é confirmado como Rei Rhoam no trailer de Zelda",
+        "resumo": "O primeiro trailer do filme live-action de The Legend of Zelda confirmou Sam Neill como o Rei Rhoam. A apresentação foi feita pela Nintendo, que também anunciou novos nomes do elenco. Não há data nem local…",
+        "link": "https://www.mixvale.com.br/2026/12/22/sam-neill-e-confirmado-como-rei-rhoam-no-trailer-de-zelda/",
+        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/07/sam-neill.jpg",
+        "fonte": "Mix Vale",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "4b414bb55cb32d9f8fbc128dfeb11795",
+        "titulo": "Cinema em Fortaleza: Filmes em cartaz de hoje, 22 de dezembro(22/12)",
+        "resumo": "Veja programação - com estreia, horários de hoje, terça, 22 de dezembro(22/12), dos cinemas de Fortaleza.",
+        "link": "https://www.opovo.com.br/vidaearte/cinema/2026/12/22/cinema-em-fortaleza-filmes-em-cartaz-de-hoje-22-de-dezembro-22-12.html",
+        "imagem": "https://www.opovo.com.br/reboot/includes/assets/img/logo_og.webp",
+        "fonte": "O Povo",
+        "data": "2026-12-22"
+      },
       {
         "id": "b2ed6b5d74e9d2401e1de163bb455b1b",
         "titulo": "Cinema apela ao retrô, livro acolhe robô",
@@ -75,63 +129,63 @@
         "imagem": "https://s2-valor.glbimg.com/UxPFq4DpZTtjGlZKu1gvmKP8EAU=/i.s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/internal_photos/bs/2026/U/q/YA1lqdS8WMMl2EuG9kCA/22rel-200-entrete-g8-img01.jpg",
         "fonte": "Valor Globo",
         "data": "2026-12-22"
-      },
-      {
-        "id": "cce39fd0797b3894e4818ed35fa73778",
-        "titulo": "'Não estamos tentando refazer os filmes', diz Nick Frost, Hagrid da série 'Harry Potter'",
-        "resumo": "g1 entrevista Nick Frost e Daniel Rigby, o Hagrid e o Válter da nova série Harry Potter Em \"Harry Potter e a Pedra Filosofal\", dois personagens funcionam logo de início como contrapontos diretos na vida do…",
-        "link": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/22/nao-estamos-tentando-refazer-os-filmes-diz-nick-frost-hagrid-da-serie-harry-potter.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/UD6Wj85HKk9F44dEPrI75AE0Pwo=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/C/K/z55j3cQ5OAA0UVAM8s0g/harrypotter-hagrid2.jpg",
-        "fonte": "G1 - O Portal",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "96421837541defaea347b2039a9e5b2a",
-        "titulo": "“Hakuna matata”: o verdadeiro significado da expressão de O Rei Leão que já era cantada 12 anos antes do filme",
-        "resumo": "Doze anos antes de Timão e Pumba apresentarem ao mundo uma filosofia de vida sem preocupações em O Rei Leão, a expressão “hakuna matata” já fazia parte de",
-        "link": "https://www.nsctotal.com.br/entretenimento/hakuna-matata-o-verdadeiro-significado-da-expressao-de-o-rei-leao-que-ja-era-cantada-12-anos-antes-do-filme",
-        "imagem": "https://img.nsctotal.com.br/wp-content/uploads/2026/08/hakuna-matata-o-rei-leao.png",
-        "fonte": "Nsc Total",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "6f5c0395db0e16b025bc35e970833dbf",
-        "titulo": "Filme de ficĂ§ĂŁo cientĂfica encerra gravaĂ§Ăľes em CuiabĂĄ",
-        "resumo": "As paisagens e os contrastes ambientais de Mato Grosso servem de cenĂĄrio para uma produĂ§ĂŁo cinematogrĂĄfica que combina drama e ficĂ§ĂŁo cientĂfica para abordar as relaĂ§Ăľes entre o ser humano e a natureza. O…",
-        "link": "https://www.diariodecuiaba.com.br/ilustrado/filme-de-ficcao-cientifica-encerra-gravacoes-em-cuiaba/768917",
-        "imagem": "https://diariodecuiaba.nyc3.digitaloceanspaces.com/storage/webdisco/2026/12/20/1200x900/3ccc86d3901047aeaccc2b2cf5c163a8-diariodecuiaba-com-br.png",
-        "fonte": "Diariodecuiaba",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "d336d75efb2c35242beb39e9bdd1decb",
-        "titulo": "Sessão da Tarde hoje: que filme passa na TV Globo terça, 22/12/2026",
-        "resumo": "Um filme de comédia vai passar na Sessão da Tarde hoje, terça, 22 de dezembro de 2026, (22/12/2026) às 15h25 (horário de Brasília), na TV Globo",
-        "link": "https://www.opovo.com.br/vidaearte/2026/12/22/sessao-da-tarde-hoje-que-filme-passa-na-tv-globo-terca-22-12-2026.html",
-        "imagem": "https://www.opovo.com.br/_midias/jpg/2026/12/21/vigiando_o_papai_noel_1024x593-43383549.jpg",
-        "fonte": "O Povo",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "485ca252827e524a8e4159b0cb8946a5",
-        "titulo": "O filme de um natal eterno",
-        "resumo": "Domingo passado eu assisti pela enésima vez o filme “A Felicidade não se Compra”, do gênio Frank Capra, estrelado por James Stewart e Donna Reed. E dessa vez havia um componente especial no desejo da reprise: os 80…",
-        "link": "https://tribunadonorte.com.br/colunas/o-filme-de-um-natal-eterno/",
-        "imagem": "https://storage.tribunadonorte.com.br/2026/12/20261222_5PO01_ALEX.jpg",
-        "fonte": "Tribuna Do Norte",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "704c96fe8caa99fb0cf13de783202a91",
-        "titulo": "Crítica | ‘O Último Pedido’ – O afeto e a ternura do pequenos gestos marcam ótimo filme na NETFLIX",
-        "resumo": "Você já parou pra pensar qual é a sua importância no lugar onde vive? Ao longo da vida, mesmo com as dificuldades batendo à porta a todo instante, a nossa noção de coletivo pode nos levar a acreditar que, se fizermos…",
-        "link": "https://cinepop.com.br/critica-o-ultimo-pedido-o-afeto-e-a-ternura-do-pequenos-gestos-marcam-otimo-filme-na-netflix-780279/",
-        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/12/ondelastorder1.jpg",
-        "fonte": "Cinepop",
-        "data": "2026-12-22"
       }
     ],
     "series": [
+      {
+        "id": "0f9e0d7e6fe04a4384ee46669e6606c9",
+        "titulo": "Os Melhores do Mundo anunciam novela vertical baseado em peça",
+        "resumo": "Intitulada Tormentas da Paixão, a produção combina suspense, situações absurdas e humor",
+        "link": "https://www.metropoles.com/entretenimento/os-melhores-do-mundo-anunciam-novela-vertical-baseado-em-peca",
+        "imagem": "https://images.metroimg.com/2026/07/os-melhores-do-mundo1.jpeg",
+        "fonte": "Metropoles",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "2ee685daa19165c0956c15e2d05806be",
+        "titulo": "Popular série com Lily Collins retorna com NOVOS episódios esta semana!",
+        "resumo": "A popular série de comédia ‘Emily em Paris’, estrelada pela indicada ao Globo de Ouro Lily Collins (‘Espelho, Espelho Meu’), está caminhando para seu encerramento e retorna com sua 6ª e última temporada muito em…",
+        "link": "https://cinepop.com.br/popular-serie-com-lily-collins-retorna-com-novos-episodios-esta-semana-780348/",
+        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/08/emily-em-paris7.webp",
+        "fonte": "Cinepop",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "7371dd1836139bbe2110a944c597ad26",
+        "titulo": "‘RAULS’: Série NACIONAL da Netflix sobre golpes virtuais é renovada para a 2ª temporada!",
+        "resumo": "A Netflix revelou, através das redes sociais, que a série nacional ‘RAULS’, que fala sobre golpes virtuais, foi oficialmente renovada para a 2ª temporada. Detalhes sobre o próximo ciclo não foram divulgados. Na…",
+        "link": "https://cinepop.com.br/rauls-serie-nacional-da-netflix-sobre-golpes-virtuais-e-renovada-para-a-2a-temporada-780332/",
+        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/11/Rauls_n_S1_E5_00_41_21_09-R.jpg",
+        "fonte": "Cinepop",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "d5c28143ac981372c1b7e1d7fce40e2b",
+        "titulo": "Rauls é renovada para a segunda temporada pela Netflix",
+        "resumo": "Rauls fez sucesso em seu primeiro ano e somou mais de 6 milhões de visualizações em sua primeira semana no streaming",
+        "link": "https://www.metropoles.com/entretenimento/rauls-e-renovada-para-a-segunda-temporada-pela-netflix",
+        "imagem": "https://images.metroimg.com/2026/12/rauls-101-sc56-vb-00004-r.jpg",
+        "fonte": "Metropoles",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "87c058837181dab107c1cc8c59e8a802",
+        "titulo": "Mel Lisboa, Gabriel Sater e três bancos se metem no mato em série da Globoplay",
+        "resumo": "Biomas do Brasil e a Bioeconomia teve os últimos episódios gravados e deve estrear em abril de 2027. Fafá de Belém e Lucy Alves também estão no elenco.",
+        "link": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/mel-lisboa-gabriel-sater-e-tres-bancos-se-metem-no-mato-em-serie-da-globoplay/",
+        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/22093654/Mel-Lisboa-e-Gabriel-Sater-terminam-as-gravacoes-de-documentario-sobre-os-biomas-brasileiros.jpg",
+        "fonte": "Jornal De Brasília",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "fb1b57ac10c25507881d532023bb2dae",
+        "titulo": "Britney Spears defende Justin Timberlake após polêmica de série documental",
+        "resumo": "Mesmo com a internet inteira apontando o dedo para o ex, a princesinha do pop deu uma aula de maturidade, pediu o fim dos ataques e admitiu arrependimento sobre livro",
+        "link": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/britney-spears-defende-justin-timberlake-apos-polemica-de-serie-documental/",
+        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/22091859/WhatsApp-Image-2026-12-22-at-09.02.35.jpeg",
+        "fonte": "Jornal De Brasília",
+        "data": "2026-12-22"
+      },
       {
         "id": "134646f9bf08080249372cd3ed9bb5be",
         "titulo": "Drayson Menezzes, de 'Beleza fatal', fará série do Disney+ sobre o jogo do bicho. Confira o papel",
@@ -140,63 +194,36 @@
         "imagem": "https://s2-oglobo.glbimg.com/LWQ82vVdjFjbTm3CtXDCaPdrmeU=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/C/y/KuhGuAR5yAMp2F2A47zA/drayson.jpg",
         "fonte": "O Globo",
         "data": "2026-12-22"
-      },
-      {
-        "id": "d6a47327b9f447d18de114dca6e86830",
-        "titulo": "Começam os testes para a série de ficção sobre Ronald Biggs, que participou do assalto ao trem pagador na Inglaterra",
-        "resumo": "Já começaram os testes para a série “Biggs: o maior ladrão do mundo”, sobre Ronald Biggs, que participou do assalto ao trem pagador na Inglaterra, nos anos 1960, e depois fugiu para o Brasil. True crime: Disney+ terá…",
-        "link": "https://oglobo.globo.com/play/series/noticia/2026/12/22/comecam-os-testes-para-a-serie-de-ficcao-sobre-ronald-biggs-que-participou-do-assalto-ao-trem-pagador-na-inglaterra.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/bRCQLyEsEKlxzfv_9rRpBPkXoaw=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2024/p/C/LeVpYaRpWCHEHdbNSLGQ/biggs.jpg",
-        "fonte": "O Globo",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "d0d44d40293c88411384e2bc105599bc",
-        "titulo": "Último episódio do especial 'Paulo Gustavo em 3 atos', no Globoplay, mostrará minidocumentário e exibirá o espetáculo 'Minha mãe é uma peça'",
-        "resumo": "Nesta quinta-feira (24), às 22h30, chegará ao Globoplay o terceiro e último episódio de “Paulo Gustavo em 3 atos”, do Multishow. Entrevista: Miguel Falabella fala de projeto de novela que apresentou à Globo com…",
-        "link": "https://oglobo.globo.com/play/noticia/2026/12/22/ultimo-episodio-do-especial-paulo-gustavo-em-3-atos-no-globoplay-mostrara-minidocumentario-e-exibira-o-espetaculo-minha-mae-e-uma-peca.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/4F4vnD1NtP9VGTdEG0iJei9p2FE=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/j/o/r8qw4rTEeqQLyJYUE9SA/photo-2026-12-21-14-15-25.jpg",
-        "fonte": "O Globo",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "cd7d6e0f5bbc6e3fd1ab9ba6de45c1dd",
-        "titulo": "Isabelle Drummond e Daniel Rocha serão irmãos em série da Netflix",
-        "resumo": "Isabelle Drummond e Daniel Rocha viverão irmãos em “Deixa nevar”, série da Netflix baseada no livro cristão de Camila Antunes. A atriz estrela a trama no papel de uma designer de joias que se apaixona por um…",
-        "link": "https://oglobo.globo.com/play/series/noticia/2026/12/22/isabelle-drummond-e-daniel-rocha-serao-irmaos-em-serie-da-netflix.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/Xu5bBzpu14fVPKTHuwj5i9B3XUc=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/7/f/aAYb95SFKO14lYmjMTLQ/montagem-ig-1797868301181.jpg",
-        "fonte": "O Globo",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "8d50ba03a055632ce9f77028f93cb482",
-        "titulo": "'Romance em SP': Gabriela Medvedovsky e Jaffar Bambirra serão noivos no início da novela das 22h",
-        "resumo": "Na novela das 22h “Romance em SP”, Gabriela Medvedovsky e Jaffar Bambirra começarão a história como noivos, mas acabarão se separando. O rapaz será estilista da empresa da família, uma gigante varejista de roupas.…",
-        "link": "https://oglobo.globo.com/play/novelas/noticia/2026/12/22/romance-em-sp-gabriela-medvedovsky-e-jaffar-bambirra-serao-noivos-no-inicio-da-novela-das-22h.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/94B1qjlYeBtXfc-IDdyDf5dIfho=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/Y/J/P8QJ4JRGGbQ0lBoRUg8Q/montagem-ig-1797865436681.jpg",
-        "fonte": "O Globo",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "329766be0a1ea43cf10bbca2b66aa73c",
-        "titulo": "Série francesa 'Dix pour cent' vai ganhar versão brasileira. Saiba em qual plataforma de streaming",
-        "resumo": "A maravilhosa série francesa “Dix pour cent” ganhará uma versão brasileira no Globoplay. O trabalho de produção ficará a cargo da Kromaki. A comédia, atualmente disponível na Netflix, acompanha a rotina na…",
-        "link": "https://oglobo.globo.com/play/series/noticia/2026/12/22/serie-francesa-dix-pour-cent-vai-ganhar-versao-brasileira-saiba-em-qual-plataforma-de-streaming.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/NnkpUcSoR1OnFA6P1OAY2n6ReRg=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/5/B/f4kGAZRQ2SCQS4Eu4ygw/serie2.jpeg",
-        "fonte": "O Globo",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "be6f78e8afcf6bd047689b10fd570468",
-        "titulo": "Crítica | ‘Ray Gunn’ – Empolgante animação na NETFLIX dá um salto imaginativo em uma piscina de possibilidades",
-        "resumo": "Correndo com força por uma vaguinha na próxima edição do Oscar, na categoria de melhor animação, o empolgante longa-metragem de ficção científica Ray Gunn, que utiliza técnicas de animação 3D, nos convida para uma…",
-        "link": "https://cinepop.com.br/critica-ray-gunn-empolgante-animacao-na-netflix-da-um-salto-imaginativo-em-uma-piscina-de-possibilidades-780288/",
-        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/12/raygunn5.jpg",
-        "fonte": "Cinepop",
-        "data": "2026-12-22"
       }
     ],
     "shows": [
+      {
+        "id": "700a10981b3198655f894e1e48cf5647",
+        "titulo": "Caetano Veloso é confirmado no Nômade Festival 2027; veja outros nomes",
+        "resumo": "Cantor se apresenta no evento em 25 de abril, no mesmo dia de Gilberto Gil e BaianaSystem",
+        "link": "https://www.estadao.com.br/cultura/musica/caetano-veloso-e-confirmado-no-nomade-festival-2027-veja-outros-nomes/",
+        "imagem": "https://www.estadao.com.br/resizer/v2/HQQFF3IWWFDAPFQX3LUEETEX4Y.jpg?quality=80&auth=888592b7d5d8193342e8726c5e9a02bd494b75a28f0062cc270b8b5e491f9b1d&width=1200&height=1200&smart=true",
+        "fonte": "Estadao Br",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "e6c89d270a908aef2d4acc34803a9258",
+        "titulo": "Sesc Verão 2027 leva shows e recreação de graça a 25 cidades do Rio, e a Costa Verde entra no roteiro com Angra dos Reis, Mangaratiba e Paraty",
+        "resumo": "O Sesc Verão 2027 vai ocupar praias, praças, parques e unidades do Sesc em 25 municípios do estado do Rio de 15 a 31 de janeiro, com esporte, recreação e shows gratuitos. A Costa Verde está na lista com Angra dos…",
+        "link": "https://www.tupi.fm/entretenimento/sesc-verao-2027-leva-shows-e-recreacao-de-graca-a-25-cidades-do-rio-e-a-costa-verde-entra-no-roteiro-com-angra-dos-reis-mangaratiba-e-paraty/",
+        "imagem": "https://www.tupi.fm/wp-content/uploads/2026/12/sesc-verao-2027-leva-shows-e-recreacao-de-graca-a-25-ci.jpg",
+        "fonte": "Super Rádio Tupi",
+        "data": "2026-12-22"
+      },
+      {
+        "id": "02c1bc0653d4d843509dc701e979eda4",
+        "titulo": "Bianca Andrade e Giovana Cordeiro dançam coladinhas em show de pagode",
+        "resumo": "Colegas no 'Dança dos Famosos', a influenciadora e a atriz surgiram em clima de romance no fim de semana",
+        "link": "https://odia.ig.com.br/diversao/celebridades/2026/12/7333913-bianca-andrade-e-giovana-cordeiro-dancam-coladinhas-em-show-de-pagode.html",
+        "imagem": "https://odia.ig.com.br/_midias/jpg/2026/12/14/img_9337-39850616.jpg",
+        "fonte": "Odia Ig Br",
+        "data": "2026-12-22"
+      },
       {
         "id": "c537e15e8d7e6b56cad6dd33a442bbd4",
         "titulo": "Xuxa alça voo em 2026, em turnê com nave acionada pela nostalgia da infância",
@@ -231,33 +258,6 @@
         "link": "https://www.poder360.com.br/poder-gente/ministro-do-planejamento-vai-ao-show-da-xuxa-no-rio-assista/",
         "imagem": "https://static.poder360.com.br/uploads/2026/12/bruno-moretti-xuxa-1600x686.jpg",
         "fonte": "Poder360",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "2969e06fac7356e6c4ca1e9990d60a5f",
-        "titulo": "Palco do show da posse de Lula é montado na Esplanada",
-        "resumo": "Festival do Brasil vai contar com mais de 70 artistas, como Pabllo Vittar, Nando Reis e Zeca Pagodinho",
-        "link": "https://www.poder360.com.br/poder-governo/palco-do-show-da-posse-de-lula-e-montado-na-esplanada/",
-        "imagem": "https://static.poder360.com.br/uploads/2026/12/palco-posse-lula-show-1-1600x686.jpg",
-        "fonte": "Poder360",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "e99456bef71cc269173c74ba8a311b38",
-        "titulo": "Show de Roberto Carlos em Caraguatatuba estava marcado para 20 de dezembro",
-        "resumo": "O show de Roberto Carlos em Caraguatatuba, no litoral norte de São Paulo, estava marcado para domingo, 20 de dezembro de 2026, às 20h, na Praça da Cultura, no Centro. A apresentação foi mantida “a princípio” depois…",
-        "link": "https://www.mixvale.com.br/2026/12/21/show-de-roberto-carlos-em-caraguatatuba-estava-marcado-para-20-de-dezembro/",
-        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/11/mixvale-imagem-padrao-1200x675-1.jpg",
-        "fonte": "Mix Vale",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "f076d00a4abecacd4dec4c6c3d8410d0",
-        "titulo": "Com Seu Jorge e Pabllo, veja lista final de shows na posse de Lula",
-        "resumo": "Os cantores Seu Jorge, Pabllo Vittar, Ney Matogrosso, Alceu Valença, Gloria Groove e Tati Quebra Barraco fazem parte da nova lista de artistas que se apresentarão em shows no Festival do Brasil, programação cultural…",
-        "link": "https://ac24horas.com/2026/12/21/com-seu-jorge-e-pabllo-veja-lista-final-de-shows-na-posse-de-lula/",
-        "imagem": "https://ac24horas.com/wp-content/uploads/2026/12/03022025-6dmkii-_mg_2067_raphagarcia-1170x658.jpg",
-        "fonte": "Ac24horas",
         "data": "2026-12-22"
       }
     ]
