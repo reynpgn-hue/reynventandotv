@@ -1,202 +1,220 @@
 {
-  "atualizadoEm": "2026-12-23T14:20:48.676Z",
+  "atualizadoEm": "2026-12-23T23:30:29.484Z",
   "categorias": {
     "tecnologia": [
       {
-        "id": "1b610fe9a7d114c2c944c34eb932d636",
-        "titulo": "Notebook gamer sem GeForce ou Radeon dedicada? MSI aposta nos novos gráficos da Intel",
-        "resumo": "MSI lança Cyborg 15 C3M com Core Ultra X7 358H e gráficos Arc B390 integrados, sem GPU dedicada. Modelo tem tela de 144 Hz e chega à Europa!",
-        "link": "https://www.adrenaline.com.br/notebook/notebook-gamer-sem-geforce-ou-radeon-dedicada-msi-aposta-nos-novos-graficos-da-intel/",
-        "imagem": "https://www.adrenaline.com.br/wp-content/uploads/2026/12/notebook-gamer-sem-geforce-ou-radeon-dedicada-msi-aposta-nos-novos-graficos-da-intel-cover-640x400.jpg",
-        "fonte": "Adrenaline",
-        "data": "2026-12-23"
-      },
-      {
-        "id": "cb4cac3d3761b2f06b20b278608326c5",
-        "titulo": "Moto AI Pin: vazamento revela novo dispositivo vestível de inteligência artificial da Motorola",
-        "resumo": "Vazamento revela o Moto AI Pin, câmera vestível 4K da Motorola com tampa automática de lente e integração ao Qira, listado para a CES 2027!",
-        "link": "https://www.mundoconectado.com.br/gadgets/moto-ai-pin-vazamento-revela-novo-dispositivo-vestivel-de-inteligencia-artificial-da-motorola/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/moto-ai-pin-vazamento-revela-novo-dispositivo-vestivel-de-inteligencia-artificial-da-motorola-cover-640x400.jpg",
-        "fonte": "Mundo Conectado",
-        "data": "2026-12-23"
-      },
-      {
-        "id": "568d5cc033ffe88c04f8b383f20f89f3",
-        "titulo": "Apple libera versão revisada do iOS 27.4 beta 1 para iPhones",
-        "resumo": "Beta público do iOS 27.4 chega dias após a versão para desenvolvedores e adiciona busca por imagem no Safari e controles de voz no Siri AI!",
-        "link": "https://www.mundoconectado.com.br/apple/apple-libera-versao-revisada-do-ios-27-4-beta-1-para-iphones/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/apple-libera-versao-revisada-do-ios-27-4-beta-1-para-iphones-cover-640x400.jpg",
-        "fonte": "Mundo Conectado",
-        "data": "2026-12-23"
-      },
-      {
-        "id": "effdb522e0fd627a35d8f05da0b404c5",
-        "titulo": "Gigante da tecnologia de SC cria trava inteligente contra furtos de Ozempic e Mounjaro e evita perdas em 85% dos casos",
-        "resumo": "Uma tecnologia desenvolvida pela Intelbras, empresa com sede em São José, na Grande Florianópolis, está sendo utilizada por grandes redes de farmácias",
-        "link": "https://www.nsctotal.com.br/economia/gigante-da-tecnologia-de-sc-cria-trava-inteligente-contra-furtos-de-ozempic-e-mounjaro-e-evita-perdas-em-85-dos-casos",
-        "imagem": "https://img.nsctotal.com.br/wp-content/uploads/2026/12/Gigante-da-tecnologia-de-SC-cria-trava-inteligente-contra-furtos-de-Ozempic-e-Mounjaro-e-evita-perdas-em-85-dos-casos.jpg",
-        "fonte": "Nsc Total",
-        "data": "2026-12-23"
-      },
-      {
-        "id": "3fb8a13b92cc2393810dcc52232d90c7",
-        "titulo": "Google Play agora vende gift cards de lojas e restaurantes",
-        "resumo": "Google Play vende vales-presente de moda, restaurantes, entretenimento e viagens, com descontos de até 20% na estreia; entenda!",
-        "link": "https://www.mundoconectado.com.br/google/google-play-agora-vende-gift-cards-de-lojas-e-restaurantes/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/google-play-agora-vende-gift-cards-de-lojas-e-restaurantes-cover-640x400.jpg",
-        "fonte": "Mundo Conectado",
-        "data": "2026-12-23"
-      },
-      {
-        "id": "6afabdca354d263d834fb9fd50c04e4c",
-        "titulo": "Trump avalia sanção a pacote de controle de chips de inteligência artificial",
-        "resumo": "O presidente norte-americano Donald Trump afirmou nesta terça-feira (22) que está analisando se vai sancionar o pacote de controle sobre […]",
-        "link": "https://www.tribunapr.com.br/noticias/economia/trump-avalia-sancao-a-pacote-de-controle-de-chips-de-inteligencia-artificial/",
-        "imagem": "https://www.tribunapr.com.br/wp-content/uploads/2026/04/15094205/Donald-Trump-2.webp",
+        "id": "34f244d22f5e9efc1482595ec415c4b6",
+        "titulo": "Modelo de inteligência artificial prevê risco de morte por sepse",
+        "resumo": "Um modelo baseado em inteligência artificial conseguiu prever com alta precisão o risco de morte em pacientes com sepse internados […]",
+        "link": "https://www.tribunapr.com.br/saude-e-bem-estar/modelo-de-inteligencia-artificial-preve-risco-de-morte-por-sepse/",
+        "imagem": "https://www.tribunapr.com.br/wp-content/uploads/2026/10/23134512/medico-paciente-1.jpg",
         "fonte": "Tribuna Pr",
         "data": "2026-12-23"
       },
       {
-        "id": "3ae9101185cab6060dfa852a4c2b720c",
-        "titulo": "O que os brasileiros mais pesquisaram no Google e pediram no iFood em 2026",
-        "resumo": "A Copa do Mundo, as eleições e a política brasileira estiveram entre os assuntos que mais despertaram a curiosidade dos usuários...",
-        "link": "https://www.osul.com.br/o-que-os-brasileiros-mais-pesquisaram-no-google-e-pediram-no-ifood-em-2026/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2023/03/ifood.jpg",
-        "fonte": "O Sul",
-        "data": "2026-12-22"
+        "id": "062b1e85627cac4754f364c14d2f7cf6",
+        "titulo": "Médicos confiam em recomendações erradas de inteligência artificial",
+        "resumo": "Profissionais de saúde podem confiar em recomendações incorretas geradas por sistemas de inteligência artificial, mesmo quando possuem informações suficientes para […]",
+        "link": "https://www.tribunapr.com.br/saude-e-bem-estar/medicos-confiam-em-recomendacoes-erradas-de-inteligencia-artificial/",
+        "imagem": "https://www.tribunapr.com.br/wp-content/uploads/2026/10/08101957/medico-2.jpg",
+        "fonte": "Tribuna Pr",
+        "data": "2026-12-23"
+      },
+      {
+        "id": "d653f9acefacd2e721135a5915f8e469",
+        "titulo": "Quem para a IA? A inquietação que marcou as discussões sobre tecnologia em 2026",
+        "resumo": "O avanço veloz da inteligência artificial acende alertas sobre segurança digital, consumo de energia e controle",
+        "link": "https://veja.abril.com.br/tecnologia/quem-para-a-ia-a-inquietacao-que-marcou-as-discussoes-sobre-tecnologia-em-2026/",
+        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/AFP-D8348XA-HighRes.jpg.jpg",
+        "fonte": "Veja",
+        "data": "2026-12-23"
+      },
+      {
+        "id": "a1654d86a22dc464c00219a93a1ba2b5",
+        "titulo": "O desafio bilionário da inteligência artificial em 2027",
+        "resumo": "Incertezas sobre o retorno dos investimentos alimentam o temor de uma bolha no setor",
+        "link": "https://veja.abril.com.br/economia/o-desafio-bilionario-da-inteligencia-artificial-em-2027/",
+        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/GettyImages-2305334311.jpg.jpg",
+        "fonte": "Veja",
+        "data": "2026-12-23"
+      },
+      {
+        "id": "ce957bb86d6230b25a20a07fa447eedd",
+        "titulo": "NY interrompe recuperação com correção em tecnologia",
+        "resumo": "Após quatro dias de recuperação consistente nas bolsas americanas, notícias desfavoráveis para as empresas de chips e semicondutores esfriaram a expectativa de um possível “rali de Natal”. Os principais índices de…",
+        "link": "https://valor.globo.com/financas/noticia/2026/12/23/ny-interrompe-recuperacao-com-correcao-em-tecnologia.ghtml",
+        "imagem": "https://s3.glbimg.com/v1/AUTH_63b422c2caee4269b8b34177e8876b93/public/fb_marca.png",
+        "fonte": "Valor Globo",
+        "data": "2026-12-23"
+      },
+      {
+        "id": "5eead467755709e4620bdc41c8a43406",
+        "titulo": "China denuncia a «cortina de silício» que Washington quer erguer sobre a inteligência artificial",
+        "resumo": "A Bloomberg registra o alerta de Pequim contra o pacote de controles de chips aprovado pelo Congresso americano",
+        "link": "https://www.brasil247.com/blog/china-denuncia-a-cortina-de-silicio-que-washington-quer-erguer-sobre-a-inteligencia-artificial/",
+        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/osn-image-20261223-073646.png",
+        "fonte": "Brasil 247",
+        "data": "2026-12-23"
+      },
+      {
+        "id": "4bb45248d24e37f5c7074dd11530ee40",
+        "titulo": "Busca por dispositivos com inteligência artificial para presentes de Natal acende alerta",
+        "resumo": "ones estão sempre escutando. Câmeras são menores que o botão de um boneco de biscoito. A mais recente leva de presentes de Natal oferecidos por empresas de tecnologia possui recursos de vigilância que fazem o elfo na…",
+        "link": "https://oglobo.globo.com/cultura/noticia/2026/12/23/busca-por-dispositivos-com-inteligencia-artificial-para-presentes-de-natal-acende-alerta.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/s0fzLPreo6BiNiowrLwsgmwFEFE=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/h/8/IBn4jiRoSOF1k4otLkuw/surveillance-gifts-1.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-23"
       }
     ],
     "filmes": [
       {
-        "id": "c46e9a2724ab4217c2eae19d2e94f40e",
-        "titulo": "Clint Eastwood morre aos 96 anos; relembre filmes e carreira",
-        "resumo": "Morre Clint Eastwood, ator de Dirty Harry e vencedor de dois Oscars como diretor. O post Clint Eastwood morre aos 96 anos; relembre filmes e carreira apareceu primeiro em Jornal DCI.",
-        "link": "https://www.dci.com.br/dci-mais/celebridades/clint-eastwood-morre-aos-96-anos-relembre-filmes-e-carreira/",
-        "imagem": "https://www.dci.com.br/wp-content/uploads/2026/12/clint-eastwood.jpg",
-        "fonte": "Dci",
+        "id": "22735d22cbad3c7a512bcc3af5bf6c72",
+        "titulo": "Os melhores filmes de Clint Eastwood, o 'Estranho sem Nome' que se tornou gigante do cinema americano",
+        "resumo": "Eastwood liderou o renascimento do gênero de Velho Oeste — conhecido como western ou faroeste — e provou ser igualmente bem-sucedido atrás das câmeras.",
+        "link": "https://www.correiobraziliense.com.br/mundo/2026/12/7558666-os-melhores-filmes-de-clint-eastwood-o-estranho-sem-nome-que-se-tornou-gigante-do-cinema-americano.html",
+        "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/23/5d7b0690-feb7-11f1-b462-6bbda1ac84cb-68489308.jpg",
+        "fonte": "Correio Braziliense",
         "data": "2026-12-23"
       },
       {
-        "id": "959679786e0db0d578d39eecbab6fad4",
-        "titulo": "Morre Clint Eastwood, ícone do cinema, aos 96 anos",
-        "resumo": "Com oito décadas de sucesso no cinema como ator e diretor, ficou conhecido por filmes como Gran Torino, Menina de Ouro e Os Imperdoáveis",
-        "link": "https://www.metropoles.com/entretenimento/cinema/morre-clint-eastwood",
-        "imagem": "https://images.metroimg.com/2026/12/29821351033_1a8bfa6102_b.jpg",
-        "fonte": "Metropoles",
+        "id": "dc367604b2f6160f51383fd6ff2a0e4d",
+        "titulo": "Ícone do cinema, Clint Eastwood morre aos 96 anos",
+        "resumo": "Ator e diretor morreu em casa nesta terça-feira (22); relembre a trajetória do artista e saiba onde assistir às suas obras no streaming",
+        "link": "https://odia.ig.com.br/mundo-e-ciencia/2026/12/7334195-icone-do-cinema-clint-eastwood-morre-aos-96-anos.html",
+        "imagem": "https://odia.ig.com.br/_midias/jpg/2026/12/23/afp__20191121__1mg0c1__v1__highres__usentertainmentcinemarichardjewell-39885022.jpg",
+        "fonte": "Odia Ig Br",
         "data": "2026-12-23"
       },
       {
-        "id": "e8333c98945535cf3f836fd1b8d1ceb0",
-        "titulo": "Vá ao Nordeste visceral dos filmes de Cláudio Assis e Matheus Nachtergaele",
-        "resumo": "'Amarelo manga', marco do cinema brasileiro, e 'Big Jato' chegam à plataforma Reserva Imovision, ressaltando a bem-sucedida parceria do diretor com o ator",
-        "link": "https://www.em.com.br/cultura/2026/12/7558582-va-ao-nordeste-visceral-dos-filmes-de-claudio-assis-e-matheus-nachtergaele.html",
-        "imagem": "https://midias.em.com.br/_midias/jpg/2026/12/22/1600x900/1_wmc4capadupla-68488356.jpg",
-        "fonte": "Jornal Estado De Minas",
+        "id": "c623791243e609572781614e80b1d199",
+        "titulo": "Hollywood se despede de Clint Eastwood, lenda do cinema",
+        "resumo": "O cineasta morreu em seu rancho em Carmel, na costa da Califórnia.",
+        "link": "https://www.correiodobrasil.com.br/a/hollywood-despede-clint-eastwood-lenda-cinema",
+        "imagem": "https://correiodobrasil.com.br/img/1837736_big-ator-1.jpg",
+        "fonte": "Correio Do Brasil",
         "data": "2026-12-23"
       },
       {
-        "id": "f73157426bc74bda78e2faa3f09c9c02",
-        "titulo": "Clint Eastwood morre aos 96 anos; relembre o legado da lenda do cinema",
-        "resumo": "Ícone de Hollywood encerra sete décadas de clássicos diante e atrás das câmeras O post Clint Eastwood morre aos 96 anos; relembre o legado da lenda do cinema apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/clint-eastwood-morre-96-anos/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261222-c1-f3jm_udbs.webp",
-        "fonte": "O Vício",
+        "id": "d7c21a90fcf77f7f1457b5a7042d83b1",
+        "titulo": "Relembre filmes essenciais de Clint Eastwood, morto aos 96 anos, como ator e diretor",
+        "resumo": "Ele se consagrou com o faroeste 'Por um Punhado de Dólares'",
+        "link": "https://jornaldebrasilia.com.br/viva/cinema/relembre-filmes-essenciais-de-clint-eastwood-morto-aos-96-anos-como-ator-e-diretor/",
+        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/23071310/Clint-Eastwood-.jpg",
+        "fonte": "Jornal De Brasília",
         "data": "2026-12-23"
       },
       {
-        "id": "b2b8ebbfd2051abcc2b8b4fb5da2aec1",
-        "titulo": "Clint Eastwood, astro e diretor de cinema, morre aos 96 anos",
-        "resumo": "Clint Eastwood, astro e diretor de cinema, morre aos 96 anos",
-        "link": "https://www.omelete.com.br/filmes/clint-eastwood-astro-e-diretor-de-cinema-morre-aos-96-anos",
-        "imagem": "https://cdn.ome.lt/_GzY1t2fZjR-z3PicxZX-RnjRpw=/970x0/smart/filters:format(webp)/extras/conteudos/Clint-Eastwood_dIU3kgO.jpg",
-        "fonte": "Omelete",
+        "id": "d2e4698eba7ea67913a40cfb5a6b67dd",
+        "titulo": "Morre aos 96 anos Clint Eastwood, um dos maiores ícones da história do cinema",
+        "resumo": "Morre aos 96 anos Clint Eastwood, um dos maiores ícones da história do cinema",
+        "link": "https://www.dgabc.com.br/Noticia/4375978/morre-aos-96-anos-clint-eastwood-um-dos-maiores-icones-da-historia-do-cinema",
+        "imagem": "https://www.dgabc.com.br/img/ImagemPadrao.jpg",
+        "fonte": "Diário Do Grande Abc",
         "data": "2026-12-23"
       },
       {
-        "id": "a570b7159c8dcf7ec12b5abae76f57e7",
-        "titulo": "Morre Clint Eastwood, lenda do cinema e diretor vencedor do Oscar, aos 96 anos",
-        "resumo": "O ator, diretor e produtor Clint Eastwood, um dos maiores nomes da história do cinema norte-americano, morreu nesta terça-feira (22), aos 96 anos, em sua residência em Carmel, na Califórnia. A informação foi…",
-        "link": "https://www.diariodocentrodomundo.com.br/morre-clint-eastwood-lenda-do-cinema-e-diretor-vencedor-do-oscar-aos-96-anos/",
-        "imagem": "https://www.diariodocentrodomundo.com.br/wp-content/uploads/2026/12/images-1-5-1200x900.jpeg",
-        "fonte": "Dcm",
+        "id": "3c10a7c76f9582ad55f2cd456a4c7103",
+        "titulo": "Saiba dez filmes que marcaram a carreira de Clint Eastwood, que morreu aos 96 anos",
+        "resumo": "O ator e diretor Clint Eastwood morreu esta terça-feira, aos 96 anos. De caubói na televisão a astro de filmes de ação, passando por diretor e produtor premiado com o Oscar, o mito do cinema americano — que estrelou…",
+        "link": "https://oglobo.globo.com/cultura/filmes/noticia/2026/12/23/saiba-dez-filmes-que-marcaram-a-carreira-de-clint-eastwood-que-morreu-aos-96-anos.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/Qg7qCJoSoBHs2yZ1D3FzX2AexRc=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2025/J/c/lgjbjJQfeJQsgnz4EhPw/mv5bmjaymta3ntk3nl5bml5banbnxkftztcwmtu3ntuymw-.-v1-.jpg",
+        "fonte": "O Globo",
         "data": "2026-12-23"
       },
       {
-        "id": "ad1ef02e96bb7a8d9251944c1a9c1f70",
-        "titulo": "Morre Clint Eastwood, astro maior do cinema americano e mundial, aos 96 anos",
-        "resumo": "Morreu nesta terça-feira (22), aos 96 anos, Clint Eastwood, um dos maiores astros de Hollywood desde os anos 1960, que redefiniu o cinema americano na frente e atrás das câmeras, seja como ator de faroestes e filmes…",
-        "link": "https://redir.folha.com.br/redir/online/ilustrada/rss091/*https://www1.folha.uol.com.br/ilustrada/2026/12/morre-clint-eastwood-astro-maior-do-cinema-americano-e-mundial-aos-95-anos.shtml",
-        "imagem": "https://f.i.uol.com.br/fotografia/2025/09/22/175854926868d155149ea79_1758549268_3x2_md.jpg",
-        "fonte": "Folha",
+        "id": "e1c797dae929e96b6460400a513a46fb",
+        "titulo": "Sou crítico de cinema e garanto: os melhores doramas da Netflix em 2026 não são os mais assistidos; aqui vão as 5 produções mais impecáveis do ano",
+        "resumo": "Ano após ano, o público se torna cada vez mais dorameiro - ou k-drameiro, a quem prefira usar o ...",
+        "link": "https://www.terra.com.br/diversao/gente/sou-critico-de-cinema-e-garanto-os-melhores-doramas-da-netflix-em-2026-nao-sao-os-mais-assistidos-aqui-vao-as-5-producoes-mais-impecaveis-do-ano,37840414e55e5b1338ed0bb03a2049805w1fbmj8.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/23/1882363433-51d363b08af3f4c6-1400x823-1.jpg",
+        "fonte": "Terra",
         "data": "2026-12-23"
       }
     ],
     "series": [
       {
-        "id": "90e700d917e6955953a8210d2470a959",
-        "titulo": "Disney+ revela primeiras imagens de sete lançamentos coreanos para 2027",
-        "resumo": "Disney+ e Hulu revelam primeiras imagens de sete lançamentos coreanos para 2027",
-        "link": "https://www.omelete.com.br/korea/disney-plus-revela-primeiras-imagens-lancamentos-coreanos-2027",
-        "imagem": "https://cdn.ome.lt/eSlFILqhsHvsBS5HggVuI9XPQCY=/970x0/smart/filters:format(webp)/extras/conteudos/The-Koreans_FOlxd3P.webp",
-        "fonte": "Omelete",
+        "id": "6b23a7c42744d4829cfa4d818684d562",
+        "titulo": "‘Quem Ama Cuida’: Pilar será assassinada por Yuri no último capítulo após perder patrimônio e acumular inimigos ao longo da novela",
+        "resumo": "Pilar (Isabel Teixeira) será assassinada por Yuri (José Loreto) no último capítulo de “Quem Ama Cuida”. A vilã terá um fim trágico após passar boa parte da novela envolvida em golpes, manipulações e outras armações.…",
+        "link": "https://www.gazetasp.com.br/entretenimento/quem-ama-cuida-pilar-sera-assassinada-por-yuri-no-ultimo-capitulo-apos-perder-patrimonio-e-acumular-inimigos-ao-longo-da-novela/",
+        "imagem": "https://cdn.gazetasp.com.br/uploads/2026/10/quem-ama-cuida-reproducao-x-@tvglobo-6-649x365.jpg",
+        "fonte": "Gazetasp Br",
         "data": "2026-12-23"
       },
       {
-        "id": "48d9c659fecfb8facdb9b95fd20a562b",
-        "titulo": "HBO Max espalha experiências de 'Harry Potter' por São Paulo e Rio de Janeiro",
-        "resumo": "A magia inspirada no universo de Hogwarts vai ocupar espaços em São Paulo e no Rio de Janeiro para celebrar o lançamento de HARRY POTTER E A PEDRA FILOSOFAL, nova série HBO Original que estreia com dois episódios em…",
-        "link": "https://www.ouniversodatv.com/2026/12/hbo-max-espalha-experiencias-de-harry.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjj02tTfnrPcnXeiRUocJ1bBmCDMCJbb3RZhyCImZYgmorNWrWpwBtSGpcJBYPENHRjMgxz3IeAGizf-C_wsdwHGiuUtVQiq9hZbVNmW1DVIgwir9Pi4IIXgM9vsvsi4dr-7GkKQSTuV1H_r0SUkITuUKVHPkXlEpDiFM046Q7mWgvJruEK-rk5jzVFcZkG/s72-w640-h426-c/C%C3%B3pia%20de%20_HBO3406.jpg",
-        "fonte": "O Universo Da Tv",
+        "id": "39f2b76c1bc167753ca7555e457362ae",
+        "titulo": "Nota 10: 'Ravalear', série da HBO Max",
+        "resumo": "Para “Ravalear”, série de drama da HBO Max sobre especulação imobiliária, gentrificação e imigração em Barcelona. Ela acompanha uma família que luta para salvar seu tradicional restaurante. Um dos filhos segue até as…",
+        "link": "https://oglobo.globo.com/play/noticia/2026/12/23/nota-10-ravalear-serie-da-hbo-max.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/HYjbfGlcTuagBpsn1fpIS9k8a7I=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/j/2/gJH4kPRzapAf33pzBwDQ/play-notas-0-e-10-21-1-.png",
+        "fonte": "O Globo",
         "data": "2026-12-23"
       },
       {
-        "id": "2dbdc62e995c04619f187ff137df96a0",
-        "titulo": "Nova série de ‘Harry Potter’, da HBO, terá documentário divido em oito episódios",
-        "resumo": "“Making Magic” estreia no dia 28, com oito episódios sobre a produção da adaptação de “A Pedra Filosofal”",
-        "link": "https://jornaldebrasilia.com.br/entretenimento/nova-serie-de-harry-potter-da-hbo-tera-documentario-divido-em-oito-episodios/",
-        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/13095904/WhatsApp-Image-2026-12-13-at-09.52.15-2.jpeg",
-        "fonte": "Jornal De Brasília",
+        "id": "2a27e79c342dd85191e5092f80828710",
+        "titulo": "Rodrigo Fagundes fala da relação com o Natal, do sucesso em 'Quem ama cuida' e da união de 23 anos com Wendell Bendelack, roteirista da novela",
+        "resumo": "Rodrigo Fagundes, o Nicolau de \"Quem ama cuida\", posa para a coluna em clima de Natal ao lado do marido, Wendell Bendelack, um dos colaboradores da novela das 21h. Na foto, aparecem ainda os três gatinhos de…",
+        "link": "https://oglobo.globo.com/play/entrevistas/noticia/2026/12/23/rodrigo-fagundes-fala-da-relacao-com-o-natal-do-sucesso-em-quem-ama-cuida-e-da-uniao-de-23-anos-com-wendell-bendelack-roteirista-da-novela.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/4ty5FdGylWlB4sTlyznytiBC7NM=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/T/g/YQ3KGkRLaY2VhJ0zpVVA/whatsapp-image-2026-12-15-at-20.07.37-3-.jpeg",
+        "fonte": "O Globo",
         "data": "2026-12-23"
       },
       {
-        "id": "754f769def7e0870236e022857012c45",
-        "titulo": "Caio Vegatti estreia como protagonista em série da RECORD inspirada em história real",
-        "resumo": "Foto: Léo RosárioCaio Vegatti fez sua estreia como protagonista na televisão aberta na noite desta segunda-feira (21), com a chegada de Até Onde Ele Vai, nova série da Record exibida às 22h. Escrita por Raphaela…",
-        "link": "https://www.ouniversodatv.com/2026/12/caio-vegatti-estreia-como-protagonista.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhHvQ3c4vztmBKg88e8OW0JzsC9iqzU3vwInTW9Rx7gW9y4HHuTiLJTe5Kui4R6kRlsPIoBwfUBTDyyMz1dUmb5Q1Nm5RAnAOkGZLzA65JLg3YmvOOIeyhAQSMkaE8EsiC_JdjyML8NB3LTWk0zUx7prpj7IpLkdjaWdR3hLcXeQZowIji75TWbe5cbwdUV/s72-w426-h640-c/mail%20-%202026-12-22T211557.813.jpg",
-        "fonte": "O Universo Da Tv",
+        "id": "71a5be2fcc709a2958f0f4961b5a6910",
+        "titulo": "Com quase 1 milhão de seguidores, Elbo Bayma é cotado para 2ª temporada da série ‘Rauls’",
+        "resumo": "Influenciador digital, que atua também como empresário, pode ser uma das novidades da produção nacional de sucesso da Netflix",
+        "link": "https://www.correiobraziliense.com.br/colunistas/mariana-morais/2026/12/7559037-com-quase-1-milhao-de-seguidores-elbo-bayma-e-cotado-para-2-temporada-da-serie-rauls.html",
+        "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/23/elbo-bayma-68492545.jpg",
+        "fonte": "Correio Braziliense",
         "data": "2026-12-23"
       },
       {
-        "id": "f22d08d6d60472cb08852194981dc419",
-        "titulo": "YAIBA: Samurai Legend terá 2ª temporada com lançamento simultâneo exclusivo no Disney+",
-        "resumo": "YAIBA: Samurai Legend terá 2ª temporada com lançamento simultâneo exclusivo no Disney+",
-        "link": "https://www.omelete.com.br/mangas-animes/yaiba-samurai-legend-2-temporada-lancamento-simultaneo-disney-plus",
-        "imagem": "https://cdn.ome.lt/m8zPJjrZm97O-Zcfg_JOfEsMlS0=/970x0/smart/filters:format(webp)/extras/conteudos/Ready_for_more_YAIBA__-_0-1-22.png",
-        "fonte": "Omelete",
-        "data": "2026-12-22"
+        "id": "82c72df6b6d15636b1712c8106d19241",
+        "titulo": "Série de “Harry Potter” estreia na madrugada do Natal; veja horário, onde assistir e calendário dos episódios",
+        "resumo": "Uma das obras mais aguardadas do ano no mundo do audiovisual estreia no streaming no Natal. Intitulada de Harry Potter e a Pedra Filosofal, a primeira",
+        "link": "https://www.nsctotal.com.br/entretenimento/serie-de-harry-potter-estreia-na-madrugada-do-natal-veja-horario-onde-assistir-e-calendario-dos-episodios",
+        "imagem": "https://img.nsctotal.com.br/wp-content/uploads/2026/12/Dois-primeiros-episodios-lancam-simultaneamente-as-5h-da-sexta-feira-de-natal-Foto_-Divulgacao_HBO-Max.png",
+        "fonte": "Nsc Total",
+        "data": "2026-12-23"
       },
       {
-        "id": "7d236b4da12c1026f0c6b0a333361f3e",
-        "titulo": "Netflix confirma segunda temporada de 'RAULS' após sucesso mundial da série brasileira",
-        "resumo": "Foto: Vans Bumbeers/NetflixA Netflix confirmou hoje (22) que RAULS está renovada para a segunda temporada. A novidade foi anunciada no melhor estilo Raul, em um vídeo especial com parte da Tropa dos 7 (Samuel Naor,…",
-        "link": "https://www.ouniversodatv.com/2026/12/netflix-confirma-segunda-temporada-de.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgFrykFGBALzJ6yhp2gZAqrP_RwSYAZ185mr-CphSRKJiPfXvzOFeAGaGl0NbZtr_jfxEOykPOrEApUylXPbyBwuga7iO7f9KOLLWbQCEAKVquhvp2sYyLDmY0_lu_Kv2YUIaNAYARLarqvG0dkCCXngXi-SE7G4loxnDMJYFUy4cUIyiTIc97Qh_2KWm40/s72-w640-h426-c/RAULS_103-SC44_VB-00037-R.jpg",
-        "fonte": "O Universo Da Tv",
-        "data": "2026-12-22"
+        "id": "5a1ce47d82ca9894713184fcefb83551",
+        "titulo": "Nova série da dupla de 'Os outros' já tem previsão para ser gravada",
+        "resumo": "“O Salvador”, nova série de Lucas Paraizo no Globoplay, deverá ser gravada no segundo semestre de 2027. A direção ficará a cargo de Luisa Lima, que no momento está finalizando outra obra de ficção, “Resposta ao…",
+        "link": "https://oglobo.globo.com/play/series/noticia/2026/12/23/nova-serie-da-dupla-de-os-outros-ja-tem-previsao-para-ser-gravada.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/2ZNE7ANX1ZixLPECG85dfX-s78w=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/9/q/DrnzO5Q9y4mNSXlMyIqg/lucas.png",
+        "fonte": "O Globo",
+        "data": "2026-12-23"
       },
       {
-        "id": "4653c9781fb6d4d2ffe7d12d18e6dbc2",
-        "titulo": "'Ti-Ti-Ti', 'Gülcemal: Amor Proibido' e 'Sensacional' chegam à programação de janeiro do Globoplay Novelas",
-        "resumo": "A programação de janeiro do Globoplay Novelas traz três grandes novidades para o público. Ao longo do mês, o canal mistura humor, drama e cultura com as estreias das novelas 'Ti-Ti-Ti' (2010) e 'Gülcemal: Amor…",
-        "link": "https://www.ouniversodatv.com/2026/12/ti-ti-ti-gulcemal-amor-proibido-e.html",
-        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgESSVMPXGOm8hfsGB_l9T6eVhbbJb1YKfmHE3ws8LhJX39PG371uvoPYupIvaDSuF9st6lzxyQEOryZuhuCbT5-WlomoPpQXQueDQDJqxV8K4VcHAZSdDz01pt_CN5mchtvwD3JqaJtrStv_hRoGCcEeqSkLauMXE4irNk72dxASqP7Wruxwi9CyOWD7nK/s72-w640-h360-c/globoplay-novelas%20(1).jpg",
-        "fonte": "O Universo Da Tv",
-        "data": "2026-12-22"
+        "id": "d0b71156f85c0469900f6e940725768b",
+        "titulo": "De ‘Tremembé’ a ‘O cavaleiro dos sete reinos’, as estreias de séries no streaming em 2027",
+        "resumo": "O ano de 2027 no streaming traz renovações importantes e ineditismos bem-vindos para quem gosta de séries. No primeiro grupo, constam de volta de “Tremembé”, estrondoso sucesso do Prime Video sobre a vida de…",
+        "link": "https://oglobo.globo.com/cultura/streaming/noticia/2026/12/23/de-tremembe-a-o-cavaleiro-dos-sete-reinos-as-estreias-de-series-no-streaming-em-2027.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/5I1gsTJUfHaI8z0QOHIa6LuveqA=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/m/p/OmQEv5SJizSWOLcqhmww/117211707-sc-tremembe-segunda-temporada.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-23"
       }
     ],
     "shows": [
+      {
+        "id": "7208f6e801de7f39e884ff23dab52400",
+        "titulo": "iShowSpeed surpreende fãs ao aparecer em show do BTS em Singapura",
+        "resumo": "Influenciador norte-americano participou da abertura do último show da banda na cidade, durante a turnê mundial 'ARIRANG', e levou o público ao delírio",
+        "link": "https://www.dgabc.com.br/Noticia/4375986/ishowspeed-surpreende-fas-ao-aparecer-em-show-do-bts-em-singapura",
+        "imagem": "https://www.dgabc.com.br/Imagens/Home/Index/202612238225.jpg?altura=100",
+        "fonte": "Diário Do Grande Abc",
+        "data": "2026-12-23"
+      },
+      {
+        "id": "6d162a2183f9d1b2a5712ec8019ed5fd",
+        "titulo": "Réveillon de Copacabana terá dois shows de drones, um deles será inspirado em Harry Potter; veja detalhes",
+        "resumo": "Réveillon do Rio terá shows de drones Divulgação Srcom O Réveillon de 2027 em Copacabana, na Zona Sul do Rio, terá um espetáculo com 2.027 drones. Segundo a organização da festa, será a maior apresentação do tipo já…",
+        "link": "https://g1.globo.com/rj/rio-de-janeiro/noticia/2026/12/23/reveillon-de-copacabana-tera-dois-shows-de-drones.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/LnWR93Ubb0fu8z7v7qeQgsPFolI=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/A/A/kvAKzXSYADvEeIbozcFw/rio-reveillon-2026-drones-creditos-divulgacao-srcom-02.jpg.jpeg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-23"
+      },
       {
         "id": "ec7086a42dce0890a38e6a9d2e057f30",
         "titulo": "Baile da Santinha 2027 contará com show de Henry Freitas; saiba mais",
@@ -240,24 +258,6 @@
         "link": "https://www.metropoles.com/entretenimento/procon-notifica-empresa-apos-cancelamento-de-show-de-shakira",
         "imagem": "https://images.metroimg.com/2026/04/shakira-experimenta-pratos-classicos-da-culinaria-brasileira-veja.png",
         "fonte": "Metropoles",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "b7a5bd57f0797c5c6b1608b0a2c2cb33",
-        "titulo": "Caetano Veloso é confirmado no Nômade Festival 2027; veja outras atrações",
-        "resumo": "Caetano Veloso é confirmado no Nômade Festival; veja atrações",
-        "link": "https://www.uol.com.br/toca/noticias/2026/12/22/caetano-veloso-e-confirmado-no-nomade-festival-2027-veja-outras-atracoes.ghtm",
-        "imagem": "https://imguol.com/c/toca/8d/2025/11/04/caetano-veloso-no-rock-the-mountain-1762225908908_v2_300x225.jpg",
-        "fonte": "Uol",
-        "data": "2026-12-22"
-      },
-      {
-        "id": "d00a0fc3e7db459451c956b18f388417",
-        "titulo": "Após vender doces nas ruas, Ferrugem chega aos 38 anos com mansão de R$ 4 milhões, shows de R$ 500 mil e novo álbum com 50 milhões de reproduções",
-        "resumo": "Ex-vendedor de doces e jornais, Ferrugem possui mansão de R$ 4 milhões, tem shows de R$ 500 mil e alcançou 50 milhões com novo álbum O post Após vender doces nas ruas, Ferrugem chega aos 38 anos com mansão de R$ 4…",
-        "link": "https://www.gazetasp.com.br/entretenimento/apos-vender-doces-nas-ruas-ferrugem-chega-aos-38-anos-com-mansao-de-r-4-milhoes-shows-de-r-500-mil-e-novo-album-com-50-milhoes-de-reproducoes/",
-        "imagem": "https://cdn.gazetasp.com.br/uploads/2026/12/apos-vender-doces-e-jornais-nas-ruas-ferrugem-chega-aos-38-anos-com-mansao-de-r-4-milhoes-shows-de-r-500-mil-e-novo-album-com-50-milhoes-de-reproducoes-15-649x365.jpg",
-        "fonte": "Gazetasp Br",
         "data": "2026-12-22"
       }
     ]
