@@ -1,5 +1,21 @@
 [
   {
+    "id": "510800af-1747-469f-9dbb-605238fc25f2",
+    "titulo": "27 anos após seu lançamento, o LEGO Racers acaba de ganhar novas pistas",
+    "resumo": "Releitura moderna de LEGO Racers feita por fãs em parceria com os desenvolvedores originais, usando material de origem do desenvolvimento original.",
+    "tituloOriginal": "27 Years Since its Launch, LEGO Racers Just Got New Tracks",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-24",
+    "link": "https://www.ign.com/articles/27-years-since-its-launch-lego-racers-just-got-new-tracks",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/24/lego-racers-1280-1798075820317.jpg",
+    "destaque": true,
+    "sigla": "YS",
+    "tema": "tema-a"
+  },
+  {
     "id": "2001093",
     "titulo": "2026 foi um ano de ouro para os jogos de Warhammer 40K",
     "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\n2026 não faltaram ótimos jogos, com pesos-pesados da indústria como The Legend of Ze",
@@ -11,7 +27,7 @@
     "data": "2026-12-24",
     "link": "https://www.gamespot.com/articles/2026-was-a-golden-year-for-warhammer-40k-games/",
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Dawn-of-War-4.jpg?w=300",
-    "destaque": true,
+    "destaque": false,
     "sigla": "2W",
     "tema": "tema-f"
   },
@@ -29,7 +45,7 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/10/28/codmw4thumb-1793203710340.png",
     "destaque": false,
     "sigla": "AS",
-    "tema": "tema-a"
+    "tema": "tema-b"
   },
   {
     "id": "d3ed1bf1-f27c-4b7b-a13f-fd4c215716d3",
@@ -45,7 +61,7 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/12/23/gta-6-petrolheads-18-1798021870838.png",
     "destaque": false,
     "sigla": "WG",
-    "tema": "tema-b"
+    "tema": "tema-c"
   },
   {
     "id": "5590b482-e4d9-46ba-9ce0-43545075942f",
@@ -61,7 +77,7 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/12/23/jonathan-majors-reacts-avengers-doomsday-1798064149889.jpg",
     "destaque": false,
     "sigla": "'T",
-    "tema": "tema-c"
+    "tema": "tema-d"
   },
   {
     "id": "75e3a991-f419-44a6-bf77-2338c12b87fd",
@@ -77,22 +93,6 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/08/10/worldthumb-1786385578078.png",
     "destaque": false,
     "sigla": "FT",
-    "tema": "tema-d"
-  },
-  {
-    "id": "6f6995bc-a344-4777-b8d5-9c7cd2abc214",
-    "titulo": "Não, provavelmente você não poderá jogar como Chris Redfield na DLC Echoes of Spencer de Resident Evil Requiem",
-    "resumo": "Em uma conversa com Karim Chaoui, gerente sênior de marketing de marca da Capcom, o produtor Masato Kumazawa explicou por que a equipe optou por introduzir um novo personagem em Canine, em vez de manter um personagem já consagrado e favorito dos fãs.",
-    "tituloOriginal": "No, You Probably Won’t Get to Play as Chris Redfield in Resident Evil Requiem’s Echoes of Spencer DLC",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-23",
-    "link": "https://www.ign.com/articles/no-you-probably-wont-get-to-play-as-chris-redfield-in-resident-evil-requiems-echoes-of-spencer-dlc",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/23/echoes-of-spencer-dlc-canine-poster-1798057906706.jpg",
-    "destaque": false,
-    "sigla": "NY",
     "tema": "tema-e"
   },
   {
