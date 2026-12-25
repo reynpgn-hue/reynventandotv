@@ -1,202 +1,256 @@
 {
-  "atualizadoEm": "2026-12-25T06:57:41.470Z",
+  "atualizadoEm": "2026-12-25T19:00:15.539Z",
   "categorias": {
     "tecnologia": [
       {
-        "id": "a58353a47f56682c23055bc182964b63",
-        "titulo": "Musa do OnlyFans perde 35% da renda e culpa inteligência artificial",
-        "resumo": "A inteligência artificial (IA) tem preocupado uma das maiores estrelas do OnlyFans. A influenciadora Sophie Rain revelou que sofreu uma queda de 35% no faturamento mensal e atribuiu o prejuízo ao avanço da tecnologia…",
-        "link": "https://atarde.com.br/brasil/musa-do-onlyfans-perde-35-da-renda-e-culpa-inteligencia-artificial-1413766",
-        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/musa-do-onlyfans-perde-35-da-renda-e-culpa-intelig0141376600202612241542.png?xid=7533109",
-        "fonte": "A Tarde",
+        "id": "7819a2a8c34da59ab6e17031bfbe4be0",
+        "titulo": "Como a inteligência artificial está transformando a hierarquia das empresas",
+        "resumo": "Pobres gerentes de nível intermediário. À medida que a IA (inteligência artificial) avança nas empresas americanas, CEOs estão repensando suas estruturas organizacionais. Os executivos têm recorrido a profissionais…",
+        "link": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/como-a-inteligencia-artificial-esta-transformando-a-hierarquia-das-empresas.shtml",
+        "imagem": "https://f.i.uol.com.br/fotografia/2026/02/26/177213608569a0a695407fa_1772136085_3x2_rt.jpg",
+        "fonte": "Folha",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "21eb762e8fb8713443242de1897507fd",
+        "titulo": "Ganhou celular no Natal? Veja 7 cuidados essenciais antes de começar a usar",
+        "resumo": "Quem ganhou um celular novo no Natal costuma ter pressa para tirar o aparelho da caixa, baixar os aplicativos favoritos e testar a câmera. Alguns ajustes, porém, devem vir antes disso. Um smartphone recém-comprado…",
+        "link": "https://www.techtudo.com.br/listas/2026/12/ganhou-celular-no-natal-veja-7-cuidados-essenciais-antes-de-comecar-a-usar-edmobile.ghtml",
+        "imagem": "https://s2-techtudo.glbimg.com/-5P2c1gATvRtReALhxIUpDA5hq8=/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/O/k/4FxhOXQS60sUHZeM6Z0g/iphone-em-clima-natalino-sobre-marmore.png",
+        "fonte": "Techtudo",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "a9a7cfbd4e5e2e4cb5dd4ea27ac6df3c",
+        "titulo": "Melhor celular até R$ 1.000 para presentear no Natal",
+        "resumo": "Presentear com um celular de qualidade sem gastar mais de R$ 1.000 é possível, especialmente com as ofertas que aparecem na reta final do ano. Para ajudar na escolha, o TechTudo selecionou modelos que podem ser boas…",
+        "link": "https://www.techtudo.com.br/listas/2026/12/melhor-celular-ate-r-1000-para-presentear-no-natal-edqualcomprarmb.ghtml",
+        "imagem": "https://s2-techtudo.glbimg.com/1l1-NlBlgESCMQrzOkZU5mdXlrs=/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/A/d/9XsKiJRbuHmJtxepnnxA/marca-dagua-tamanho-foto-iphone-71-.png",
+        "fonte": "Techtudo",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "5ae67d12cec221844faa63f3eda037d5",
+        "titulo": "Carros modernos: quando a tecnologia complica o básico",
+        "resumo": "A evolução dos automóveis tem transferido funções antes realizadas por componentes mecânicos e ...",
+        "link": "https://www.terra.com.br/mobilidade/carros-modernos-quando-a-tecnologia-complica-o-basico,c0b1359c8a8449fca2ed945053780c6e01pkir17.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/25/709843691-tecnologia-automotiva-manutencao-automotiva-seguranca-veicular-ergonomia-eletronica-automotiva-engenharia-automotiva.jpg",
+        "fonte": "Terra",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "f6aec6a86a1dd600ed8fc486502c27e7",
+        "titulo": "A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)",
+        "resumo": "Uma tecnologia que combina inteligência artificial (IA) e sinais de Wi-Fi está permitindo identificar movimentos de pessoas do outro lado de...",
+        "link": "https://www.osul.com.br/a-tecnologia-que-permite-ver-atraves-das-paredes-usando-apenas-um-roteador-wi-fi/",
+        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/12/wifi.png",
+        "fonte": "O Sul",
         "data": "2026-12-24"
       },
       {
-        "id": "ed5c0a3fad5b6272e03fb361655d9b2d",
-        "titulo": "Maricá entrega óculos com inteligência artificial",
-        "resumo": "Segunda distribuição do programa TechVisão contemplou 36 moradores com deficiência visual; município já soma 94 dispositivos entregues desde setembro",
-        "link": "https://odia.ig.com.br/marica/2026/12/7334548-marica-entrega-oculos-com-inteligencia-artificial.html",
-        "imagem": "https://odia.ig.com.br/_midias/jpg/2026/12/24/1200x750/1_whatsapp_image_2026_12_23_at_23_18_36__1_-39889284.jpeg",
-        "fonte": "Odia Ig Br",
+        "id": "9131dcebac7ec090763f93df50c179d6",
+        "titulo": "Biblioteca Nacional treinará inteligência artificial (IA) brasileira",
+        "resumo": "Cerca de 3 milhões de livros, documentos e periódicos em domínio público serão utilizados na criação de um modelo de linguagem soberano, em português",
+        "link": "https://www.correiobraziliense.com.br/brasil/2026/12/7559082-biblioteca-nacional-treinara-inteligencia-artificial-ia-brasileira.html",
+        "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/18/biblioteca-nacional-3-68465628.jpeg",
+        "fonte": "Correio Braziliense",
         "data": "2026-12-24"
       },
       {
-        "id": "08ed1e4d6cc2c716ce78c68f58c22158",
-        "titulo": "Soberano 2: nova inteligência artificial do Piauí analisará documentos, imagens e transcreverá áudios; entenda",
-        "resumo": "SoberanIA 2 será lançado no Piauí com análise de documentos e imagens, transcrição de áudios e previsão de chegada aos órgãos públicos em janeiro de 2027.",
-        "link": "https://portalodia.com/noticias/politica/soberano-2-nova-inteligencia-artificial-do-piaui-analisara-documentos-imagens-e-transcrevera-audios-entenda-600005167.html",
-        "imagem": "https://portalodia.com/storage/images/NZlzGJThAxG5hl9fZ7dOcDPxs2bsI8TjhRdEwA1l.jpg",
-        "fonte": "Portal O Dia",
-        "data": "2026-12-24"
-      },
-      {
-        "id": "35456d8989a7c6509cf7bfcec9ebcebb",
-        "titulo": "Maricá entrega óculos com inteligência artificial para pessoas cegas",
-        "resumo": "O programa TechVisão já distribuiu 94 dispositivos desde setembro",
-        "link": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/marica-entrega-oculos-com-inteligencia-artificial-para-pessoas-cegas/",
-        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/24111001/byfotos-01a0d1a7-a912-7334-a507-f31613e16bf1.jpg",
-        "fonte": "Jornal De Brasília",
-        "data": "2026-12-24"
-      },
-      {
-        "id": "b195347c0ebf33fc4a7d6f987432d2bf",
-        "titulo": "vivo testa celular com bateria impressionante de 15.000 mAh",
-        "resumo": "Vazamento aponta capacidade três vezes maior que a do Galaxy S26 Ultra; confira o que já se sabe sobre o projeto.",
-        "link": "https://www.mundoconectado.com.br/smartphones/vivo-bateria-15000-mah-celular-teste/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/vivo-bateria-15000-mah-celular-teste-640x400.jpg",
-        "fonte": "Mundo Conectado",
-        "data": "2026-12-24"
-      },
-      {
-        "id": "ad07df1553570ff91ae98910210513f1",
-        "titulo": "Apple diz ter corrigido falha de segurança no iOS que poderia causar ‘ataque sofisticado’",
-        "resumo": "Nos últimos meses, uma série de ataques ocorreu em vários países do mundo, atingindo empresas, órgãos governamentais e pessoas físicas",
-        "link": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/apple-diz-ter-corrigido-falha-de-seguranca-no-ios-que-poderia-causar-ataque-sofisticado/",
-        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/08/19182250/apple-1.jpg",
-        "fonte": "Jornal De Brasília",
-        "data": "2026-12-24"
-      },
-      {
-        "id": "c5a7673f8eef8c9594358309b2832aa2",
-        "titulo": "Inteligência artificial avança na cobrança de condomínios",
-        "resumo": "A aplicação da inteligência artificial na cobrança condominial, a redução da inadimplência e a integração de pagamentos recorrentes são os principais temas do novo episódio do Payloop Conecta, podcast apresentado por…",
-        "link": "https://oglobo.globo.com/patrocinado/dino/noticia/2026/12/24/inteligencia-artificial-avanca-na-cobranca-de-condominios-1.ghtml",
-        "imagem": "https://ogcss.infoglobo.com.br/9876543210/img/oglobo.jpg",
-        "fonte": "O Globo",
+        "id": "04bc4e7a63e26cb20de54ab69be22abd",
+        "titulo": "A inteligência artificial ajudou a descobrir um mundo oculto em nosso Sistema Solar. E isso pode ser apenas o começo",
+        "resumo": "Modelo Claude analisou dados de telescópios e encontrou objeto no sistema solar após ser instruído a buscar pelo Planeta Nove",
+        "link": "https://www.cnnbrasil.com.br/ciencia/a-inteligencia-artificial-ajudou-a-descobrir-um-mundo-oculto-em-nosso-sistema-solar-e-isso-pode-ser-apenas-o-comeco/",
+        "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/12/erisartistconcept1200w.avif?w=1200&h=1200&crop=1",
+        "fonte": "Cnn Brasil",
         "data": "2026-12-24"
       }
     ],
     "filmes": [
       {
-        "id": "f404f639b38bde76d824875300e5d10a",
-        "titulo": "Os 10 melhores filmes para ver no Globoplay agora (Dezembro 2026)",
-        "resumo": "Precisa de dica para ver filme no streaming? Confira os 10 melhores filmes no Globoplay!",
-        "link": "https://www.omelete.com.br/filmes/globoplay-melhores-filmes-para-ver-agora",
-        "imagem": "https://cdn.ome.lt/iTtaMxgLA_S6N2hHFtCUTyjIevo=/970x0/smart/filters:format(webp)/extras/conteudos/melhores-filmes-globoplay-2025.png",
-        "fonte": "Omelete",
-        "data": "2026-12-24"
+        "id": "8852196b7905e65fd33ec6f030f567fc",
+        "titulo": "Entre nostalgia dos filmes e boicote a J.K. Rowling, série 'Harry Potter' deixa boa primeira impressão",
+        "resumo": "Em pleno dia 25 de dezembro, a HBO apresentou os dois primeiros episódios da série \"Harry Potter e a Pedra Filosofal\", nova adaptação da obra de J.K. Rowling. O g1 assistiu aos dois primeiros episódios da produção e…",
+        "link": "https://g1.globo.com/pop-arte/cinema/noticia/2026/12/25/entre-nostalgia-dos-filmes-e-boicote-a-jk-rowling-serie-harry-potter-deixa-boa-primeira-impressao.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/qQK4_5tCrN3hlPOy-pI29CV8vxc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/g/JuYjRLS8WOi6yrwrZiDA/fotos-g1-1920-x-1080-px-14-.png",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-25"
       },
       {
-        "id": "e68c942a45350e370cdc13020790976e",
-        "titulo": "Onde assistir aos filmes e séries essenciais para 'Vingadores: Doutor Destino'",
-        "resumo": "Com a preparação da Marvel Studios para o lançamento de Vingadores: Doutor Destino (2026), os ...",
-        "link": "https://www.terra.com.br/diversao/entre-telas/onde-assistir-aos-filmes-e-series-essenciais-para-vingadores-doutor-destino,18e1ae56fd328c426baf0ba446401559q8qgo7tn.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/24/1457208475-todos-os-personagens-da-marvel-presentes-em-vingadores-doutor-destino-divulgacaomarvel-studios-8.jpg",
+        "id": "a0ada2b25d08d536f55dd0df585189c9",
+        "titulo": "Filme dos Estúdios Globo com Tony Ramos e Antonio Fagundes já tem data para ser rodado. Conheça a história",
+        "resumo": "“Prova de amizade”, filme dos Estúdios Globo estrelado por Tony Ramos e Antonio Fagundes, será rodado a partir de junho de 2027, com direção de José Alvarenga. O roteiro é de Gustavo Pinheiro. 'Quem ama cuida': saiba…",
+        "link": "https://oglobo.globo.com/play/noticia/2026/12/25/filme-dos-estudios-globo-com-tony-ramos-e-antonio-fagundes-ja-tem-data-para-ser-rodado-conheca-a-historia.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/SgJWAvVRzWa_Jw6i2Ao5zI5m02U=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/j/5/xQxn8ATjAQsyAxdUo0gA/whatsapp-image-2026-01-19-at-14.59.19.jpeg",
+        "fonte": "O Globo",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "a3ff2e5f6aa57dff3387969653095e77",
+        "titulo": "Sessão da Tarde hoje: que filme passa na TV Globo sexta, 25/12/2026",
+        "resumo": "Um filme de comédia vai passar na Sessão da Tarde hoje, sexta, 25 de dezembro de 2026, (25/12/2026) às 15h25 (horário de Brasília), na TV Globo",
+        "link": "https://www.opovo.com.br/vidaearte/2026/12/25/sessao-da-tarde-hoje-que-filme-passa-na-tv-globo-sexta-25-12-2026.html",
+        "imagem": "https://www.opovo.com.br/_midias/jpg/2026/12/23/20211125_natal_8_bits_critica-43403599.jpg",
+        "fonte": "O Povo",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "32d5d27f000f3f21d7c4eb8eee220c7c",
+        "titulo": "10 filmes de ficção científica muito bons que chamaram atenção em 2026",
+        "resumo": "Os ficção científica de 2026 foram grandes destaques do cinema com histórias que vão de missões espaciais a invasões alienígenas e mundos pós-apocalípticos. Seja adaptações de livros já consagrados, como Devorador de…",
+        "link": "https://www.techtudo.com.br/listas/2026/12/10-filmes-de-ficcao-cientifica-muito-bons-que-chamaram-atencao-em-2026-streaming.ghtml",
+        "imagem": "https://s2-techtudo.glbimg.com/_90pz4E9rwWVM2bQ2Qe4XNHZHCc=/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/K/d/5X4vLNQX6ks5NV3CQUyQ/duna-parte-tres-encerra-jornada-de-paul-atreides-com-espetaculo-a-altura-da-ambicao-de-denis-villeneuve.jpg",
+        "fonte": "Techtudo",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "706cf0a39b6aee4469b71e0209bb006e",
+        "titulo": "10 filmes que vão te fazer enxergar a vida de outra forma",
+        "resumo": "Alguns filmes utilizam suas tramas para refletir sobre temas profundos. Produções como Sociedade dos Poetas Mortos (1989), A Vida Secreta de Walter Mitty (2013) e A Felicidade Não Se Compra (1946) abordam a…",
+        "link": "https://www.techtudo.com.br/listas/2026/12/10-filmes-que-vao-te-fazer-enxergar-a-vida-de-outra-forma-streaming.ghtml",
+        "imagem": "https://s2-techtudo.glbimg.com/F1ml2tpQBlKX_jM5KwRCj7Bkb0o=/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2023/v/u/tjNM70Qzi9nO0trsaI1Q/john-keating.jpg",
+        "fonte": "Techtudo",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "e9251a81fc8554816af13ef55d533c95",
+        "titulo": "O sétimo filme deles juntos está prestes a atingir uma magnitude ainda maior: Leonardo DiCaprio e Martin Scorsese agora têm uma estrela pop internacional no projeto",
+        "resumo": "Embora ainda estejamos revivendo nossos filmes favoritos do ano passado, é inevitável ficarmos ...",
+        "link": "https://www.terra.com.br/diversao/gente/o-setimo-filme-deles-juntos-esta-prestes-a-atingir-uma-magnitude-ainda-maior-leonardo-dicaprio-e-martin-scorsese-agora-tem-uma-estrela-pop-internacional-no-projeto,39a4449a0b2900ce234cc8391b471340l5tbvzbw.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/24/1893602690-6a024aa8f781f9d9-1400x823-1.jpeg",
         "fonte": "Terra",
         "data": "2026-12-24"
       },
       {
-        "id": "3ff03b60194f2318d7e35c7edc628f76",
-        "titulo": "A Lenda de Zelda traz o mesmo cenário de O Senhor dos Anéis em trailer oficial; Confira",
-        "resumo": "Ambos foram produzidos na Nova Zelândia O post A Lenda de Zelda traz o mesmo cenário de O Senhor dos Anéis em trailer oficial; Confira apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/a-lenda-de-zelda-traz-o-mesmo-cenario-de-o-senhor-dos-aneis-em-trailer-oficial-confira/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261224-ovicio-zelda-filme-4k.jpg",
-        "fonte": "O Vício",
-        "data": "2026-12-24"
-      },
-      {
-        "id": "38488893d7610e3f81e4eda0839b4a0c",
-        "titulo": "Zack Snyder diz que “Homem de Aço” é o mais próximo de um filme de Natal em sua carreira",
-        "resumo": "Existem filmes de natal, aqueles que são totalmente desenvolvidos para que se tornem tradição dentro da família para que você assista nesses períodos O post Zack Snyder diz que “Homem de Aço” é o mais próximo de um…",
-        "link": "https://ovicio.com.br/zack-snyder-diz-que-homem-de-aco-e-o-mais-proximo-de-um-filme-de-natal-em-sua-carreira/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2025/12/20251222-henry-cavill-e-o-superman-no-filme-de-zack-snyder-o-homem-de-aco.webp",
-        "fonte": "O Vício",
-        "data": "2026-12-24"
-      },
-      {
-        "id": "442b6b1a987866894486d4c1248f0075",
-        "titulo": "Novo trailer de Shade of the Marionette: The Story of Piyorita",
-        "resumo": "A Kiwi Walks divulgou um novo trailer de Shade of the Marionette: The Story of Piyorita, seu novo RPG de ação 3D com foco na narrativa, ambientado no mundo de WitchSpring. Confira os detalhes (via Kiwi Walks): O novo…",
-        "link": "https://psxbrasil.com.br/novo-trailer-de-shade-of-the-marionette-the-story-of-piyorita/",
-        "imagem": "https://psxbrasil.com.br/wp-content/uploads/2026/12/Shade-Marionette-PV_12-24-26.jpg",
-        "fonte": "Psx Br",
-        "data": "2026-12-24"
-      },
-      {
-        "id": "686bd682c836cb5cb9f9fea5a434d34d",
-        "titulo": "Duna: Parte 3 supera bilheteria doméstica da Parte 1 e quebra tabu de 2026 da Warner",
-        "resumo": "Já tem o melhor desempenho do ano para o estúdio O post Duna: Parte 3 supera bilheteria doméstica da Parte 1 e quebra tabu de 2026 da Warner apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/duna-parte-3-supera-bilheteria-domestica-da-parte-1-e-quebra-tabu-de-2026-da-warner/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261203-robert-pattinson-e-scytale-em-duna-3.jpg",
-        "fonte": "O Vício",
-        "data": "2026-12-24"
-      },
-      {
-        "id": "7251da01941cb9c7522b93a3933e898c",
-        "titulo": "Série de “Harry Potter”: compare o elenco dos filmes e da nova adaptação que lança nesta sexta",
-        "resumo": "A nova adaptação de Harry Potter lança no streaming HBO Max às 5h desta sexta (25). Ao longo de 8 episódios, a série aprofunda ainda mais detalhes da obra",
-        "link": "https://www.nsctotal.com.br/entretenimento/serie-de-harry-potter-compare-o-elenco-dos-filmes-e-da-nova-adaptacao-que-lanca-nesta-sexta",
-        "imagem": "https://img.nsctotal.com.br/wp-content/uploads/2026/12/Principal-Harry-Potter-antes-interpretado-por-Daniel-Radcliffe-agora-e-vivido-por-Dominic-McLaughlin-Fotos_-Reproducao_IMDb-Warner-Bros-_-Divulgacao_HBO-Max-696x392.png",
-        "fonte": "Nsc Total",
+        "id": "b02166d8e610ed0d5b499306fc19870a",
+        "titulo": "‘Tudo Menos Fantasmas’: Trailer do novo terror de Curry Barker quebra RECORDE de visualizações da Focus Features",
+        "resumo": "De acordo com o Deadline, o terror ‘Tudo Menos Fantasmas‘ (Anything But Ghosts), próximo filme do diretor Curry Barker (‘Obsessão’), quebrou recorde de visualizações. O vídeo ultrapassou a marca de 45 milhões de…",
+        "link": "https://cinepop.com.br/tudo-menos-fantasmas-trailer-do-novo-terror-de-curry-barker-quebra-recorde-de-visualizacoes-da-focus-features-780576/",
+        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/12/tudo-menos-fantasmas-anything-but-ghosts.jpg",
+        "fonte": "Cinepop",
         "data": "2026-12-24"
       }
     ],
     "series": [
       {
-        "id": "7dfe8b5141e3457eac7468f4c60928e7",
-        "titulo": "Sugar, Star City, Homem em Chamas e mais séries são canceladas, confira a lista",
-        "resumo": "Sugar, Star City, Homem em Chamas e mais séries são canceladas, confira a lista",
-        "link": "https://www.omelete.com.br/series-tv/sugar-star-city-homem-em-chamas-e-mais-series-sao-canceladas-confira-a-lista",
-        "imagem": "https://cdn.ome.lt/k_junMvww92EL5EIbYiHeMapxPM=/970x0/smart/filters:format(webp)/extras/conteudos/series-canceladas-2026.png",
-        "fonte": "Omelete",
-        "data": "2026-12-24"
+        "id": "1a51d07dd21c7ade202e90987a31eeb0",
+        "titulo": "Nova série de “Harry Potter” inspira produtos que vão de cafés a acessórios; saga estreia nesta quinta (25)",
+        "resumo": "Primeira temporada da saga é focada em adaptar o livro \"Harry Potter e a Pedra Filosofal\"; série inspirada nos livros de J.K. Rowling chegará à HBO Max neste Natal",
+        "link": "https://www.cnnbrasil.com.br/pop/streaming/nova-serie-de-harry-potter-inspira-produtos-que-vao-de-cafes-a-acessorios-saga-estreia-nesta-quinta-25/",
+        "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/11/harry-potter-trio.png?w=1200&h=1200&crop=1",
+        "fonte": "Cnn Brasil",
+        "data": "2026-12-25"
       },
       {
-        "id": "a4801629cea545e3197ed133dd8d9e36",
-        "titulo": "Netflix anuncia data de estreia da 5ª temporada de Bridgerton; confira",
-        "resumo": "A Netflix estreará a quinta temporada de Bridgerton em 13 de maio de 2027, liberando todos os oito episódios simultaneamente no catálogo. O novo ano da produção terá como foco o romance entre Francesca Bridgerton…",
-        "link": "https://contilnetnoticias.com.br/universo-pop/netflix-anuncia-data-de-estreia-da-5a-temporada-de-bridgerton-confira/",
-        "imagem": "https://cdn-img.contilnetnoticias.com.br/2026/12/bridgerton-503-unit-04362r2.webp",
-        "fonte": "Contilnet Notícias",
-        "data": "2026-12-24"
+        "id": "e1201e351f15325981680242fa33b9f7",
+        "titulo": "Série da Netflix alcança 10 milhões de visualizações em apenas 7 dias",
+        "resumo": "O feriado de Natal pode ser uma boa oportunidade para descobrir uma nova série e aproveitar algumas horas longe da rotina. Para quem quer fugir do tédio e encontrar uma história capaz de prender a atenção durante a…",
+        "link": "https://atarde.com.br/cineinsite/serie-da-netflix-alcanca-10-milhoes-de-visualizacoes-em-apenas-7-dias-1413757",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/serie-da-netflix-alcanca-10-milhoes-de-visualizaco0141375700202612241440.jpg?xid=7532957",
+        "fonte": "A Tarde",
+        "data": "2026-12-25"
       },
       {
-        "id": "0e2dec3faf6be34e6141a9ea55d8ba2d",
-        "titulo": "‘Harry Potter’: nova série da HBO estreia no Natal com orçamento de US$ 200 milhões e promete conquistar uma nova geração de fãs",
-        "resumo": "Lançada entre os anos de 1997 e 2007, a saga literária de “Harry Potter” se tornou o maior fenômeno da literatura infantojuvenil, com mais de 600 milhões de cópias vendidas em todo o mundo. A história também deu…",
-        "link": "https://www.gazetasp.com.br/entretenimento/harry-potter-nova-serie-da-hbo-estreia-no-natal-com-orcamento-de-us-200-milhoes-e-promete-conquistar-uma-nova-geracao-de-fas/",
-        "imagem": "https://cdn.gazetasp.com.br/uploads/2026/12/harry-potter-divulgacao-649x365.jpg",
-        "fonte": "Gazetasp Br",
-        "data": "2026-12-24"
+        "id": "426c879b73089539bebed5567e7327d8",
+        "titulo": "Ana Paula Arósio grava depoimento para série sobre Benedito Ruy Barbosa. Saiba quem mais",
+        "resumo": "Presença raríssima na TV, Ana Paula Arósio gravou depoimento para uma série documental sobre o autor Benedito Ruy Barbosa, que morreu este ano. A direção é de Davi Lacerda. A produção, em três episódios, também terá…",
+        "link": "https://oglobo.globo.com/play/series/noticia/2026/12/25/ana-paula-arosio-grava-depoimento-para-serie-sobre-benedito-ruy-barbosa-saiba-quem-mais.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/8S64tBVnJa6gIiHZa9AB1oy8ZRw=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2025/R/b/SbYB98RnaQ0PcOyBQ8mQ/ana-paula-arosio-hoje.png",
+        "fonte": "O Globo",
+        "data": "2026-12-25"
       },
       {
-        "id": "6029327bfff4fa29c162befc854a9301",
-        "titulo": "Disney+ cancela The Beauty: Lindos de Morrer e Mil Golpes",
-        "resumo": "Produções de Ryan Murphy e Steven Knight não terão novos episódios no streaming O post Disney+ cancela The Beauty: Lindos de Morrer e Mil Golpes apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/disney-cancela-the-beauty-mil-golpes/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261224-mixcollage-24-dec-2026-03-32-pm-9435.webp",
-        "fonte": "O Vício",
-        "data": "2026-12-24"
+        "id": "ff12f0ad1d34332377305ebfec25fc38",
+        "titulo": "12 séries parecidas com Origem para maratonar sem dó",
+        "resumo": "A série Origem (2022), atualmente disponível no Globoplay, é um sucesso entre os fãs de dramas de terror. Com direito a criaturas aterrorizantes, segredos escondidos, reviravoltas inesperadas e personagens tentando…",
+        "link": "https://www.techtudo.com.br/listas/2026/12/12-series-parecidas-com-origem-para-maratonar-sem-do-streaming.ghtml",
+        "imagem": "https://s2-techtudo.glbimg.com/N4-ACXvOQAFCFfgTWXwtNGf4S-s=/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/3/w/rdfBswTAWmtiKmeVPJeQ/55b251e92acae719008b99fc.webp",
+        "fonte": "Techtudo",
+        "data": "2026-12-25"
       },
       {
-        "id": "02a15ccb8009b68cfed9a5ceee873e69",
-        "titulo": "Netflix cancela “Com Carinho, Kitty” após três temporadas",
-        "resumo": "Série derivada de “Para Todos os Garotos que Já Amei” não ganhará uma quarta temporada; produção chegou ao fim após o lançamento do terceiro ano, em abril de 2026",
-        "link": "https://jornaldebrasilia.com.br/entretenimento/tvstreaming/netflix-cancela-com-carinho-kitty-apos-tres-temporadas/",
-        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/24151942/IMG_8776.webp",
-        "fonte": "Jornal De Brasília",
-        "data": "2026-12-24"
+        "id": "0c514d81018d16cd8b9676c8fcad2379",
+        "titulo": "Theo Kawai celebra estreia em novela da Globo e revela desejo para o Natal: Que minha bisavó tivesse aqui",
+        "resumo": "Theo Kawai está vivendo uma fase especial na carreira! Aos nove anos de idade, o artista faz sua estreia na televisão ao interpretar Francisco na novela Lá na Minha Terra, da TV Globo. Antes de chegar às telinhas,…",
+        "link": "https://www.estrelando.com.br/nota/2026/12/25/theo-kawai-celebra-estreia-em-novela-da-globo-e-revela-desejo-para-o-natal-que-minha-bisavo-tivesse-aqui-340866",
+        "imagem": "https://www.estrelando.com.br/uploads/2026/12/21/capa-theo-1797883734.jpg",
+        "fonte": "Estrelando",
+        "data": "2026-12-25"
       },
       {
-        "id": "fbd6ea153ee73649514a2b9cddedf4e2",
-        "titulo": "The Beauty, série de Ryan Murphy, é cancelada após uma temporada",
-        "resumo": "The Beauty, série de Ryan Murphy, é cancelada após uma temporada",
-        "link": "https://www.omelete.com.br/series-tv/the-beauty-serie-de-ryan-murphy-e-cancelada-apos-uma-temporada",
-        "imagem": "https://cdn.ome.lt/vWPa9kyopBcJRjryLQBHmjPT6DE=/970x0/smart/filters:format(webp)/extras/conteudos/the-beauty.jpeg",
-        "fonte": "Omelete",
-        "data": "2026-12-24"
+        "id": "2fb7a2eaea8a838b3a5aa9e361a3074d",
+        "titulo": "Marcha das Onças leva o Pantanal à Netflix com Fernanda Torres",
+        "resumo": "Documentário acompanha uma família de onças-pintadas e reúne imagens gravadas durante cinco anos The post Marcha das Onças leva o Pantanal à Netflix com Fernanda Torres appeared first on Diário da Manhã - O Jornal do…",
+        "link": "https://www.dm.com.br/entretenimento/marcha-das-oncas-documentario-pantanal-netflix/",
+        "imagem": "https://www.dm.com.br/wp-content/uploads/2026/12/marcha-das-oncas-documentario-pantanal-netflix.png",
+        "fonte": "Diário Da Manhã",
+        "data": "2026-12-25"
       },
       {
-        "id": "0edfb6a2f5d210618fc0675d466fb7e5",
-        "titulo": "10 Melhores Séries no Paramount+ Para Ver Agora (Dezembro 2026)",
-        "resumo": "Paramount+ | Yellowstone e mais: As Melhores Séries Para Assistir Agora no Streaming",
-        "link": "https://www.omelete.com.br/series-tv/paramount-plus-melhores-series-ver-agora",
-        "imagem": "https://cdn.ome.lt/fQAN1UTG6vkasxiMcVEiDzZcC7U=/970x0/smart/filters:format(webp)/extras/conteudos/melhores-series-paramount-plus.jpg",
-        "fonte": "Omelete",
-        "data": "2026-12-24"
+        "id": "8873696714dd75968509840547999c83",
+        "titulo": "Prime Video reúne NBA e Premier League na programação esportiva da semana",
+        "resumo": "Foto: ReproduçãoO Prime Video preparou uma semana de grandes disputas esportivas, com destaque para três confrontos da NBA e uma partida da Premier League. No domingo (27), Minnesota Timberwolves e Golden State…",
+        "link": "https://www.ouniversodatv.com/2026/12/prime-video-reune-nba-e-premier-league.html",
+        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgySKnpw2pwZqvHmy1INhS_Er6u0WX1QdGmDfZb9fWKgnxyI5VEw23oCeFArxk_pyB4hCP1Xck523YCblHj2tUacTe7Ff5r7gDOpXmzdJPpSEnB4qung0rtKH2dnyzxIhJy6Uaqn_exSaq-PjBspT9AwSXHmFS32Cu0ZSerWYxaWyxadivF63HwzF0X9jiH/s72-w640-h336-c/primevideo-seo-logo%202023.png",
+        "fonte": "O Universo Da Tv",
+        "data": "2026-12-25"
       }
     ],
     "shows": [
+      {
+        "id": "5de5900bb82657aa5075f7b7462c7e92",
+        "titulo": "Festival de funk com MC Don Juan e DJ GBR, festas pós Natal e peças teatrais são atrações do fim de semana no DF",
+        "resumo": "MC Don Juan Divulgação O último fim de semana de semana do ano chegou com boas opções de lazer para os moradores do Distrito Federal. Um dos destaques é o Festival We The Funk, com MC Don Juan e DJ GBR, neste sábado…",
+        "link": "https://g1.globo.com/df/distrito-federal/o-que-fazer-no-distrito-federal/noticia/2026/12/25/festival-de-funk-com-mc-don-juan-e-dj-gbr-festas-pos-natal-e-pecas-teatrais-sao-atracoes-do-fim-de-semana-no-df.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/r-pUzWO177bAMsRWXrt70l_PPcg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2022/h/G/6kprloQOSYLPKrAZj87w/don-juan.jpg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "14ccbb6a698d1a08e4a5e28c0ce03caf",
+        "titulo": "Rede Amazônica vai transmitir shows da virada na Ponta Negra",
+        "resumo": "Parte dos shows da virada de ano na Ponta Negra, em Manaus, será transmitida pela Rede Amazônica. A emissora também vai acompanhar a chegada de 2027 em Rondônia, Roraima e Acre, em cobertura especial prevista para…",
+        "link": "https://www.mixvale.com.br/2026/12/24/rede-amazonica-vai-transmitir-shows-da-virada-na-ponta-negra/",
+        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2025/11/mixvaleone.jpg",
+        "fonte": "Mix Vale",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "994d2ea17e252032018017f2499ad668",
+        "titulo": "Rede Amazônica vai transmitir shows da virada em Manaus e acompanhar Réveillon em outros três estados",
+        "resumo": "Fogos durante Réveillon na Praia da Ponta Negra, em Manaus Patrick Marques/g1Amazonas A Rede Amazônica vai transmitir parte dos shows da virada de ano na Ponta Negra, em Manaus, e acompanhar as comemorações de…",
+        "link": "https://g1.globo.com/am/amazonas/noticia/2026/12/24/rede-amazonica-vai-transmitir-shows-da-virada-em-manaus-e-acompanhar-reveillon-em-outros-tres-estados.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/aEacEapx7w-I_8tcykiSExWR5t8=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/G/mxscitQMWeO02hAPXlEQ/fogos2.jpeg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-24"
+      },
+      {
+        "id": "ff4a3bdee9f1d05bf43acd5873b5f737",
+        "titulo": "O duo ítalo-brasileiro Hate Moss é a atração do Festival Vomitando a Ceia",
+        "resumo": "O festival Vomitando a Ceia já virou tradicão na cena punk do DF e reúne bandas locais de rock independente e subversivo",
+        "link": "https://www.correiobraziliense.com.br/divirtasemais/2026/12/7556930-o-duo-italo-brasileiro-hate-moss-e-a-atracao-do-festival-vomitando-a-ceia.html",
+        "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/19/divirtase-68470511.jpg",
+        "fonte": "Correio Braziliense",
+        "data": "2026-12-24"
+      },
+      {
+        "id": "1ee11edc5e0fa4f28f64d80cd004c18c",
+        "titulo": "A divertida maneira como Alex Lifeson e Anika Nilles estĂŁo se comportando nos shows do Rush",
+        "resumo": "Depois de meses de preparaĂ§ĂŁo para a volta aos palcos, os mĂşsicos do Rush chegaram a um nĂvel de entrosamento que permite atĂŠ algumas brincadeiras.",
+        "link": "https://whiplash.net/materias/news_664/386175-rush.html",
+        "imagem": "https://whiplash.net/imagens_promo_22/_big_rush_2026_instagram_oficial.jpg",
+        "fonte": "Whiplash",
+        "data": "2026-12-24"
+      },
+      {
+        "id": "52647031e02c02135e8dcab098e2cbef",
+        "titulo": "Programação de verão da casa de shows queridinha do Litoral do Paraná começa neste domingo",
+        "resumo": "A partir deste domingo (27) começa a programação de verão do Café Curaçao, casa de shows localizada em Guaratuba, no... O post Programação de verão da casa de shows queridinha do Litoral do Paraná começa neste…",
+        "link": "https://www.bemparana.com.br/cultura/programacao-de-verao-da-casa-de-shows-queridinha-do-litoral-do-parana-comeca-neste-domingo/",
+        "imagem": "https://www.bemparana.com.br/wp-content/uploads/2026/12/Shows-Curacao.jpg",
+        "fonte": "Bemparana Br",
+        "data": "2026-12-24"
+      },
       {
         "id": "e65d1edc6591943eed1a391a2b2d4b4b",
         "titulo": "Concerto em homenagem aos 100 anos de Tom Jobim abre festival gratuito no Masp",
@@ -204,60 +258,6 @@
         "link": "https://www.diariodecuiaba.com.br/ilustrado/concerto-em-homenagem-aos-100-anos-de-tom-jobim-abre-festival-gratuito-no-masp/768899",
         "imagem": "https://diariodecuiaba.nyc3.digitaloceanspaces.com/storage/webdisco/2020/12/07/1200x900/ddd125aa7d56d38f2e457d6e8c21fc29.jpg",
         "fonte": "Diariodecuiaba",
-        "data": "2026-12-24"
-      },
-      {
-        "id": "2ec479075e2e9ac30e1d4492236083e7",
-        "titulo": "Roberto Carlos pede calma aos fãs e ameaça “Senão vou embora” em último show de 2026",
-        "resumo": "Cantor se preparava para interpretar um de seus sucessos quando admiradores se aproximaram do palco para receber as tradicionais rosas. O post Roberto Carlos pede calma aos fãs e ameaça “Senão vou embora” em último…",
-        "link": "https://diariodopara.com.br/entretenimento/roberto-carlos-pede-calma-aos-fas-e-ameaca-senao-vou-embora-em-ultimo-show-de-2026/",
-        "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/Roberto-Carlos-1.jpg",
-        "fonte": "Diário Do Pará",
-        "data": "2026-12-24"
-      },
-      {
-        "id": "1bdf9ac40a25840b0b817037d12f95c1",
-        "titulo": "Com atrações locais e internacionais, Festival Jazz & Blues anuncia programação",
-        "resumo": "Programação reúne músicos brasileiros e internacionais durante o Carnaval, com shows na Escadaria da Igreja Matriz, Teatro Municipal e outros espaços de Guaramiranga",
-        "link": "https://www.opovo.com.br/vidaearte/2026/12/24/com-atracoes-locais-e-internacionais-festival-jazz-blues-anuncia-programacao.html",
-        "imagem": "https://www.opovo.com.br/_midias/jpg/2019/04/18/_mg_2881-2408710.jpg",
-        "fonte": "O Povo",
-        "data": "2026-12-24"
-      },
-      {
-        "id": "0c1b18186ab5deffd0efda331d4e7ebf",
-        "titulo": "Réveillon 2027 terá fogos de até 15 minutos e shows na orla do litoral de SP",
-        "resumo": "Fogos em Santos, em Praia Grande e em Guarujá Ágata Luz/g1, Prefeitura de Praia Grande/Divulgação e Reprodução/Prefeitura de Guarujá Santos, Praia Grande e Guarujá, no litoral de São Paulo, terão espetáculos…",
-        "link": "https://g1.globo.com/sp/santos-regiao/noticia/2026/12/24/reveillon-2027-tera-fogos-de-ate-15-minutos-e-shows-na-orla-do-litoral-de-sp.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/efCJvSfxotqBKbcWVUCLBWK1H1w=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/y/T/0vdGAeSUWokgQ24U6cvA/ano-novo-santos-1-.jpg",
-        "fonte": "G1 - O Portal",
-        "data": "2026-12-24"
-      },
-      {
-        "id": "e1548fa713febc29c858a18524c430e6",
-        "titulo": "Natal 2026 têm eventos gratuitos e shows de Sâmya Maia, Pablo e Tarcísio do Acordeon na Paraíba; veja lista",
-        "resumo": "Sâmya Maia é jornalista e cantora Divulgação A Paraíba terá uma programação especial e gratuita de Natal em vários municípios durante o feriadão, entre quinta-feira (24) e domingo (27). As atividades incluem shows e…",
-        "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/24/natal-2026-tem-eventos-gratuitos-e-shows-na-paraiba-veja-lista.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/wOsiJ20TnOzmh1CDYC53RD9yiSQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2021/T/S/CWTYauT9ewoh2qOzQ6hg/samyamaia.jpg",
-        "fonte": "G1 - O Portal",
-        "data": "2026-12-24"
-      },
-      {
-        "id": "569657e90e28ae473a152769bad48464",
-        "titulo": "Feira de Santana recebe primeira edição do Abóbora Festival em março de 2027",
-        "resumo": "O Abóbora Festival anunciou sua programação musical para março de 2027, com três apresentações confirmadas no Espaço Verde da Abóbora, em Feira de Santana.",
-        "link": "https://www.bahianoticias.com.br/bnhall/enjoy/2170-feira-de-santana-recebe-primeira-edicao-do-abobora-festival-em-marco-de-2027",
-        "imagem": "https://www.bahianoticias.com.br/fotos/hall_enjoy/2170/IMAGEM_ENJOY_original.jpg",
-        "fonte": "Bahia Notícias",
-        "data": "2026-12-24"
-      },
-      {
-        "id": "810bc7c25a030184c8ef583c592085b7",
-        "titulo": "Após adiamentos, show de drones será realizado no Natal em Barra Mansa",
-        "resumo": "Barra Mansa – Barra Mansa terá uma apresentação de drones na noite desta sexta-feira (25), dia de Natal. O espetáculo está marcado para as 20h, na Avenida Roosevelt Brasil, próximo… O post Após adiamentos, show de…",
-        "link": "https://diariodovale.com.br/destaque/apos-adiamentos-show-de-drones-sera-realizado-no-natal-em-barra-mansa/",
-        "imagem": "https://diariodovale.com.br/wp-content/uploads/2026/12/nataldossonhos-barramansa-drones-1.jpeg",
-        "fonte": "Diário Do Vale",
         "data": "2026-12-24"
       }
     ]
