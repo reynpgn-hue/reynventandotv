@@ -1,5 +1,53 @@
 [
   {
+    "id": "79c39d3d-db33-4086-9762-744c3e2b5309",
+    "titulo": "Os irmãos Russo alimentam as especulações depois que \"Vingadores: O Dia do Juízo Final\" deixa o destino de personagens muito queridos em mistério",
+    "resumo": "Os diretores irmãos Russo alimentaram especulações online depois que Vingadores: O Juízo Final deixou o destino de alguns personagens muito queridos do MCU em aberto.",
+    "tituloOriginal": "The Russo Brothers Fuel Speculation After Avengers: Doomsday Leaves Much-Loved Characters' Fates a Mystery",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-24",
+    "link": "https://www.ign.com/articles/the-russo-brothers-fuel-speculation-after-avengers-doomsday-leaves-much-loved-characters-fates-a-mystery",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/01/aichczs1hky7slfsff2cftiuv0pl8jlk3uniheorw6u-1796150607441.jpeg",
+    "destaque": true,
+    "sigla": "TR",
+    "tema": "tema-a"
+  },
+  {
+    "id": "d6ae0209-9400-4360-ab00-5fb470e5c3a3",
+    "titulo": "Vingadores: O Fim do Mundo: os diretores têm uma explicação fora das telas para o experimento fracassado do Doutor Destino",
+    "resumo": "Os diretores de Vingadores: O Dia do Juízo Final, Joe e Anthony Russo, disseram que têm uma explicação fora das telas para o que foi o experimento fracassado do Doutor Destino, mas os fãs gostariam que eles tivessem simplesmente incluído isso no filme.",
+    "tituloOriginal": "Avengers: Doomsday Directors Have an Off-Screen Explanation for Doctor Doom's Failed Experiment",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-24",
+    "link": "https://www.ign.com/articles/avengers-doomsday-directors-have-an-off-screen-explanation-for-doctor-dooms-failed-experiment",
+    "imagem": "https://assets-prd.ignimgs.com/2026/11/23/avengers-doomsday-mask-poster-1795452633173.png",
+    "destaque": false,
+    "sigla": "AD",
+    "tema": "tema-b"
+  },
+  {
+    "id": "aefd9213-8414-4182-b124-0c490797482c",
+    "titulo": "\"Sugar\", \"Dark Matter\", \"Citadel\" e outras séries de TV foram canceladas, pois algumas das maiores plataformas de streaming estão silenciosamente cancelando vários projetos",
+    "resumo": "Segundo relatos, as séries Sugar, Dark Matter, Man on Fire, Citadel e outras foram canceladas depois que alguns dos maiores serviços de streaming cancelaram discretamente uma extensa lista de séries hoje.",
+    "tituloOriginal": "Sugar, Dark Matter, Citadel, and More TV Shows Are Dead as Some of the Biggest Streamers Quietly Cancel Multiple Projects",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-24",
+    "link": "https://www.ign.com/articles/sugar-dark-matter-citadel-and-more-tv-shows-are-dead-as-some-of-the-biggest-streamers-quietly-cancel-multiple-projects",
+    "imagem": "https://assets-prd.ignimgs.com/2026/09/15/1280brothers-photo-010403-copy-1789513667376.jpg",
+    "destaque": false,
+    "sigla": "SD",
+    "tema": "tema-c"
+  },
+  {
     "id": "924326db-7486-4809-bd13-d480ad656c64",
     "titulo": "Economize 20% em Gift Cards digitais selecionados para o presente de última hora perfeito",
     "resumo": "Conclua suas compras de fim de ano com ofertas de vale-presente da DoorDash, Starbucks, Fandango, Nintendo e muito mais.",
@@ -11,9 +59,9 @@
     "data": "2026-12-24",
     "link": "https://www.ign.com/articles/egift-card-deals-december-2026",
     "imagem": "https://assets-prd.ignimgs.com/2026/12/24/untitled-design-23-1798136709710.png",
-    "destaque": true,
+    "destaque": false,
     "sigla": "S2",
-    "tema": "tema-a"
+    "tema": "tema-d"
   },
   {
     "id": "23f865af-1665-41b9-bc8c-b4b8220bcf3b",
@@ -29,55 +77,23 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/09/02/fable-character-blog-1788365010109.jpg",
     "destaque": false,
     "sigla": "FM",
-    "tema": "tema-b"
-  },
-  {
-    "id": "08072718-8564-405a-9587-4b7cccc884a9",
-    "titulo": "Economize 50% em uma assinatura Premium de 1 ano do Paramount+ (sem anúncios) com este código de cupom por tempo limitado",
-    "resumo": "Assista à primeira temporada completa de Avatar: Seven Havens.",
-    "tituloOriginal": "Save 50% Off a 1-Year Paramount+ Premium (Ad-Free) Subscription With This Limited Time Coupon Code",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-24",
-    "link": "https://www.ign.com/articles/paramount-plus-subscription-deal-december-2026",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/01/paramountfall-1796157162087.jpg",
-    "destaque": false,
-    "sigla": "S5",
-    "tema": "tema-c"
-  },
-  {
-    "id": "2c2cdc84-be8b-4e0d-a5cf-ee00e6c23c53",
-    "titulo": "A promoção de fim de ano da Crunchyroll oferece acesso sem anúncios a centenas de animes a partir de US$ 4/mês",
-    "resumo": "Bem a tempo para os simulcasts do inverno de 2027.",
-    "tituloOriginal": "The Crunchyroll Year End Sale Gives You Ad-Free Access to Hundreds of Animes Starting at $4/Month",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-24",
-    "link": "https://www.ign.com/articles/crunchyroll-year-end-sale-2026",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/17/sololeveling-1797547014512.jpg",
-    "destaque": false,
-    "sigla": "TC",
-    "tema": "tema-d"
-  },
-  {
-    "id": "6cc9aa9a-5d7b-47cf-beb6-702c6e8d4f7e",
-    "titulo": "O novo notebook gamer Legion 5a 15\" OLED RTX 5070 2026 cai para apenas US$ 1.299 no Walmart",
-    "resumo": "A melhor oferta de notebook gamer da Lenovo no momento.",
-    "tituloOriginal": "The New 2026 Legion 5a 15\" OLED RTX 5070 Gaming Laptop Drops to Just $1,299 at Walmart",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-24",
-    "link": "https://www.ign.com/articles/lenovo-legion-5a-gaming-laptop-deal-december-2026",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/22/lenovolegion5a-1797973800369.jpg",
-    "destaque": false,
-    "sigla": "TN",
     "tema": "tema-e"
+  },
+  {
+    "id": "2004052",
+    "titulo": "Os melhores animais de estimação e companheiros animais em videogames: edição de 2026",
+    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nAnimais de estimação. Todo mundo adora, e os videogames nos dão muitas oportunidades de conhecer tantos deles.",
+    "tituloOriginal": "The Best Pets And Animal Companions In Video Games: 2026 Edition",
+    "traduzido": true,
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
+    "data": "2026-12-24",
+    "link": "https://www.gamespot.com/articles/best-video-game-pets-animals-2026-edition/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-Pets-2026.jpg?w=300",
+    "destaque": false,
+    "sigla": "TB",
+    "tema": "tema-f"
   },
   {
     "id": "2004598",
@@ -93,7 +109,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Mixtape-2.jpg?w=300",
     "destaque": false,
     "sigla": "MR",
-    "tema": "tema-f"
+    "tema": "tema-a"
   },
   {
     "id": "2001155",
@@ -109,7 +125,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/superlatives_2026_games_not_talked_about_site.jpg?w=300",
     "destaque": false,
     "sigla": "TB",
-    "tema": "tema-b"
+    "tema": "tema-c"
   },
   {
     "id": "2007889",
@@ -125,22 +141,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/fanatical-marathon-pve-mode-deal.jpg?w=300",
     "destaque": false,
     "sigla": "MD",
-    "tema": "tema-c"
-  },
-  {
-    "id": "1999421",
-    "titulo": "Fire Emblem: Fortune’s Weave mudou minha forma de pensar sobre meu exército",
-    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nNormalmente, reinicio as batalhas de Fire Emblem no momento em que um personagem cai. Eu já gastei demais",
-    "tituloOriginal": "Fire Emblem: Fortune’s Weave Changed How I Think About My Army",
-    "traduzido": true,
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-24",
-    "link": "https://www.gamespot.com/articles/fire-emblem-fortunes-weave-changed-how-i-think-about-my-army/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Fire-Emblem-Fortunes-Weave.jpg?w=300",
-    "destaque": false,
-    "sigla": "FE",
     "tema": "tema-d"
   },
   {
@@ -157,6 +157,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
     "destaque": false,
     "sigla": "EG",
-    "tema": "tema-a"
+    "tema": "tema-b"
   }
 ]
