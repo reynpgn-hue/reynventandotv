@@ -1,5 +1,37 @@
 [
   {
+    "id": "7940e599-7f1f-4a1f-bb64-830f554cd221",
+    "titulo": "Daniel Rigby, estrela de Harry Potter da HBO, implorou para cair da escada como Vernon",
+    "resumo": "Daniel Rigby, que interpreta Vernon Dursley na série Harry Potter da HBO, disse ao IGN que implorou para fazer sua própria cena de queda da escada. A série estreia no dia 25 de dezembro.",
+    "tituloOriginal": "HBO's Harry Potter Star Daniel Rigby Begged To Fall Down the Stairs as Vernon",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-25",
+    "link": "https://www.ign.com/articles/hbos-harry-potter-star-daniel-rigby-begged-to-fall-down-the-stairs-as-vernon",
+    "imagem": "https://assets-prd.ignimgs.com/2025/06/12/vernond-1749723110888.jpg",
+    "destaque": true,
+    "sigla": "HH",
+    "tema": "tema-a"
+  },
+  {
+    "id": "029e566e-7096-47fb-a96f-c547a50a3ecb",
+    "titulo": "A estreia de Harry Potter na HBO inclui uma cena não canônica, e o diretor explica o motivo",
+    "resumo": "Mark Mylod, diretor da série Harry Potter da HBO, explica por que a estreia mostra Harry procurando pelos Potters em listas telefônicas e o que isso diz sobre a série.",
+    "tituloOriginal": "Harry Potter HBO Premiere Adds a Non-Canon Scene, Director Explains Why",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-25",
+    "link": "https://www.ign.com/articles/harry-potter-hbo-premiere-adds-a-non-canon-scene-director-explains-why",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/01/dominic-mclaughlin-1796136078521.jpg",
+    "destaque": false,
+    "sigla": "HP",
+    "tema": "tema-b"
+  },
+  {
     "id": "b8e66062-9127-4b49-8d9d-6e3ae80e21ea",
     "titulo": "Resumo e análise dos episódios 1 e 2 de Harry Potter e a Pedra Filosofal",
     "resumo": "Harry Potter e a Pedra Filosofal da HBO combina a fidelidade ao livro com novas cenas ousadas. Aqui está nossa crítica dos dois primeiros episódios, agora disponíveis na HBO Max.",
@@ -11,9 +43,25 @@
     "data": "2026-12-25",
     "link": "https://www.ign.com/articles/harry-potter-hbo-series-recap-review-episodes-1-2",
     "imagem": "https://assets-prd.ignimgs.com/2026/12/18/harrypotter-blogroll-02-1797614490201.jpg",
-    "destaque": true,
+    "destaque": false,
     "sigla": "HP",
-    "tema": "tema-a"
+    "tema": "tema-c"
+  },
+  {
+    "id": "2000952",
+    "titulo": "Um WoW: Forever Snowstorm me lembrou o que torna o MMO da Blizzard especial",
+    "resumo": "Esta história faz parte da celebração do Best Of 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nJá me aventurei pelas terras dos anões de Dun Morogh em World of Warcraft dezenas de vezes.",
+    "tituloOriginal": "A WoW: Forever Snowstorm Reminded Me What Makes Blizzard’s MMO Special",
+    "traduzido": true,
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
+    "data": "2026-12-25",
+    "link": "https://www.gamespot.com/articles/a-wow-forever-snowstorm-reminded-me-what-makes-blizzards-mmo-special/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Best-Of-2026.jpg?w=300",
+    "destaque": false,
+    "sigla": "WF",
+    "tema": "tema-f"
   },
   {
     "id": "2004665",
@@ -29,7 +77,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/GameSpot-Personal-Faves-2026.jpg?w=300",
     "destaque": false,
     "sigla": "OF",
-    "tema": "tema-f"
+    "tema": "tema-b"
   },
   {
     "id": "79c39d3d-db33-4086-9762-744c3e2b5309",
@@ -45,7 +93,7 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/12/01/aichczs1hky7slfsff2cftiuv0pl8jlk3uniheorw6u-1796150607441.jpeg",
     "destaque": false,
     "sigla": "TR",
-    "tema": "tema-b"
+    "tema": "tema-d"
   },
   {
     "id": "d6ae0209-9400-4360-ab00-5fb470e5c3a3",
@@ -61,38 +109,6 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/11/23/avengers-doomsday-mask-poster-1795452633173.png",
     "destaque": false,
     "sigla": "AD",
-    "tema": "tema-c"
-  },
-  {
-    "id": "aefd9213-8414-4182-b124-0c490797482c",
-    "titulo": "\"Sugar\", \"Dark Matter\", \"Citadel\" e outras séries de TV foram canceladas, pois algumas das maiores plataformas de streaming estão silenciosamente cancelando vários projetos",
-    "resumo": "Segundo relatos, as séries Sugar, Dark Matter, Man on Fire, Citadel e outras foram canceladas depois que alguns dos maiores serviços de streaming cancelaram discretamente uma extensa lista de séries hoje.",
-    "tituloOriginal": "Sugar, Dark Matter, Citadel, and More TV Shows Are Dead as Some of the Biggest Streamers Quietly Cancel Multiple Projects",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-24",
-    "link": "https://www.ign.com/articles/sugar-dark-matter-citadel-and-more-tv-shows-are-dead-as-some-of-the-biggest-streamers-quietly-cancel-multiple-projects",
-    "imagem": "https://assets-prd.ignimgs.com/2026/09/15/1280brothers-photo-010403-copy-1789513667376.jpg",
-    "destaque": false,
-    "sigla": "SD",
-    "tema": "tema-d"
-  },
-  {
-    "id": "924326db-7486-4809-bd13-d480ad656c64",
-    "titulo": "Economize 20% em Gift Cards digitais selecionados para o presente de última hora perfeito",
-    "resumo": "Conclua suas compras de fim de ano com ofertas de vale-presente da DoorDash, Starbucks, Fandango, Nintendo e muito mais.",
-    "tituloOriginal": "Save 20% on Select eGift Cards for the Perfect Last-Minute Gift",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-24",
-    "link": "https://www.ign.com/articles/egift-card-deals-december-2026",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/24/untitled-design-23-1798136709710.png",
-    "destaque": false,
-    "sigla": "S2",
     "tema": "tema-e"
   },
   {
@@ -109,7 +125,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-Pets-2026.jpg?w=300",
     "destaque": false,
     "sigla": "TB",
-    "tema": "tema-a"
+    "tema": "tema-c"
   },
   {
     "id": "2004598",
@@ -125,22 +141,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Mixtape-2.jpg?w=300",
     "destaque": false,
     "sigla": "MR",
-    "tema": "tema-b"
-  },
-  {
-    "id": "2001155",
-    "titulo": "Os melhores jogos de 2026 sobre os quais ninguém está falando",
-    "resumo": "A equipe do GameSpot compartilha alguns dos seus jogos favoritos sobre os quais poucas pessoas estão falando em 2026, incluindo Tomadachi Life: Living the Dream, Queen's Domain e muito mais!",
-    "tituloOriginal": "The Best 2026 Games No One Is Talking About",
-    "traduzido": true,
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-24",
-    "link": "https://www.gamespot.com/videos/the-best-2026-games-no-one-is-talking-about/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/superlatives_2026_games_not_talked_about_site.jpg?w=300",
-    "destaque": false,
-    "sigla": "TB",
     "tema": "tema-d"
   },
   {
@@ -157,6 +157,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
     "destaque": false,
     "sigla": "EG",
-    "tema": "tema-c"
+    "tema": "tema-a"
   }
 ]
