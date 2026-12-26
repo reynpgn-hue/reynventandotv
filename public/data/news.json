@@ -1,5 +1,37 @@
 [
   {
+    "id": "e1a17218-ca29-482d-b98e-2168d1b08f9b",
+    "titulo": "O novo filme do Jason não pode usar o Lago Crystal, mas ainda pode oferecer o que há de melhor em Sexta-feira 13?",
+    "resumo": "O novo filme do Jason não pode usar o Lago Crystal, mas será que ainda pode oferecer a essência de Sexta-feira 13 em 2027?",
+    "tituloOriginal": "The New Jason Movie Can’t Use Crystal Lake, But Can It Still Deliver the Friday the 13th Goods?",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-26",
+    "link": "https://www.ign.com/articles/the-new-jason-movie-cant-use-crystal-lake-but-can-it-still-deliver-the-friday-the-13th-goods",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/21/lookback-lookforward-jason-blogroll-1797885477725.jpg",
+    "destaque": true,
+    "sigla": "TN",
+    "tema": "tema-a"
+  },
+  {
+    "id": "2001129",
+    "titulo": "O mod de realidade virtual de Titanfall 2 é o melhor jogo de realidade virtual que já joguei",
+    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nEstou deitado no chão da sala de estar do meu melhor amigo, sentindo cada segundo do meu",
+    "tituloOriginal": "Titanfall 2’s VR Mod Is The Best VR Game I’ve Ever Played",
+    "traduzido": true,
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
+    "data": "2026-12-26",
+    "link": "https://www.gamespot.com/articles/titanfall-2s-vr-mod-is-the-best-vr-game-ive-ever-played/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Titanfall-2.jpg?w=300",
+    "destaque": false,
+    "sigla": "T2",
+    "tema": "tema-a"
+  },
+  {
     "id": "1985624",
     "titulo": "Love Eternal tem uma das melhores (e mais estranhas) combinações de gêneros de 2026",
     "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nDe todos os jogos memoráveis e emocionantes deste ano, sejam independentes ou AAA, nenhum se destacou",
@@ -11,9 +43,9 @@
     "data": "2026-12-26",
     "link": "https://www.gamespot.com/articles/love-eternal-has-one-of-the-best-and-weirdest-genre-mash-ups-of-2026/",
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Love-Etrernal.jpg?w=300",
-    "destaque": true,
+    "destaque": false,
     "sigla": "LE",
-    "tema": "tema-f"
+    "tema": "tema-b"
   },
   {
     "id": "7940e599-7f1f-4a1f-bb64-830f554cd221",
@@ -29,7 +61,7 @@
     "imagem": "https://assets-prd.ignimgs.com/2025/06/12/vernond-1749723110888.jpg",
     "destaque": false,
     "sigla": "HH",
-    "tema": "tema-a"
+    "tema": "tema-b"
   },
   {
     "id": "029e566e-7096-47fb-a96f-c547a50a3ecb",
@@ -45,7 +77,7 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/12/01/dominic-mclaughlin-1796136078521.jpg",
     "destaque": false,
     "sigla": "HP",
-    "tema": "tema-b"
+    "tema": "tema-c"
   },
   {
     "id": "b8e66062-9127-4b49-8d9d-6e3ae80e21ea",
@@ -61,7 +93,7 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/12/18/harrypotter-blogroll-02-1797614490201.jpg",
     "destaque": false,
     "sigla": "HP",
-    "tema": "tema-c"
+    "tema": "tema-d"
   },
   {
     "id": "2009510",
@@ -77,7 +109,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/The-Legend-of-Zelda.jpg?w=300",
     "destaque": false,
     "sigla": "LR",
-    "tema": "tema-a"
+    "tema": "tema-c"
   },
   {
     "id": "2000952",
@@ -93,22 +125,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Best-Of-2026.jpg?w=300",
     "destaque": false,
     "sigla": "WF",
-    "tema": "tema-b"
-  },
-  {
-    "id": "2004665",
-    "titulo": "Nossos jogos favoritos de 2026 (que não entraram no Top 10)",
-    "resumo": "Seja porque poucas pessoas jogaram, por causa de designs controversos que funcionaram para alguns, mas não para outros, ou porque a concorrência era muito boa, nem todos os nossos jogos favoritos entraram na nossa lista dos 10 melhores jogos.",
-    "tituloOriginal": "Our Favorite Games Of 2026 (That Didn’t Make The Top 10)",
-    "traduzido": true,
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-25",
-    "link": "https://www.gamespot.com/articles/our-favorite-games-of-2026-that-didnt-make-the-top-10/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/GameSpot-Personal-Faves-2026.jpg?w=300",
-    "destaque": false,
-    "sigla": "OF",
     "tema": "tema-d"
   },
   {
@@ -125,22 +141,6 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/12/01/aichczs1hky7slfsff2cftiuv0pl8jlk3uniheorw6u-1796150607441.jpeg",
     "destaque": false,
     "sigla": "TR",
-    "tema": "tema-d"
-  },
-  {
-    "id": "d6ae0209-9400-4360-ab00-5fb470e5c3a3",
-    "titulo": "Vingadores: O Fim do Mundo: os diretores têm uma explicação fora das telas para o experimento fracassado do Doutor Destino",
-    "resumo": "Os diretores de Vingadores: O Dia do Juízo Final, Joe e Anthony Russo, disseram que têm uma explicação fora das telas para o que foi o experimento fracassado do Doutor Destino, mas os fãs gostariam que eles tivessem simplesmente incluído isso no filme.",
-    "tituloOriginal": "Avengers: Doomsday Directors Have an Off-Screen Explanation for Doctor Doom's Failed Experiment",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-24",
-    "link": "https://www.ign.com/articles/avengers-doomsday-directors-have-an-off-screen-explanation-for-doctor-dooms-failed-experiment",
-    "imagem": "https://assets-prd.ignimgs.com/2026/11/23/avengers-doomsday-mask-poster-1795452633173.png",
-    "destaque": false,
-    "sigla": "AD",
     "tema": "tema-e"
   },
   {
@@ -157,6 +157,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
     "destaque": false,
     "sigla": "EG",
-    "tema": "tema-c"
+    "tema": "tema-f"
   }
 ]
