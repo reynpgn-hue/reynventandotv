@@ -1,5 +1,21 @@
 [
   {
+    "id": "1985624",
+    "titulo": "Love Eternal tem uma das melhores (e mais estranhas) combinações de gêneros de 2026",
+    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nDe todos os jogos memoráveis e emocionantes deste ano, sejam independentes ou AAA, nenhum se destacou",
+    "tituloOriginal": "Love Eternal Has One Of The Best (And Weirdest) Genre Mash Ups Of 2026",
+    "traduzido": true,
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
+    "data": "2026-12-26",
+    "link": "https://www.gamespot.com/articles/love-eternal-has-one-of-the-best-and-weirdest-genre-mash-ups-of-2026/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Love-Etrernal.jpg?w=300",
+    "destaque": true,
+    "sigla": "LE",
+    "tema": "tema-f"
+  },
+  {
     "id": "7940e599-7f1f-4a1f-bb64-830f554cd221",
     "titulo": "Daniel Rigby, estrela de Harry Potter da HBO, implorou para cair da escada como Vernon",
     "resumo": "Daniel Rigby, que interpreta Vernon Dursley na série Harry Potter da HBO, disse ao IGN que implorou para fazer sua própria cena de queda da escada. A série estreia no dia 25 de dezembro.",
@@ -11,7 +27,7 @@
     "data": "2026-12-25",
     "link": "https://www.ign.com/articles/hbos-harry-potter-star-daniel-rigby-begged-to-fall-down-the-stairs-as-vernon",
     "imagem": "https://assets-prd.ignimgs.com/2025/06/12/vernond-1749723110888.jpg",
-    "destaque": true,
+    "destaque": false,
     "sigla": "HH",
     "tema": "tema-a"
   },
@@ -61,7 +77,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/The-Legend-of-Zelda.jpg?w=300",
     "destaque": false,
     "sigla": "LR",
-    "tema": "tema-f"
+    "tema": "tema-a"
   },
   {
     "id": "2000952",
@@ -77,7 +93,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Best-Of-2026.jpg?w=300",
     "destaque": false,
     "sigla": "WF",
-    "tema": "tema-a"
+    "tema": "tema-b"
   },
   {
     "id": "2004665",
@@ -93,7 +109,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/GameSpot-Personal-Faves-2026.jpg?w=300",
     "destaque": false,
     "sigla": "OF",
-    "tema": "tema-c"
+    "tema": "tema-d"
   },
   {
     "id": "79c39d3d-db33-4086-9762-744c3e2b5309",
@@ -128,22 +144,6 @@
     "tema": "tema-e"
   },
   {
-    "id": "2004052",
-    "titulo": "Os melhores animais de estimação e companheiros animais em videogames: edição de 2026",
-    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nAnimais de estimação. Todo mundo adora, e os videogames nos dão muitas oportunidades de conhecer tantos deles.",
-    "tituloOriginal": "The Best Pets And Animal Companions In Video Games: 2026 Edition",
-    "traduzido": true,
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-24",
-    "link": "https://www.gamespot.com/articles/best-video-game-pets-animals-2026-edition/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-Pets-2026.jpg?w=300",
-    "destaque": false,
-    "sigla": "TB",
-    "tema": "tema-d"
-  },
-  {
     "id": "1518834",
     "titulo": "A Epic está dando um jogo grátis por dia agora, e este é o próximo",
     "resumo": "A Epic Games Store continua oferecendo um jogo grátis a cada semana, e a oferta desta semana é mais um ótimo achado por um preço imbatível. Toda quinta-feira às 11h (horário de Brasília), a Epic oferece pelo menos um jogo de PC gratuito.",
@@ -157,6 +157,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
     "destaque": false,
     "sigla": "EG",
-    "tema": "tema-b"
+    "tema": "tema-c"
   }
 ]
