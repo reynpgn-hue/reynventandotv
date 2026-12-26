@@ -1,7 +1,43 @@
 {
-  "atualizadoEm": "2026-12-26T13:43:42.989Z",
+  "atualizadoEm": "2026-12-26T22:25:33.384Z",
   "categorias": {
     "tecnologia": [
+      {
+        "id": "3755f0add3d0c93a53fd81e0f2e53e50",
+        "titulo": "Funai usará tecnologia para comprovar presença ancestral indígena",
+        "resumo": "Ideia é auxiliar processos de demarcação em que há pouca documentação",
+        "link": "https://www.poder360.com.br/poder-brasil/funai-usara-tecnologia-para-comprovar-presenca-ancestral-indigena/",
+        "imagem": "https://static.poder360.com.br/uploads/2026/06/indigenas-stf-marco-temporal-1600x686.jpg",
+        "fonte": "Poder360",
+        "data": "2026-12-26"
+      },
+      {
+        "id": "ec8920e895c28be51e3c30a543add9de",
+        "titulo": "Inteligência artificial pode agravar crise do clima, em vez de ajudar a contê-la",
+        "resumo": "Inteligência artificial pode agravar crise do clima, em vez de ajudar a contê-la",
+        "link": "https://www1.folha.uol.com.br/ambiente/2026/12/inteligencia-artificial-pode-agravar-crise-do-clima-em-vez-de-ajudar-a-conte-la.shtml",
+        "imagem": "https://imguol.com/c/home/fc/2026/12/26/escavadeira-em-area-projetada-para-ser-um-data-center-ao-lado-de-um-parque-eolico-perto-de-wolcott-indiana-nos-eua-1798273184018_v2_300x225.jpg",
+        "fonte": "Uol",
+        "data": "2026-12-26"
+      },
+      {
+        "id": "f700dfdcd5a81009afeac50ec0005f61",
+        "titulo": "30 órgãos do governo Lula usam nuvens de Amazon, Google ou Microsoft",
+        "resumo": "Levantamento do Poder360 identifica 5 instituições que armazenam ou processam informações fora do território nacional",
+        "link": "https://www.poder360.com.br/poder-governo/30-orgaos-do-governo-lula-usam-nuvens-de-amazon-google-ou-microsoft/",
+        "imagem": "https://static.poder360.com.br/uploads/2026/12/capa-big-techs-22dez2026-1600x686.jpg",
+        "fonte": "Poder360",
+        "data": "2026-12-26"
+      },
+      {
+        "id": "20806065a636b95f31c282a1c4e7c99a",
+        "titulo": "Desafio propõe treinar inteligência artificial sem GPU, só com CPU",
+        "resumo": "Competição da Hugging Face usa arquitetura sem retropropagação para aprender a partir de dados na própria CPU",
+        "link": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/desafio-propoe-treinar-inteligencia-artificial-sem-gpu-so-com-cpu/",
+        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/26013745/fonte-01a2b0a1-be57-7797-9bc5-78ccc61f88a1.jpg",
+        "fonte": "Jornal De Brasília",
+        "data": "2026-12-26"
+      },
       {
         "id": "cd91cdc0698574227475179e099694d4",
         "titulo": "Inteligência artificial vira aliada na defesa dos laranjais de MS",
@@ -28,172 +64,136 @@
         "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/25193917/byfotos-01a21e20-8351-7359-89de-71072243ab0a-10.jpg",
         "fonte": "Jornal De Brasília",
         "data": "2026-12-25"
-      },
-      {
-        "id": "361af9a376d9b8e1d2cd4080076198c9",
-        "titulo": "Como evitar um apocalipse da inteligência artificial",
-        "resumo": "Para minimizar o risco de catástrofe, precisamos superar um clássico problema de ação coletiva: é do interesse de todos desacelerar o ritmo do desenvolvimento da IA, mas qualquer empresa que freie seu modelo perderá…",
-        "link": "https://www.nexojornal.com.br/ensaio/2026/12/25/apocalipse-inteligencia-artificial-solucao-coletiva",
-        "imagem": "https://midia-cdn.nexojornal.com.br/wp-content/uploads/images/2026/12/55051702303_32950a836f_k-768x479.webp",
-        "fonte": "Nexo Jornal",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "6bb4263e33b3d6055e7b9e2db4df0042",
-        "titulo": "Inteligência artificial pode aprofundar desigualdades entre homens e mulheres na Índia, aponta estudo",
-        "resumo": "Formação profissional, proteção trabalhista e distribuição das responsabilidades domésticas são decisivas para que mulheres se beneficiem da transformação tecnológica",
-        "link": "https://www.brasil247.com/sul-global/inteligencia-artificial-pode-aprofundar-desigualdades-entre-homens-e-mulheres-na-india-aponta-estudo/",
-        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/Empowered-India_-Women-and-Innovation.png",
-        "fonte": "Brasil 247",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "6bdd0ad8112d2fa43bdbec6789404917",
-        "titulo": "Rei Charles 3º fala em riscos da Inteligência Artificial em discurso de Natal",
-        "resumo": "O rei Charles 3º disse que a inteligência artificial tem potencial para trazer grandes benefícios, mas também causar danos à sociedade....",
-        "link": "https://www.osul.com.br/rei-charles-3o-fala-em-riscos-da-inteligencia-artificial-em-discurso-de-natal/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/12/rei.png",
-        "fonte": "O Sul",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "3b843290d79327a3669a0367a9ba05cb",
-        "titulo": "Papa Leão XIV alerta sobre os riscos da inteligência artificial em missa de Natal",
-        "resumo": "Pontífice defende que o progresso tecnológico deve preservar a dignidade humana e aborda os desafios da inteligência artificial.",
-        "link": "https://www.mundoconectado.com.br/inteligencia-artificial/papa-leao-xiv-inteligencia-artificial-missa-natal/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/papa-leao-xiv-missa-natal-2026-vatican-media-640x360.jpeg",
-        "fonte": "Mundo Conectado",
-        "data": "2026-12-25"
       }
     ],
     "filmes": [
       {
-        "id": "5103f4eaad18639c5a2297c63e322e30",
-        "titulo": "Globo mostra Carminha em busca de redenção em trailer de Avenida Brasil 2",
-        "resumo": "Globo mostra Carminha em busca de redenção em trailer de 'Avenida Brasil 2'",
-        "link": "https://noticiasdatv.uol.com.br/noticia/novelas/globo-mostra-carminha-em-busca-de-redencao-em-trailer-de-avenida-brasil-2-161379",
-        "imagem": "https://imguol.com/c/home/09/2026/12/25/carminha-1798247412543_v2_300x225.png",
-        "fonte": "Uol",
+        "id": "f64f96d256317cc1ce617ab29a5a38a4",
+        "titulo": "‘Nova Carminha’, Tufão, Nina e mais: primeiro trailer de Avenida Brasil 2 é divulgado",
+        "resumo": "Trama acontece 14 anos depois dos acontecimentos da versão original; estreia está marcada para 25 de janeiro de 2027",
+        "link": "https://www.hojeemdia.com.br/entretenimento/nova-carminha-tuf-o-nina-e-mais-primeiro-trailer-de-avenida-brasil-2-e-divulgado-1.1145829",
+        "imagem": "https://www.hojeemdia.com.br/image/policy:1.1145831.1798289261:1798289261/image.jpg?f=2x1&w=1000&",
+        "fonte": "Hoje Em Dia",
         "data": "2026-12-26"
       },
       {
-        "id": "52e804e839419d1dda326ff677404b8a",
-        "titulo": "'Avenida Brasil 2' mostra Carminha regenerada em primeiro trailer, veja",
-        "resumo": "A suposta regeneração de Carminha (Adriana Esteves) divide a família de Tufão (Murilo Benício) no primeiro trailer de \"Avenida Brasil 2\", divulgado pela Globo nesta sexta-feira (25), durante o intervalo de \"Quem Ama…",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/2026/12/avenida-brasil-2-mostra-carminha-regenerada-em-primeiro-trailer-veja.shtml",
-        "imagem": "https://f.i.uol.com.br/fotografia/2026/11/23/17954617546b04927a65eb6_1795461754_3x2_md.jpg",
-        "fonte": "Folha",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "6db7a3da1b9db7f94ab00c34ac436118",
-        "titulo": "Avenida Brasil 2 ganha primeiro trailer com Carminha e resto do elenco",
-        "resumo": "Avenida Brasil 2 ganha primeiro trailer com Carminha e resto do elenco",
-        "link": "https://www.omelete.com.br/series-tv/avenida-brasil-2-ganha-primeiro-trailer-com-carminha-e-resto-do-elenco",
-        "imagem": "https://cdn.ome.lt/nnBAgkH1PB5sE2MIwqDxSbCLl20=/970x0/smart/filters:format(webp)/extras/conteudos/nina-carminha-avenida-brasil-2-p.webp",
-        "fonte": "Omelete",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "79a5b58723b4118b391a5f2a60059c78",
-        "titulo": "Quase 15 milhões de visualizações na Netflix: o filme de 1 hora e 40 minutos perfeito para o Natal e uma tarde no sofá com pipoca",
-        "resumo": "O catálogo da Netflix está repleto de filmes de Natal e, embora haja clássicos como \"The ...",
-        "link": "https://www.terra.com.br/diversao/entre-telas/filmes/quase-15-milhoes-de-visualizacoes-na-netflix-o-filme-de-1-hora-e-40-minutos-perfeito-para-o-natal-e-uma-tarde-no-sofa-com-pipoca,34b95924cfd9246d2971d04386012fecw4ibhwqm.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/25/1024368447-fd3d33a1b6c0e056-1400x823-1.jpg",
+        "id": "9b035a472f2c404a7500568498bf92ce",
+        "titulo": "Jared Leto comprou antiga base militar da Guerra Fria por US$ 5 milhões; mansão de luxo com cofres secretos e salas de cinema foi vendida por US$ 12 milhões",
+        "resumo": "Jared Leto não escolheu qualquer endereço para chamar de seu em Los Angeles ! O ator, vencedor ...",
+        "link": "https://www.terra.com.br/diversao/gente/jared-leto-comprou-antiga-base-militar-da-guerra-fria-por-us-5-milhoes-mansao-de-luxo-com-cofres-secretos-e-salas-de-cinema-foi-vendida-por-us-12-milhoes,faae77874a8d6309b056dc9c78e9537dxs31tp4u.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/26/1094454839-1234b45eff28b88a-1400x823-1.png",
         "fonte": "Terra",
-        "data": "2026-12-25"
+        "data": "2026-12-26"
       },
       {
-        "id": "5017b8e04cf135420616c82eaefc2feb",
-        "titulo": "Clint Eastwood era apaixonado por carros, tinha coleção rara e levou Ford às telas do cinema",
-        "resumo": "Morreu na última terça-feira, aos 96 anos, o ator e cineasta americano Clint Eastwood. Famoso por ter atuado em filmes como...",
-        "link": "https://www.osul.com.br/clint-eastwood-era-apaixonado-por-carros-tinha-colecao-rara-e-levou-ford-as-telas-do-cinema/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/12/jclintssskf.jpg",
-        "fonte": "O Sul",
-        "data": "2026-12-25"
+        "id": "ee56e554dda05592516457b50c04c6b1",
+        "titulo": "Do cinema brasileiro a Hollywood: os filmes que marcaram 2026",
+        "resumo": "Literatura, agigantadas sagas, dramas familiares e cinebiografias: confira o que resplandeceu nas telas, em 2026",
+        "link": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7558359-do-cinema-brasileiro-a-hollywood-os-filmes-que-marcaram-2026.html",
+        "imagem": "https://midias.correiobraziliense.com.br/_midias/png/2026/12/25/capa-do-debate--9--68502428.png",
+        "fonte": "Correio Braziliense",
+        "data": "2026-12-26"
       },
       {
-        "id": "78ce47767061b631fa2113d45a9f92d2",
-        "titulo": "Vingadores: Doutor Destino | Irmãos Russo revelam motivo da ausência de Andrew Garfield no filme",
-        "resumo": "Vingadores: Doutor Destino | Irmãos Russo revelam motivo da ausência de Andrew Garfield no filme",
-        "link": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-irmaos-russo-ausencia-andrew-garfield-filme",
-        "imagem": "https://cdn.ome.lt/xJb4D6wrFD-_U4OmMZVhrngTuG0=/970x0/smart/filters:format(webp)/extras/conteudos/andrew-garfield-revela-condicao.webp",
-        "fonte": "Omelete",
-        "data": "2026-12-25"
+        "id": "ea02f12233b2bea840f1706e31195204",
+        "titulo": "Marcos Veras e Carol Castro vão estrelar filme de Natal da Globo",
+        "resumo": "Carol Castro e Marcos Veras vão estrelar um novo longa dos Estúdios Globo. Eles interpretarão um casal que decide viajar com o filho para Gramado, no Rio Grande do Sul, na tentativa de proporcionar a ele um Natal…",
+        "link": "https://oglobo.globo.com/play/noticia/2026/12/26/marcos-veras-e-carol-castro-vao-estrelar-filme-de-natal-da-globo.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/KjIt58r2sz9YxTII2eQOgbbK6LI=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/4/l/CU6xWzScyVTKeKJ5JfJg/whatsapp-image-2026-12-23-at-12.32.27.jpeg",
+        "fonte": "O Globo",
+        "data": "2026-12-26"
       },
       {
-        "id": "562811b8b88620872cf7bf7d472be1cf",
-        "titulo": "Star Wars: Filmes e séries que George Lucas gostaria de ter feito na era Disney",
-        "resumo": "Criador da galáxia muito, muito distante estabeleceu 4 pontos de partidas que renderiam ótimos spin-offs para a saga O post Star Wars: Filmes e séries que George Lucas gostaria de ter feito na era Disney apareceu…",
-        "link": "https://ovicio.com.br/star-wars-filmes-e-series-que-george-lucas-gostaria-de-ter-feito-na-era-disney/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/01/20260116-alden-ehrenreich-e-han-solo-em-filme-da-lucasfilm.webp",
-        "fonte": "O Vício",
-        "data": "2026-12-25"
+        "id": "49590b0b0e06c00e00a29f5786aea73f",
+        "titulo": "Filme de Nelson Pereira dos Santos, 'O Amuleto de Ogum' vai virar série",
+        "resumo": "“O Amuleto de Ogum”, filme de 1974 de Nelson Pereira dos Santos, vai virar uma série de cinco episódios. Marton Olympio, Rafael Leal e Ana Pacheco reescrevem a história com colaboração do Igor Barradas. Ney…",
+        "link": "https://oglobo.globo.com/play/series/noticia/2026/12/26/filme-de-nelson-pereira-dos-santos-o-amuleto-de-ogum-vai-virar-serie.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/2Qpaen1WiKH0PaECE5xoV98SeyI=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/D/O/fONwciTqeW5ETyGtJB7A/ogum1.png",
+        "fonte": "O Globo",
+        "data": "2026-12-26"
+      },
+      {
+        "id": "5804cb4680b269ef9092fe33996ffc64",
+        "titulo": "15 filmes que dominaram os cinemas em 2026 e você já pode assistir de casa",
+        "resumo": "Alguns dos melhores filmes de 2026 já podem ser conferidos de casa, em streamings como Amazon Prime Video, HBO Max e Disney+. O ano foi marcado por grandes lançamentos, dos mais diversos gêneros, como o épico A…",
+        "link": "https://www.techtudo.com.br/noticias/2026/12/15-filmes-que-dominaram-os-cinemas-em-2026-e-voce-ja-pode-assistir-de-casa-streaming.ghtml",
+        "imagem": "https://s2-techtudo.glbimg.com/lq38hcyzuFxqZYOqrqyXXpRDZf8=/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/H/n/cRGAKiQQ24OjnAwWFtVQ/captura-de-tela-2026-07-21-154259.png",
+        "fonte": "Techtudo",
+        "data": "2026-12-26"
+      },
+      {
+        "id": "7435cf91263f796debfc73172e1d03bb",
+        "titulo": "Primeiro trailer de 'Avenida Brasil' mostra reaproximação de Carminha com a família e novo vilão",
+        "resumo": "Com estreia prevista para janeiro, Avenida Brasil ganhou o primeiro trailer na noite desta ...",
+        "link": "https://www.terra.com.br/diversao/tv/novelas/primeiro-trailer-de-avenida-brasil-mostra-reaproximacao-de-carminha-com-a-familia-e-novo-vilao,4336eed022b8bce277a606df576d2d52m1t6q2ne.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/26/design-sem-nome-2026-12-25t231338-638-1iyna6ekwkx29.png",
+        "fonte": "Terra",
+        "data": "2026-12-26"
       }
     ],
     "series": [
       {
-        "id": "bc05576ae48f4abeb61fbef89843f359",
-        "titulo": "Vida de Johnny Depp será tema de série documental da Netflix: “Nada foi proibido”",
-        "resumo": "A Netflix vai lançar em 2027 uma série documental em quatro episódios sobre a vida e a carreira de Johnny Depp, de 63 anos. A informação foi revelada pelo",
-        "link": "https://www.nsctotal.com.br/entretenimento/johnny-depp-serie-documental-netflix-2027",
-        "imagem": "https://img.nsctotal.com.br/wp-content/uploads/2026/12/Documentario-estreia-em-2027-segundo-site-americano-Foto_-Divulgacao_Harald-Krichel.png",
-        "fonte": "Nsc Total",
+        "id": "435fae3524b7d287df18983885f86e8c",
+        "titulo": "\"Delegado\", \"Tip Toe\", \"Widow's Bay\" e mais: confira as melhores séries de 2026 e onde assistir",
+        "resumo": "O ano trouxe estreias de peso e o retorno de séries aclamadas",
+        "link": "https://www.folhape.com.br/cultura/melhores-series-de-2026-confira-a-lista-e-onde-assistir/531647/",
+        "imagem": "https://cdn.folhape.com.br/img/c/800/600/dn_arquivo/2026/12/design-sem-nome-2026-12-26t061728464.jpg",
+        "fonte": "Folha De Pernambuco",
         "data": "2026-12-26"
       },
       {
-        "id": "aa3bf95169f13887e0c98fdb392a5a85",
-        "titulo": "5ª temporada de Bridgerton estreia em maio de 2027 na Netflix",
-        "resumo": "Com Hannah Dodd e Masali Baduza, os oito episódios chegam à plataforma em 13 de maio de 2027, com Francesca como protagonista.",
-        "link": "https://www.opovo.com.br/vidaearte/2026/12/25/5-temporada-de-bridgerton-estreia-em-maio-de-2027-na-netflix.html",
-        "imagem": "https://www.opovo.com.br/_midias/jpg/2026/12/25/materias__27_-43410005.jpg",
-        "fonte": "O Povo",
-        "data": "2026-12-25"
+        "id": "d46a8dbd089e7565ae659062e7db4a82",
+        "titulo": "Série de Harry Potter da HBO estreia com dois episódios no HBO Max",
+        "resumo": "A série de Harry Potter da HBO estreou em 25 de dezembro de 2026 no HBO Max, com dois dos oito episódios da primeira temporada. A estreia aconteceu em meio a críticas majoritariamente positivas e a protestos de parte…",
+        "link": "https://www.mixvale.com.br/2026/12/26/serie-de-harry-potter-da-hbo-estreia-com-dois-episodios-no-hbo-max/",
+        "imagem": "https://www.mixvale.com.br/wp-content/uploads/2026/05/Harry-Potter-Serie-da-HBO.jpg",
+        "fonte": "Mix Vale",
+        "data": "2026-12-26"
       },
       {
-        "id": "0aef0c450eca75793561ded4f6b27e5e",
-        "titulo": "10 melhores séries de super-heróis de todos os tempos",
-        "resumo": "As adaptações de HQs geralmente ganham notoriedade nos cinemas, mas são as que chegam à tela da TV e das plataformas de streaming que te acompanham nos bons e maus momentos — com lições de vida, maturidade e…",
-        "link": "https://canaltech.com.br/entretenimento/melhores-series-de-super-herois-todos-os-tempos/",
-        "imagem": "https://tl.ctcdn.com.br/4XbwTkFkQYx765i8JQRWi-K17eE=/1200x675/smart/filters:format(webp):quality(85)/b7bc871c-e41d-45bb-a134-18b3044fd4fa.jpg",
-        "fonte": "Canaltech",
-        "data": "2026-12-25"
+        "id": "20e1e91cffa96e29bbf35776e19a3ded",
+        "titulo": "Minissérie da Netflix com 87% de aprovação para o seu sábado (26/12)",
+        "resumo": "Sábado é uma boa oportunidade para desacelerar e mergulhar em uma história capaz de prender a atenção do primeiro ao último episódio. Para quem procura uma produção de suspense que não exija semanas de…",
+        "link": "https://atarde.com.br/cineinsite/minisserie-da-netflix-com-87-de-aprovacao-para-o-seu-sabado-2612-1413348",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1400000/5-series-curtas-da-netflix-para-assistir-no-fim-de0140146900202609091304.jpg?xid=7527093",
+        "fonte": "A Tarde",
+        "data": "2026-12-26"
       },
       {
-        "id": "b7bc3f36d9328d73c6234d5203c0b0b5",
-        "titulo": "'Harry Potter: A Pedra Filosofal': série fiel ao livro estreia com acertos",
-        "resumo": "Diretora Francesca Gardiner destaca boas cenas que ficaram fora dos filmes, mas repete vários elementos da versão cinematográfica da saga do bruxinho",
-        "link": "https://www.em.com.br/cultura/2026/12/7559700-harry-potter-a-pedra-filosofal-serie-fiel-ao-livro-estreia-com-acertos.html",
-        "imagem": "https://midias.em.com.br/_midias/jpg/2026/12/25/1600x900/1_harrypotterdiretora-68502454.jpeg",
-        "fonte": "Jornal Estado De Minas",
-        "data": "2026-12-25"
+        "id": "db3b08a0b94ace7334237fab5306eb19",
+        "titulo": "Ana Paula Arósio, longe das novelas desde 2008, grava depoimento para série sobre Benedito Ruy Barbosa",
+        "resumo": "Ana Paula Arósio gravou um depoimento para uma série documental sobre Benedito Ruy Barbosa, autor de “Terra Nostra” e “Pantanal”, que morreu em julho, aos 95 anos. A atriz, que não faz novelas desde 2008, aparece no…",
+        "link": "https://www.tupi.fm/entretenimento/ana-paula-arosio-longe-das-novelas-desde-2008-grava-depoimento-para-serie-sobre-benedito-ruy-barbosa/",
+        "imagem": "https://www.tupi.fm/wp-content/uploads/2026/12/ana-paula-arosio-longe-das-novelas-desde-2008-grava-depoimento-para-serie-sobre.jpg",
+        "fonte": "Super Rádio Tupi",
+        "data": "2026-12-26"
       },
       {
-        "id": "52eb7cb9f6e991409372173b1d81bff3",
-        "titulo": "Único ator da saga 'Harry Potter' a estar na série aposta em 'novas nuances'",
-        "resumo": "Único ator da saga 'Harry Potter' a estar na série aposta em 'novas nuances'",
-        "link": "https://www.uol.com.br/splash/noticias/2026/12/25/unico-ator-dos-filmes-de-harry-potter-volta-a-viver-professor-em-serie.ghtm",
-        "imagem": "https://imguol.com/c/entretenimento/19/2026/12/25/o-ator-warwick-davis-em-evento-de-divulgacao-de-harry-potter-e-a-pedra-filosofal-nova-serie-da-hbo-1798233334516_v2_300x300.jpg",
-        "fonte": "Uol",
-        "data": "2026-12-25"
+        "id": "622556c04b5d730b93bc68f4c5c00ad5",
+        "titulo": "Harry Potter: quando o terceiro episódio da série será lançado?",
+        "resumo": "A nova adaptação de Harry Potter chegou às telas do serviço de streaming da HBO Max nesta sexta-feira (25). A série baseada nos livros de J.K Rowling estreou com dois episódios, e terá o seu terceiro capítulo lançado…",
+        "link": "https://tribunadonorte.com.br/viver/harry-potter-quando-o-terceiro-episodio-da-serie-sera-lancado/",
+        "imagem": "https://storage.tribunadonorte.com.br/2026/12/IMG-20261225-WA0008.jpg",
+        "fonte": "Tribuna Do Norte",
+        "data": "2026-12-26"
       },
       {
-        "id": "4cbfccc3c66aea9fb28c3db345380ca0",
-        "titulo": "De ‘Friends’ a ‘Grey’s Anatomy’: 10 episódios especiais de Natal para rever nas séries",
-        "resumo": "De comédias a dramas familiares, confira capítulos que entraram para a memória dos fãs e combinam com a época",
-        "link": "https://ofuxico.com.br/arte-e-cultura/cinema-e-serie/de-friends-a-greys-anatomy-10-episodios-especiais-de-natal-para-rever-nas-series/",
-        "imagem": "https://ofuxico.com.br/wp-content/uploads/2026/12/friends-divulgacao.jpg?resize=1200,675",
-        "fonte": "Ofuxico",
-        "data": "2026-12-25"
+        "id": "08f1659a11cbf8c7b5145102ebd187be",
+        "titulo": "Melhor série policial do século passou 185 dias no TOP 10 da Netflix",
+        "resumo": "Nem sempre é preciso apostar em um lançamento para encontrar uma boa série. Com a chegada do fim de ano e mais oportunidades para aproveitar o tempo livre, produções que já fizeram história na televisão podem ser a…",
+        "link": "https://atarde.com.br/cineinsite/melhor-serie-policial-do-seculo-passou-185-dias-no-top-10-da-netflix-1413833",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/melhor-serie-policial-do-seculo-passou-185-dias-no0141383300202612251252.jpg?xid=7533923",
+        "fonte": "A Tarde",
+        "data": "2026-12-26"
       },
       {
-        "id": "f56a6deb96237ef0adac42f2ced4dd82",
-        "titulo": "Onde assistir à novela de IA de Rodrigo Faro sobre câncer da esposa, Vera Viel",
-        "resumo": "5. 'Um Milagre Chamado Vera': novela de Rodrigo Faro tem 9 episódios no Instagram O post Onde assistir à novela de IA de Rodrigo Faro sobre câncer da esposa, Vera Viel apareceu primeiro em Jornal DCI.",
-        "link": "https://www.dci.com.br/dci-mais/cinema-e-tv/onde-assistir-a-novela-de-ia-de-rodrigo-faro-sobre-cancer-da-esposa-vera-viel/",
-        "imagem": "https://www.dci.com.br/wp-content/uploads/2026/12/rodrigo-faro-novela.jpg",
-        "fonte": "Dci",
-        "data": "2026-12-25"
+        "id": "96667223b91c1a4781f79ccfaca20acf",
+        "titulo": "Minissérie da Netflix com 98 milhões de views ideal para o fim de ano",
+        "resumo": "Com a chegada do fim de ano e a proximidade dos dias de descanso, encontrar uma boa produção para assistir pode ser uma ótima maneira de aproveitar o tempo livre. Para quem pretende fugir do tédio e prefere histórias…",
+        "link": "https://atarde.com.br/cineinsite/minisserie-da-netflix-com-98-milhoes-de-views-ideal-para-o-fim-de-ano-1413828",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/minisserie-da-netflix-com-98-milhoes-de-views-idea0141382800202612251226.jpg?xid=7533888",
+        "fonte": "A Tarde",
+        "data": "2026-12-26"
       }
     ],
     "shows": [
