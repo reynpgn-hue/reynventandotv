@@ -48,6 +48,22 @@
     "tema": "tema-c"
   },
   {
+    "id": "2009510",
+    "titulo": "O retorno de Link à Floresta Kokiri é ainda mais assombroso no remake de Ocarina of Time",
+    "resumo": "Mais do que outros títulos da série, The Legend of Zelda: Ocarina of Time é um jogo definido por seus momentos, e essa qualidade se destaca no remake para o Switch 2. Os novos visuais exuberantes permitiram que a Nintendo...",
+    "tituloOriginal": "Link’s Return To Kokiri Forest Is Even More Haunting In The Ocarina Of Time Remake",
+    "traduzido": true,
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
+    "data": "2026-12-25",
+    "link": "https://www.gamespot.com/articles/links-return-to-kokiri-forest-is-even-more-haunting-in-the-ocarina-of-time-remake/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/The-Legend-of-Zelda.jpg?w=300",
+    "destaque": false,
+    "sigla": "LR",
+    "tema": "tema-f"
+  },
+  {
     "id": "2000952",
     "titulo": "Um WoW: Forever Snowstorm me lembrou o que torna o MMO da Blizzard especial",
     "resumo": "Esta história faz parte da celebração do Best Of 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nJá me aventurei pelas terras dos anões de Dun Morogh em World of Warcraft dezenas de vezes.",
@@ -61,7 +77,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/WoW-Forever-Best-Of-2026.jpg?w=300",
     "destaque": false,
     "sigla": "WF",
-    "tema": "tema-f"
+    "tema": "tema-a"
   },
   {
     "id": "2004665",
@@ -77,7 +93,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/GameSpot-Personal-Faves-2026.jpg?w=300",
     "destaque": false,
     "sigla": "OF",
-    "tema": "tema-b"
+    "tema": "tema-c"
   },
   {
     "id": "79c39d3d-db33-4086-9762-744c3e2b5309",
@@ -125,22 +141,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Best-Pets-2026.jpg?w=300",
     "destaque": false,
     "sigla": "TB",
-    "tema": "tema-c"
-  },
-  {
-    "id": "2004598",
-    "titulo": "\"Mixtape\" é um lembrete de que você nunca para de crescer de verdade",
-    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nCrescer em uma cidadezinha no meio do nada traz um tipo especial de tristeza.",
-    "tituloOriginal": "Mixtape Is A Reminder That You Never Really Stop Growing Up",
-    "traduzido": true,
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-24",
-    "link": "https://www.gamespot.com/articles/mixtape-is-a-reminder-that-you-never-really-stop-growing-up/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Mixtape-2.jpg?w=300",
-    "destaque": false,
-    "sigla": "MR",
     "tema": "tema-d"
   },
   {
@@ -157,6 +157,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
     "destaque": false,
     "sigla": "EG",
-    "tema": "tema-a"
+    "tema": "tema-b"
   }
 ]
