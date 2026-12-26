@@ -1,7 +1,61 @@
 {
-  "atualizadoEm": "2026-12-26T06:38:58.182Z",
+  "atualizadoEm": "2026-12-26T13:43:42.989Z",
   "categorias": {
     "tecnologia": [
+      {
+        "id": "cd91cdc0698574227475179e099694d4",
+        "titulo": "Inteligência artificial vira aliada na defesa dos laranjais de MS",
+        "resumo": "A doença que já compromete quase metade das laranjeiras do cinturão citrícola brasileiro ganhou um novo adversário: a inteligência artificial. Em meio à expansão dos pomares em Mato Grosso do Sul, pesquisadores…",
+        "link": "https://www.campograndenews.com.br/lado-rural/inteligencia-artificial-vira-aliada-na-defesa-dos-laranjais-de-ms",
+        "imagem": "https://cdn6.campograndenews.com.br/uploads/noticias/2026/12/25/6b2f0728ae184.png",
+        "fonte": "Campo Grande News",
+        "data": "2026-12-26"
+      },
+      {
+        "id": "a4ae8b79faec961a1cdfc0885e589d60",
+        "titulo": "Argentina lança na Patagônia polo mundial de inteligência artificial",
+        "resumo": "Plano de Milei terá US$ 10 bilhões em centros de dados e apoio dos EUA",
+        "link": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/argentina-lanca-na-patagonia-polo-mundial-de-inteligencia-artificial/",
+        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/25204925/byfotos-01a0d617-32a6-732f-967d-94ebe1dcd603.jpg",
+        "fonte": "Jornal De Brasília",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "9c8294da8014c197c7ebdb1b2403f512",
+        "titulo": "Walmart retoma Apple Pay online e prevê lançamento completo até 2027",
+        "resumo": "A empresa também anunciou prazo para a implantação do serviço em lojas físicas e postos de combustível",
+        "link": "https://jornaldebrasilia.com.br/noticias/tecnologia-e-inovacao/walmart-retoma-apple-pay-online-e-preve-lancamento-completo-ate-2027/",
+        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/25193917/byfotos-01a21e20-8351-7359-89de-71072243ab0a-10.jpg",
+        "fonte": "Jornal De Brasília",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "361af9a376d9b8e1d2cd4080076198c9",
+        "titulo": "Como evitar um apocalipse da inteligência artificial",
+        "resumo": "Para minimizar o risco de catástrofe, precisamos superar um clássico problema de ação coletiva: é do interesse de todos desacelerar o ritmo do desenvolvimento da IA, mas qualquer empresa que freie seu modelo perderá…",
+        "link": "https://www.nexojornal.com.br/ensaio/2026/12/25/apocalipse-inteligencia-artificial-solucao-coletiva",
+        "imagem": "https://midia-cdn.nexojornal.com.br/wp-content/uploads/images/2026/12/55051702303_32950a836f_k-768x479.webp",
+        "fonte": "Nexo Jornal",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "6bb4263e33b3d6055e7b9e2db4df0042",
+        "titulo": "Inteligência artificial pode aprofundar desigualdades entre homens e mulheres na Índia, aponta estudo",
+        "resumo": "Formação profissional, proteção trabalhista e distribuição das responsabilidades domésticas são decisivas para que mulheres se beneficiem da transformação tecnológica",
+        "link": "https://www.brasil247.com/sul-global/inteligencia-artificial-pode-aprofundar-desigualdades-entre-homens-e-mulheres-na-india-aponta-estudo/",
+        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/Empowered-India_-Women-and-Innovation.png",
+        "fonte": "Brasil 247",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "6bdd0ad8112d2fa43bdbec6789404917",
+        "titulo": "Rei Charles 3º fala em riscos da Inteligência Artificial em discurso de Natal",
+        "resumo": "O rei Charles 3º disse que a inteligência artificial tem potencial para trazer grandes benefícios, mas também causar danos à sociedade....",
+        "link": "https://www.osul.com.br/rei-charles-3o-fala-em-riscos-da-inteligencia-artificial-em-discurso-de-natal/",
+        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/12/rei.png",
+        "fonte": "O Sul",
+        "data": "2026-12-25"
+      },
       {
         "id": "3b843290d79327a3669a0367a9ba05cb",
         "titulo": "Papa Leão XIV alerta sobre os riscos da inteligência artificial em missa de Natal",
@@ -10,193 +64,175 @@
         "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/papa-leao-xiv-missa-natal-2026-vatican-media-640x360.jpeg",
         "fonte": "Mundo Conectado",
         "data": "2026-12-25"
-      },
-      {
-        "id": "97f4c0e59bf524442bb7f1039cf57738",
-        "titulo": "Celular gamer aguenta quantas horas de jogatina? Testamos a bateria",
-        "resumo": "Celulares gamer têm o dever de equilibrar desempenho e autonomia, pois de pouco adianta ter potência para rodar títulos exigentes se a bateria não acompanha jogatinas prolongadas. O RedMagic 12 Pro tenta resolver…",
-        "link": "https://canaltech.com.br/smartphone/celular-gamer-aguenta-quantas-horas-de-jogatina-testamos-a-bateria/",
-        "imagem": "https://tl.ctcdn.com.br/OTthbe0UCyd1tLVjlcV39PPe_z8=/1200x675/smart/filters:format(webp):quality(85)/dfa59938-6cdb-4be1-926e-ce5fe4bf86df.jpg",
-        "fonte": "Canaltech",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "4aad9c68116e71b244596389fc85c77e",
-        "titulo": "Google admite que buscas com IA reduzem cliques em sites e apaga publicação",
-        "resumo": "Texto publicado no blog do Google Cloud reconhecia que menos pessoas visitam as fontes de respostas geradas por inteligência artificial. Empresa retirou a publicação e atribuiu o episódio a uma falha editorial.",
-        "link": "https://www.mundoconectado.com.br/google/google-admite-buscas-ia-reduzem-cliques-sites-apaga-publicacao/",
-        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/google-logo-oficial-busca-ia-640x350.png",
-        "fonte": "Mundo Conectado",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "ff80a9d25e218dfa08d536c14dfbaea9",
-        "titulo": "O que acontece com sua conta do Google quando você morre?",
-        "resumo": "Você já pensou no que vai acontecer com suas fotos, e-mails e arquivos do Google quando não estiver mais aqui? A empresa oferece uma ferramenta para organizar o destino dessas informações e escolher quem poderá…",
-        "link": "https://canaltech.com.br/internet-e-redes-sociais/o-que-acontece-com-sua-conta-do-google-quando-voce-morre/",
-        "imagem": "https://tl.ctcdn.com.br/fqdgoX92VK51SjzZ3O7nP4v93g4=/1200x675/smart/filters:format(webp):quality(85)/efa8bc89-927e-4bef-854a-b8e7003eec98.jpg",
-        "fonte": "Canaltech",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "70ccc1f6932232c2958923c875d79284",
-        "titulo": "Funcionários do Google escreveram que, por causa da IA, muito menos pessoas clicam nas fontes; empresa apagou a publicação e pediu desculpas pela gafe",
-        "resumo": "Em 15 de dezembro, o blog do Google Cloud publicou um guia sobre como preparar sites para as ...",
-        "link": "https://www.terra.com.br/byte/funcionarios-do-google-escreveram-que-por-causa-da-ia-muito-menos-pessoas-clicam-nas-fontes-empresa-apagou-a-publicacao-e-pediu-desculpas-pela-gafe,500ac18efa0cd1746905c0d9690c2a36o4gdbna6.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/25/2052186644-13662000.png",
-        "fonte": "Terra",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "b6c7d87516d0695a158f40e8e16f5642",
-        "titulo": "Confirmado pela Lei Nacional de Trânsito: carteira de habilitação de pessoas que usam o celular enquanto dirigem pode ser suspensa",
-        "resumo": "A suspensão não é automática: a multa por celular soma pontos, e a CNH só é suspensa quando o total ultrapassa o limite, conforme o histórico do motorista.",
-        "link": "https://tribunaonline.com.br/variedades/confirmado-pela-lei-nacional-de-transito-carteira-de-habilitacao-de-pessoas-que-usam-o-celular-enquanto-dirigem-pode-ser-suspensa/",
-        "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/confirmado-pela-lei-nacional-de-transito-carteira-de-ha.jpg",
-        "fonte": "Tribuna Online",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "dfb7400e81d4f9a1730446ee066510f9",
-        "titulo": "Em mensagem de Natal, papa Leão 14 alerta para perigos da inteligência artificial e guerras",
-        "resumo": "Papa discursou na varanda da Basílica de São Pedro, no Vaticano, para cerca de 25 mil pessoas",
-        "link": "https://veja.abril.com.br/mundo/em-mensagem-de-natal-papa-leao-14-alerta-para-perigos-da-inteligencia-artificial-e-guerras/",
-        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/12/GettyImages-2310735342.jpg",
-        "fonte": "Veja",
-        "data": "2026-12-25"
       }
     ],
     "filmes": [
       {
-        "id": "e7f3a31d31c7192ee4d1b97d2ce71e9a",
-        "titulo": "Cliff Booth: O que acontece com o personagem de Brad Pitt? Entenda o final do filme da Netflix",
-        "resumo": "Sequência de Era Uma Vez... Em Hollywood tem um final sangrento O post Cliff Booth: O que acontece com o personagem de Brad Pitt? Entenda o final do filme da Netflix apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/cliff-booth-o-que-acontece-com-o-personagem-de-brad-pitt-entenda-o-final-do-filme-da-netflix/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/10/20261024-cliff-booth-netflix-tarantino.jpg",
-        "fonte": "O Vício",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "320356a53e6c29e7af7bc4bbad35f4da",
-        "titulo": "Série clássica de ficção científica chega à Netflix com quatro filmes disponíveis",
-        "resumo": "",
-        "link": "https://br.ign.com/netflix/158764/serie-classica-de-ficcao-cientifica-chega-a-netflix-com-quatro-filmes-disponiveis",
-        "imagem": "https://sm.ign.com/ign_br/screenshot/default/blob_stg3.png",
-        "fonte": "Ign Brasile",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "3866afc0ecb117ab850f60adf8935654",
-        "titulo": "6 filmes de máfia para ver no streaming antes de 'Tigre de Papel'",
-        "resumo": "A chegada de Tigre de Papel (2026) aos cinemas brasileiros reacende o interesse por suspenses de ...",
-        "link": "https://www.terra.com.br/diversao/entre-telas/6-filmes-de-mafia-para-ver-no-streaming-antes-de-tigre-de-papel,cfeaf5580109f4e6d8132e94a4fdfc6fdcclsyxn.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/25/1273443860-tigre-de-papel-filme-com-adam-driver-e-miles-teller-tera-sessoes-antecipadas-no-brasil.jpg",
-        "fonte": "Terra",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "031ffd31df1228481131f96d478b2eec",
-        "titulo": "Para Denis Villeneuve, os livros de Duna são uma “obra-prima” por causa de seu herói imperfeito; por isso, os filmes devem surpreender e desafiar da mesma forma",
-        "resumo": "O diretor explicou por que, na sua opinião, a jornada de Paul é tão emocionante",
-        "link": "https://br.ign.com/duna-parte-3/158761/para-denis-villeneuve-os-livros-de-duna-sao-uma-obra-prima-por-causa-de-seu-heroi-imperfeito-por-iss",
-        "imagem": "https://sm.ign.com/ign_br/screenshot/default/blob_9uyb.png",
-        "fonte": "Ign Brasile",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "003c92724516fd5f3ff5df6561ea00a3",
-        "titulo": "Agenda cultural: último fim de semana do ano tem muita música, cinema e artesanato em Valadares",
-        "resumo": "GOVERNADOR VALADARES – Depois das celebrações de Natal, a programação cultural deste fim de semana em Governador Valadares continua com opções para quem quer aproveitar os dias de folga. Entre sexta-feira (25) e…",
-        "link": "https://drd.com.br/agenda-cultural-ultimo-fim-de-semana-do-ano-tem-muita-musica-cinema-e-artesanato-em-valadares/",
-        "imagem": "https://drd.com.br/wp-content/uploads/2026/12/image-2026-12-24T163630.888.png",
-        "fonte": "Diario Do Rio Doce",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "b46a3217a7b7c68de15beae5c86874ab",
-        "titulo": "5 filmes essenciais com Sandra Hüller para ver antes da estreia de 'Rose'",
-        "resumo": "A atriz alemã Sandra Hüller conquistou espaço definitivo entre as figuras mais expressivas do ...",
-        "link": "https://www.terra.com.br/diversao/entre-telas/5-filmes-essenciais-com-sandra-huller-para-ver-antes-da-estreia-de-rose,fcb500a72c830d88a1363c2d5c30d33akk4sdovi.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/25/1297688054-sandra-hller-devoradores-de-estrelas.jpg",
-        "fonte": "Terra",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "31492a290681206939b4ffb44d397f6a",
-        "titulo": "10 filmes clássicos de Natal que sumiram da TV",
-        "resumo": "",
-        "link": "https://natelinha.uol.com.br/televisao/2026/12/25/10-filmes-classicos-de-natal-que-sumiram-da-tv-251930.php",
-        "imagem": "https://imagem.natelinha.uol.com.br/original/filmes-natal-sumiram-tv_3163.jpeg",
+        "id": "5103f4eaad18639c5a2297c63e322e30",
+        "titulo": "Globo mostra Carminha em busca de redenção em trailer de Avenida Brasil 2",
+        "resumo": "Globo mostra Carminha em busca de redenção em trailer de 'Avenida Brasil 2'",
+        "link": "https://noticiasdatv.uol.com.br/noticia/novelas/globo-mostra-carminha-em-busca-de-redencao-em-trailer-de-avenida-brasil-2-161379",
+        "imagem": "https://imguol.com/c/home/09/2026/12/25/carminha-1798247412543_v2_300x225.png",
         "fonte": "Uol",
+        "data": "2026-12-26"
+      },
+      {
+        "id": "52e804e839419d1dda326ff677404b8a",
+        "titulo": "'Avenida Brasil 2' mostra Carminha regenerada em primeiro trailer, veja",
+        "resumo": "A suposta regeneração de Carminha (Adriana Esteves) divide a família de Tufão (Murilo Benício) no primeiro trailer de \"Avenida Brasil 2\", divulgado pela Globo nesta sexta-feira (25), durante o intervalo de \"Quem Ama…",
+        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://f5.folha.uol.com.br/televisao/2026/12/avenida-brasil-2-mostra-carminha-regenerada-em-primeiro-trailer-veja.shtml",
+        "imagem": "https://f.i.uol.com.br/fotografia/2026/11/23/17954617546b04927a65eb6_1795461754_3x2_md.jpg",
+        "fonte": "Folha",
+        "data": "2026-12-26"
+      },
+      {
+        "id": "6db7a3da1b9db7f94ab00c34ac436118",
+        "titulo": "Avenida Brasil 2 ganha primeiro trailer com Carminha e resto do elenco",
+        "resumo": "Avenida Brasil 2 ganha primeiro trailer com Carminha e resto do elenco",
+        "link": "https://www.omelete.com.br/series-tv/avenida-brasil-2-ganha-primeiro-trailer-com-carminha-e-resto-do-elenco",
+        "imagem": "https://cdn.ome.lt/nnBAgkH1PB5sE2MIwqDxSbCLl20=/970x0/smart/filters:format(webp)/extras/conteudos/nina-carminha-avenida-brasil-2-p.webp",
+        "fonte": "Omelete",
+        "data": "2026-12-26"
+      },
+      {
+        "id": "79a5b58723b4118b391a5f2a60059c78",
+        "titulo": "Quase 15 milhões de visualizações na Netflix: o filme de 1 hora e 40 minutos perfeito para o Natal e uma tarde no sofá com pipoca",
+        "resumo": "O catálogo da Netflix está repleto de filmes de Natal e, embora haja clássicos como \"The ...",
+        "link": "https://www.terra.com.br/diversao/entre-telas/filmes/quase-15-milhoes-de-visualizacoes-na-netflix-o-filme-de-1-hora-e-40-minutos-perfeito-para-o-natal-e-uma-tarde-no-sofa-com-pipoca,34b95924cfd9246d2971d04386012fecw4ibhwqm.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/25/1024368447-fd3d33a1b6c0e056-1400x823-1.jpg",
+        "fonte": "Terra",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "5017b8e04cf135420616c82eaefc2feb",
+        "titulo": "Clint Eastwood era apaixonado por carros, tinha coleção rara e levou Ford às telas do cinema",
+        "resumo": "Morreu na última terça-feira, aos 96 anos, o ator e cineasta americano Clint Eastwood. Famoso por ter atuado em filmes como...",
+        "link": "https://www.osul.com.br/clint-eastwood-era-apaixonado-por-carros-tinha-colecao-rara-e-levou-ford-as-telas-do-cinema/",
+        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/12/jclintssskf.jpg",
+        "fonte": "O Sul",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "78ce47767061b631fa2113d45a9f92d2",
+        "titulo": "Vingadores: Doutor Destino | Irmãos Russo revelam motivo da ausência de Andrew Garfield no filme",
+        "resumo": "Vingadores: Doutor Destino | Irmãos Russo revelam motivo da ausência de Andrew Garfield no filme",
+        "link": "https://www.omelete.com.br/filmes/vingadores-doutor-destino-irmaos-russo-ausencia-andrew-garfield-filme",
+        "imagem": "https://cdn.ome.lt/xJb4D6wrFD-_U4OmMZVhrngTuG0=/970x0/smart/filters:format(webp)/extras/conteudos/andrew-garfield-revela-condicao.webp",
+        "fonte": "Omelete",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "562811b8b88620872cf7bf7d472be1cf",
+        "titulo": "Star Wars: Filmes e séries que George Lucas gostaria de ter feito na era Disney",
+        "resumo": "Criador da galáxia muito, muito distante estabeleceu 4 pontos de partidas que renderiam ótimos spin-offs para a saga O post Star Wars: Filmes e séries que George Lucas gostaria de ter feito na era Disney apareceu…",
+        "link": "https://ovicio.com.br/star-wars-filmes-e-series-que-george-lucas-gostaria-de-ter-feito-na-era-disney/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/01/20260116-alden-ehrenreich-e-han-solo-em-filme-da-lucasfilm.webp",
+        "fonte": "O Vício",
         "data": "2026-12-25"
       }
     ],
     "series": [
       {
-        "id": "f3f135e9e1137cfc3dc6081fca1f8a3d",
-        "titulo": "Rodrigo Faro é alvo de críticas por publicar 'novela de IA' sobre sua esposa nas redes",
-        "resumo": "Rodrigo Faro e sua esposa Vera Viel se tornaram alvo de críticas nas redes sociais após o ...",
-        "link": "https://www.terra.com.br/diversao/gente/rodrigo-faro-e-alvo-de-criticas-por-publicar-novela-de-ia-sobre-sua-esposa-nas-redes,26c5f056bab9ca61ef32ca5dd26c4428zdy6ssxj.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/25/716733677-vera-viel-relembrou-inicio-do-namoro-com-rodrigo-faro.jpg",
-        "fonte": "Terra",
+        "id": "bc05576ae48f4abeb61fbef89843f359",
+        "titulo": "Vida de Johnny Depp será tema de série documental da Netflix: “Nada foi proibido”",
+        "resumo": "A Netflix vai lançar em 2027 uma série documental em quatro episódios sobre a vida e a carreira de Johnny Depp, de 63 anos. A informação foi revelada pelo",
+        "link": "https://www.nsctotal.com.br/entretenimento/johnny-depp-serie-documental-netflix-2027",
+        "imagem": "https://img.nsctotal.com.br/wp-content/uploads/2026/12/Documentario-estreia-em-2027-segundo-site-americano-Foto_-Divulgacao_Harald-Krichel.png",
+        "fonte": "Nsc Total",
+        "data": "2026-12-26"
+      },
+      {
+        "id": "aa3bf95169f13887e0c98fdb392a5a85",
+        "titulo": "5ª temporada de Bridgerton estreia em maio de 2027 na Netflix",
+        "resumo": "Com Hannah Dodd e Masali Baduza, os oito episódios chegam à plataforma em 13 de maio de 2027, com Francesca como protagonista.",
+        "link": "https://www.opovo.com.br/vidaearte/2026/12/25/5-temporada-de-bridgerton-estreia-em-maio-de-2027-na-netflix.html",
+        "imagem": "https://www.opovo.com.br/_midias/jpg/2026/12/25/materias__27_-43410005.jpg",
+        "fonte": "O Povo",
         "data": "2026-12-25"
       },
       {
-        "id": "92434b95bf9505d6302ffd442ee507b7",
-        "titulo": "Harry Potter | Como é a primeira aparição de Voldemort na série da HBO; entenda",
-        "resumo": "Harry Potter | Como é a primeira aparição de Voldemort na série da HBO; entenda",
-        "link": "https://www.omelete.com.br/series-tv/harry-potter-como-e-a-primeira-aparicao-de-voldemort-na-serie-da-hbo-entenda",
-        "imagem": "https://cdn.ome.lt/Xwqx-ClaEgno1BxfA48K5As6d5A=/970x0/smart/filters:format(webp)/extras/conteudos/voldemort-HP-hbo.jpg",
-        "fonte": "Omelete",
+        "id": "0aef0c450eca75793561ded4f6b27e5e",
+        "titulo": "10 melhores séries de super-heróis de todos os tempos",
+        "resumo": "As adaptações de HQs geralmente ganham notoriedade nos cinemas, mas são as que chegam à tela da TV e das plataformas de streaming que te acompanham nos bons e maus momentos — com lições de vida, maturidade e…",
+        "link": "https://canaltech.com.br/entretenimento/melhores-series-de-super-herois-todos-os-tempos/",
+        "imagem": "https://tl.ctcdn.com.br/4XbwTkFkQYx765i8JQRWi-K17eE=/1200x675/smart/filters:format(webp):quality(85)/b7bc871c-e41d-45bb-a134-18b3044fd4fa.jpg",
+        "fonte": "Canaltech",
         "data": "2026-12-25"
       },
       {
-        "id": "8df1d5a9eda8c567a8e0b826148ca785",
-        "titulo": "Rodrigo Faro transforma câncer vencido pela mulher em 'novela de IA'",
-        "resumo": "Série de vídeos publicados pelo apresentador, que retratou a luta da mulher, recebeu críticas dos internautas nas redes sociais",
-        "link": "https://odia.ig.com.br/diversao/2026/12/7334716-rodrigo-faro-transforma-cancer-vencido-pela-mulher-em-novela-de-ia.html",
-        "imagem": "https://odia.ig.com.br/_midias/jpg/2026/12/25/1200x750/1_whatsapp_image_2026_12_25_at_14_34_25-39890659.jpeg",
-        "fonte": "Odia Ig Br",
+        "id": "b7bc3f36d9328d73c6234d5203c0b0b5",
+        "titulo": "'Harry Potter: A Pedra Filosofal': série fiel ao livro estreia com acertos",
+        "resumo": "Diretora Francesca Gardiner destaca boas cenas que ficaram fora dos filmes, mas repete vários elementos da versão cinematográfica da saga do bruxinho",
+        "link": "https://www.em.com.br/cultura/2026/12/7559700-harry-potter-a-pedra-filosofal-serie-fiel-ao-livro-estreia-com-acertos.html",
+        "imagem": "https://midias.em.com.br/_midias/jpg/2026/12/25/1600x900/1_harrypotterdiretora-68502454.jpeg",
+        "fonte": "Jornal Estado De Minas",
         "data": "2026-12-25"
       },
       {
-        "id": "26e999624626f5c4741ed23d5e1efe45",
-        "titulo": "Este suspense tem 12 episódios, classificação de 96% no Rotten Tomatoes e está disponível na HBO Max",
-        "resumo": "Mas não resta muito tempo para assistir ao thriller",
-        "link": "https://br.ign.com/jamie-dornan/158757/este-suspense-tem-12-episodios-classificacao-de-96-no-rotten-tomatoes-e-esta-disponivel-na-hbo-max",
-        "imagem": "https://sm.ign.com/ign_br/screenshot/default/blob_5ssh.png",
-        "fonte": "Ign Brasile",
+        "id": "52eb7cb9f6e991409372173b1d81bff3",
+        "titulo": "Único ator da saga 'Harry Potter' a estar na série aposta em 'novas nuances'",
+        "resumo": "Único ator da saga 'Harry Potter' a estar na série aposta em 'novas nuances'",
+        "link": "https://www.uol.com.br/splash/noticias/2026/12/25/unico-ator-dos-filmes-de-harry-potter-volta-a-viver-professor-em-serie.ghtm",
+        "imagem": "https://imguol.com/c/entretenimento/19/2026/12/25/o-ator-warwick-davis-em-evento-de-divulgacao-de-harry-potter-e-a-pedra-filosofal-nova-serie-da-hbo-1798233334516_v2_300x300.jpg",
+        "fonte": "Uol",
         "data": "2026-12-25"
       },
       {
-        "id": "a03cb348d9b4676262f6abcc8558b798",
-        "titulo": "Harry Potter estreia nova série em meio a polêmicas em torno de J.K. Rowling; entenda",
-        "resumo": "Os dois primeiros episódios já estão disponíveis desde as 5h (horário de Brasília), na plataforma HBO Max",
-        "link": "https://www.folhape.com.br/cultura/harry-potter-estreia-nova-serie-em-meio-a-polemicas-em-torno-de-jk/531593/",
-        "imagem": "https://cdn.folhape.com.br/img/c/800/600/dn_arquivo/2026/12/bebe3-1.jpg",
-        "fonte": "Folha De Pernambuco",
+        "id": "4cbfccc3c66aea9fb28c3db345380ca0",
+        "titulo": "De ‘Friends’ a ‘Grey’s Anatomy’: 10 episódios especiais de Natal para rever nas séries",
+        "resumo": "De comédias a dramas familiares, confira capítulos que entraram para a memória dos fãs e combinam com a época",
+        "link": "https://ofuxico.com.br/arte-e-cultura/cinema-e-serie/de-friends-a-greys-anatomy-10-episodios-especiais-de-natal-para-rever-nas-series/",
+        "imagem": "https://ofuxico.com.br/wp-content/uploads/2026/12/friends-divulgacao.jpg?resize=1200,675",
+        "fonte": "Ofuxico",
         "data": "2026-12-25"
       },
       {
-        "id": "72b5cf20751eac4999d907edd276512c",
-        "titulo": "Série de Harry Potter mostrará mais das perspectivas de Hermione e Rony, diz roteirista",
-        "resumo": "Enquanto os livros e filmes de Harry Potter mostram principalmente a perspectiva do Menino Que Sobreviveu, a série promete fazer diferente. Sim, os oito episódios da primeira temporada devem dar mais espaço para…",
-        "link": "https://ovicio.com.br/serie-de-harry-potter-mostrara-mais-das-perspectivas-de-hermione-e-rony-diz-roteirista/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261225-trio-harrypotter.webp",
-        "fonte": "O Vício",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "0ed0136ba03dadb0f9759cc1e32a2071",
-        "titulo": "Harry Potter: nova série fiel aos livros estreia neste Natal",
-        "resumo": "Produção da HBO terá oito episódios e apresenta uma nova versão do bruxo, 25 anos após o lançamento do primeiro filme nos cinemas",
-        "link": "https://www.hojeemdia.com.br/entretenimento/harry-potter-nova-serie-fiel-aos-livros-estreia-neste-natal-1.1145819",
-        "imagem": "https://www.hojeemdia.com.br/image/policy:1.1145820.1798217683:1798217683/image.jpg?f=2x1&w=1000&",
-        "fonte": "Hoje Em Dia",
+        "id": "f56a6deb96237ef0adac42f2ced4dd82",
+        "titulo": "Onde assistir à novela de IA de Rodrigo Faro sobre câncer da esposa, Vera Viel",
+        "resumo": "5. 'Um Milagre Chamado Vera': novela de Rodrigo Faro tem 9 episódios no Instagram O post Onde assistir à novela de IA de Rodrigo Faro sobre câncer da esposa, Vera Viel apareceu primeiro em Jornal DCI.",
+        "link": "https://www.dci.com.br/dci-mais/cinema-e-tv/onde-assistir-a-novela-de-ia-de-rodrigo-faro-sobre-cancer-da-esposa-vera-viel/",
+        "imagem": "https://www.dci.com.br/wp-content/uploads/2026/12/rodrigo-faro-novela.jpg",
+        "fonte": "Dci",
         "data": "2026-12-25"
       }
     ],
     "shows": [
+      {
+        "id": "3d0affe45a1e4c0ffd133fa27381866d",
+        "titulo": "Shows de Ana Castela, Joelma e Calcinha Preta no Réveillon 2027 chegam a R$ 1,8 milhão",
+        "resumo": "Contratos públicos para festas de fim de ano incluem Ana Castela, Joelma, Calcinha Preta e outros nomes; levantamento aponta cerca de R$ 19 milhões em contratações já registradas. O post Shows de Ana Castela, Joelma…",
+        "link": "https://diariodopara.com.br/entretenimento/tdb/shows-de-ana-castela-joelma-e-calcinha-preta-no-reveillon-2027-chegam-a-r-18-milhao/",
+        "imagem": "https://uploads.diariodopara.com.br/imagens/2026/12/convertida_1320x768_Colagem_de_Artistas_em_Concerto.jpg",
+        "fonte": "Diário Do Pará",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "6b548f7c3e351614fb0e7002fbb07684",
+        "titulo": "Harry Potter terá show de drones no Réveillon 2027 em Copacabana, com 12 minutos de fogos e mais de 70 atrações musicais na cidade",
+        "resumo": "O céu de Copacabana receberá, na noite de 31 de dezembro, um espetáculo de drones inspirado no universo de Harry Potter. A iniciativa da HBO Max celebra a",
+        "link": "https://www.nsctotal.com.br/entretenimento/harry-potter-tera-show-de-drones-no-reveillon-2027-em-copacabana-com-12-minutos-de-fogos-e-mais-de-70-atracoes-musicais-na-cidade",
+        "imagem": "https://img.nsctotal.com.br/wp-content/uploads/2026/12/Harry-Potter-tera-show-de-drones-no-Reveillon.jpg",
+        "fonte": "Nsc Total",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "487f813938c3e75d37ab30bb29a6d4b8",
+        "titulo": "VÍDEO: Compositor de hits da Xuxa se diz surpreso com corte de músicas do show de despedida na Globoplay: \"Lamento muito\"",
+        "resumo": "O compositor Claudio Matta, coautor de sucessos de Xuxa Meneghel como \"Libera Geral\" e \"Planeta Xuxa\", disse ter sido pego de surpresa com a retirada das músicas da gravação do show \"Xuxa: O Último Voo da Nave\"…",
+        "link": "https://www.bahianoticias.com.br/holofote/noticia/86649-video-compositor-de-hits-da-xuxa-se-diz-surpreso-com-corte-de-musicas-do-show-de-despedida-na-globoplay-lamento-muito",
+        "imagem": "https://www.bahianoticias.com.br/fotos/holofote_noticias/86649/IMAGEM_NOTICIA_original.jpg",
+        "fonte": "Bahia Notícias",
+        "data": "2026-12-25"
+      },
+      {
+        "id": "8b98eaf33141321cc8243ba44f45773a",
+        "titulo": "Réveillon 2027: Região terá shows gratuitos de Projota, Tchê Guri e Rogério Magrão & Banda; confira a programação",
+        "resumo": "Atrações musicais diversificadas e shows de fogos devem marcar a chegada do ano-novo",
+        "link": "https://www.abcmais.com/regiao/reveillon-2027-regiao-tera-shows-gratuitos-de-projota-tche-guri-e-rogerio-magrao-confira-a-programacao/",
+        "imagem": "https://midia.gruposinos.com.br/_midias/jpg/2016/12/31/20160101_000838-2890067.jpg",
+        "fonte": "Abc+",
+        "data": "2026-12-25"
+      },
       {
         "id": "50b697b03aa5d92049cff600345dae25",
         "titulo": "Remo não aceita mudar estreia do Parazão, e show de Anitta cria impasse no Mangueirão",
@@ -222,42 +258,6 @@
         "link": "https://whiplash.net/materias/news_664/386197-megadeth.html",
         "imagem": "https://whiplash.net/imagens_promo_22/megadeth_tipping_point.jpg",
         "fonte": "Whiplash",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "59fe1c0bdb294cd80a9059129cbfd2b3",
-        "titulo": "Shows e festas para aproveitar depois da ceia",
-        "resumo": "Roteiro conta com 15 eventos comandados por nomes como Já Gamei, Samba Crioulo, Frazão, André Prando e o DJ carioca Lindão",
-        "link": "https://tribunaonline.com.br/entretenimento/agendacultural/shows-e-festas-natal/",
-        "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/NOVO-PADRAO-SITE-1200-x-745-px-3-6.jpg",
-        "fonte": "Tribuna Online",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "2dcf0579aca258ed88f00c3ef461f893",
-        "titulo": "Fim de ano em Macapá tem quatro dias de festa com shows de Ju Marques e DJ Gigio Boy",
-        "resumo": "Ju Marques e DJ Gigio Boy se apresentam no fim de ano de Macapá Reprodução A Prefeitura de Macapá anunciou, nesta quinta-feira (24), os artistas que compõem a programação de fim de ano da capital. O evento é…",
-        "link": "https://g1.globo.com/ap/amapa/noticia/2026/12/25/fim-de-ano-em-macapa-tem-quatro-dias-de-festa-com-shows-de-ju-marques-e-dj-gigio-boy.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/BUvcHbUbcGXPpbcXd3I6nsOJhig=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/f/1xBifFQ8mAQQ4uM6i08A/colagem-1798204102453.jpg",
-        "fonte": "G1 - O Portal",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "8d79919f57e16f4e8d4334eee4c6d299",
-        "titulo": "Shows de Mumuzinho, Rionegro e Solimões, auto de Natal e mais: veja o que fazer no Sul de Minas",
-        "resumo": "Shows de Mumuzinho, Rionegro e Solimões, auto de Natal: veja o que fazer no Sul de MG O fim de semana depois do Natal será de muita música, cultura e diversão no Sul de Minas. A programação reúne shows de artistas…",
-        "link": "https://g1.globo.com/mg/sul-de-minas/noticia/2026/12/25/agenda-cultural.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/zmbzXaOcmeBhbnL_YebM3xzUMjc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/l/f/8twMwbSIGNG5s2MLx5dg/agenda-cultural.jpg",
-        "fonte": "G1 - O Portal",
-        "data": "2026-12-25"
-      },
-      {
-        "id": "6cc33694806c24e79dd26708386878ab",
-        "titulo": "Elton John, Gilberto Gil e Jão: os shows emblemáticos de 2026",
-        "resumo": "RETROSPECTIVA GENTE: sertanejo, samba e rock marcaram o ano",
-        "link": "https://veja.abril.com.br/cultura/elton-john-gilberto-gil-e-jao-os-shows-emblematicos-de-2026/",
-        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/09/GettyImages-2294068451.jpg",
-        "fonte": "Veja",
         "data": "2026-12-25"
       }
     ]
