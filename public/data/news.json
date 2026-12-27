@@ -1,5 +1,21 @@
 [
   {
+    "id": "19414293-8554-4439-98ce-683898114b62",
+    "titulo": "As melhores ofertas de hoje: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3 e muito mais",
+    "resumo": "",
+    "tituloOriginal": "The Best Deals Today: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3, and More",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-26",
+    "link": "https://www.ign.com/articles/best-deals-for-december-26-2026",
+    "imagem": "https://assets-prd.ignimgs.com/2022/09/06/splatoon-3-1662492917051.jpg",
+    "destaque": true,
+    "sigla": "TB",
+    "tema": "tema-a"
+  },
+  {
     "id": "3278ffb8-62a6-4e3d-8d92-5fbd5182fb79",
     "titulo": "O que esperar da Nintendo em 2027",
     "resumo": "De Metroid Ravenous e um jogo de mundo aberto do Kirby a The Duskbloods e a possibilidade de um novo Mario Party, 2027 será mais um grande ano para a Nintendo.",
@@ -11,9 +27,9 @@
     "data": "2026-12-26",
     "link": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
     "imagem": "https://assets-prd.ignimgs.com/2026/12/18/whattoexpect-nintendo-2027-blogroll-1797581383831.jpg",
-    "destaque": true,
+    "destaque": false,
     "sigla": "WE",
-    "tema": "tema-a"
+    "tema": "tema-b"
   },
   {
     "id": "e1a17218-ca29-482d-b98e-2168d1b08f9b",
@@ -29,7 +45,23 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/12/21/lookback-lookforward-jason-blogroll-1797885477725.jpg",
     "destaque": false,
     "sigla": "TN",
-    "tema": "tema-b"
+    "tema": "tema-c"
+  },
+  {
+    "id": "2001130",
+    "titulo": "Minha aventura de jogo favorita do ano é uma que você nunca vai experimentar",
+    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nCada pessoa terá uma experiência diferente com o Big Walk. Apesar de se passar em cenários idênticos,",
+    "tituloOriginal": "My Favorite Gaming Adventure Of The Year Is One You’ll Never Experience",
+    "traduzido": true,
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
+    "data": "2026-12-26",
+    "link": "https://www.gamespot.com/articles/my-favorite-gaming-adventure-of-the-year-is-one-youll-never-experience/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Big-Walk_6d2d00.jpg?w=300",
+    "destaque": false,
+    "sigla": "FG",
+    "tema": "tema-f"
   },
   {
     "id": "2011966",
@@ -45,7 +77,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/LM_Chapter4_v2.jpg?w=300",
     "destaque": false,
     "sigla": "JG",
-    "tema": "tema-f"
+    "tema": "tema-a"
   },
   {
     "id": "2004006",
@@ -61,7 +93,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Best-Of.jpg?w=300",
     "destaque": false,
     "sigla": "TB",
-    "tema": "tema-a"
+    "tema": "tema-b"
   },
   {
     "id": "2001129",
@@ -77,22 +109,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Titanfall-2.jpg?w=300",
     "destaque": false,
     "sigla": "T2",
-    "tema": "tema-c"
-  },
-  {
-    "id": "1985624",
-    "titulo": "Love Eternal tem uma das melhores (e mais estranhas) combinações de gêneros de 2026",
-    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nDe todos os jogos memoráveis e emocionantes deste ano, sejam independentes ou AAA, nenhum se destacou",
-    "tituloOriginal": "Love Eternal Has One Of The Best (And Weirdest) Genre Mash Ups Of 2026",
-    "traduzido": true,
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-26",
-    "link": "https://www.gamespot.com/articles/love-eternal-has-one-of-the-best-and-weirdest-genre-mash-ups-of-2026/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Love-Etrernal.jpg?w=300",
-    "destaque": false,
-    "sigla": "LE",
     "tema": "tema-d"
   },
   {
@@ -109,7 +125,7 @@
     "imagem": "https://assets-prd.ignimgs.com/2025/06/12/vernond-1749723110888.jpg",
     "destaque": false,
     "sigla": "HH",
-    "tema": "tema-c"
+    "tema": "tema-d"
   },
   {
     "id": "029e566e-7096-47fb-a96f-c547a50a3ecb",
@@ -123,22 +139,6 @@
     "data": "2026-12-25",
     "link": "https://www.ign.com/articles/harry-potter-hbo-premiere-adds-a-non-canon-scene-director-explains-why",
     "imagem": "https://assets-prd.ignimgs.com/2026/12/01/dominic-mclaughlin-1796136078521.jpg",
-    "destaque": false,
-    "sigla": "HP",
-    "tema": "tema-d"
-  },
-  {
-    "id": "b8e66062-9127-4b49-8d9d-6e3ae80e21ea",
-    "titulo": "Resumo e análise dos episódios 1 e 2 de Harry Potter e a Pedra Filosofal",
-    "resumo": "Harry Potter e a Pedra Filosofal da HBO combina a fidelidade ao livro com novas cenas ousadas. Aqui está nossa crítica dos dois primeiros episódios, agora disponíveis na HBO Max.",
-    "tituloOriginal": "Harry Potter and the Philosopher’s Stone Episodes 1 & 2 Recap and Review",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-25",
-    "link": "https://www.ign.com/articles/harry-potter-hbo-series-recap-review-episodes-1-2",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/18/harrypotter-blogroll-02-1797614490201.jpg",
     "destaque": false,
     "sigla": "HP",
     "tema": "tema-e"
@@ -157,6 +157,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
     "destaque": false,
     "sigla": "EG",
-    "tema": "tema-b"
+    "tema": "tema-c"
   }
 ]
