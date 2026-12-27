@@ -1,5 +1,21 @@
 [
   {
+    "id": "2007941",
+    "titulo": "007 First Light reafirma que a IO Interactive é a melhor do setor em uma coisa muito específica",
+    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nNos últimos 60 anos, o James Bond das telas tem sido conhecido pelos martínis (batidos, não",
+    "tituloOriginal": "007 First Light Reaffirms IO Interactive Is The Best In The Business At One Very Particular Thing",
+    "traduzido": true,
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
+    "data": "2026-12-27",
+    "link": "https://www.gamespot.com/articles/007-first-light-reaffirms-io-interactive-is-the-best-in-the-business-at-one-very-particular-thing/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/007-First-Light.jpg?w=300",
+    "destaque": true,
+    "sigla": "0F",
+    "tema": "tema-f"
+  },
+  {
     "id": "19414293-8554-4439-98ce-683898114b62",
     "titulo": "As melhores ofertas de hoje: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3 e muito mais",
     "resumo": "",
@@ -11,7 +27,7 @@
     "data": "2026-12-26",
     "link": "https://www.ign.com/articles/best-deals-for-december-26-2026",
     "imagem": "https://assets-prd.ignimgs.com/2022/09/06/splatoon-3-1662492917051.jpg",
-    "destaque": true,
+    "destaque": false,
     "sigla": "TB",
     "tema": "tema-a"
   },
@@ -61,7 +77,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Big-Walk_6d2d00.jpg?w=300",
     "destaque": false,
     "sigla": "FG",
-    "tema": "tema-f"
+    "tema": "tema-a"
   },
   {
     "id": "2011966",
@@ -77,7 +93,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/LM_Chapter4_v2.jpg?w=300",
     "destaque": false,
     "sigla": "JG",
-    "tema": "tema-a"
+    "tema": "tema-b"
   },
   {
     "id": "2004006",
@@ -93,23 +109,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Best-Of.jpg?w=300",
     "destaque": false,
     "sigla": "TB",
-    "tema": "tema-b"
-  },
-  {
-    "id": "2001129",
-    "titulo": "O mod de realidade virtual de Titanfall 2 é o melhor jogo de realidade virtual que já joguei",
-    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nEstou deitado no chão da sala de estar do meu melhor amigo, sentindo cada segundo do meu",
-    "tituloOriginal": "Titanfall 2’s VR Mod Is The Best VR Game I’ve Ever Played",
-    "traduzido": true,
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-26",
-    "link": "https://www.gamespot.com/articles/titanfall-2s-vr-mod-is-the-best-vr-game-ive-ever-played/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Titanfall-2.jpg?w=300",
-    "destaque": false,
-    "sigla": "T2",
-    "tema": "tema-d"
+    "tema": "tema-c"
   },
   {
     "id": "7940e599-7f1f-4a1f-bb64-830f554cd221",
@@ -157,6 +157,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
     "destaque": false,
     "sigla": "EG",
-    "tema": "tema-c"
+    "tema": "tema-d"
   }
 ]
