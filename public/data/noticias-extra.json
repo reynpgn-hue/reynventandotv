@@ -1,7 +1,61 @@
 {
-  "atualizadoEm": "2026-12-27T13:58:08.514Z",
+  "atualizadoEm": "2026-12-27T22:39:24.028Z",
   "categorias": {
     "tecnologia": [
+      {
+        "id": "431702cb058b76ed58f6f274f08d0f8e",
+        "titulo": "Brasileiro cria linguagem que revoluciona o uso da inteligência artificial na matemática",
+        "resumo": "Desenvolvido por Leonardo de Moura, o Lean foi usado para verificar soluções propostas pela inteligência artificial para três dos sete Problemas do Milênio",
+        "link": "https://www.brasil247.com/tecnologia-e-ia/brasileiro-cria-linguagem-que-revoluciona-o-uso-da-inteligencia-artificial-na-matematica/",
+        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/Novo-Projeto-2026-12-27T072244.492.jpg",
+        "fonte": "Brasil 247",
+        "data": "2026-12-27"
+      },
+      {
+        "id": "5d02d76a36a8fb99a75e1af6e9a1c4ad",
+        "titulo": "O que os brasileiros mais pediram para a IA do Google em 2026? Veja os cinco prompts mais usados",
+        "resumo": "Inteligência Artificial tomou conta da internet e criou \"trends\" que até famosos não deixaram de participar",
+        "link": "https://www.cnnbrasil.com.br/pop/o-que-os-brasileiros-mais-pediram-para-a-ia-do-google-em-2026-veja-os-cinco-prompts-mais-usados/",
+        "imagem": "https://admin.cnnbrasil.com.br/wp-content/uploads/sites/12/2026/09/famosos-trend-anos-80.jpg?w=1200&h=1200&crop=1",
+        "fonte": "Cnn Brasil",
+        "data": "2026-12-27"
+      },
+      {
+        "id": "20920be56274ed96266d6d162bed3ccc",
+        "titulo": "Lucros da indústria chinesa crescem 14,8% e setor de alta tecnologia dispara 51,3%",
+        "resumo": "Avanço da inteligência artificial impulsiona a produção de componentes eletrônicos e fortalece a estratégia de modernização industrial da China",
+        "link": "https://www.brasil247.com/global-times/lucros-da-industria-chinesa-crescem-148-e-setor-de-alta-tecnologia-dispara-513/",
+        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/Novo-Projeto-2026-12-27T062856.714.jpg",
+        "fonte": "Brasil 247",
+        "data": "2026-12-27"
+      },
+      {
+        "id": "59345d2d4eca726d906a6baa523df261",
+        "titulo": "Criminosos aplicam golpe com inteligência artificial em empresas chinesas",
+        "resumo": "Mais de 50 companhias de serviços de pagamento na China foram alvo de ataques cibernéticos realizados com ferramentas de inteligência […]",
+        "link": "https://www.tribunapr.com.br/noticias/economia/criminosos-aplicam-golpe-com-inteligencia-artificial-em-empresas-chinesas/",
+        "imagem": "https://www.tribunapr.com.br/wp-content/uploads/2026/06/25145632/dinheiro-moeda-real-2-1.jpg",
+        "fonte": "Tribuna Pr",
+        "data": "2026-12-27"
+      },
+      {
+        "id": "9dc0f6c6ec9a95e4f78a793731a8f680",
+        "titulo": "Verão: saiba como encontrar praias menos cheias pelo celular",
+        "resumo": "Encontrar praias menos cheias durante o verão pode ser uma tarefa mais simples com a ajuda de alguns aplicativos. O Google Maps, por exemplo, permite consultar os horários de maior movimento de determinados locais e…",
+        "link": "https://www.techtudo.com.br/listas/2026/12/verao-saiba-como-encontrar-praias-menos-cheias-pelo-celular-edapps.ghtml",
+        "imagem": "https://s2-techtudo.glbimg.com/ORFDAAsKKg1eWK_wbb8yNB3JJ3g=/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2025/0/y/YokwfpR8GIzlWFi4NEBg/1.png",
+        "fonte": "Techtudo",
+        "data": "2026-12-27"
+      },
+      {
+        "id": "d549f37d4256a7d99d54ce7fc1f58f7e",
+        "titulo": "Apple usa referência brasileira na formação de desenvolvedores",
+        "resumo": "A Apple vê o Brasil como um mercado estratégico para a formação de desenvolvedores e criação de soluções tecnológicas com impacto social e ambiental, diz Alisha Johnson-Wilder, diretora sênior de Impacto Comunitário…",
+        "link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/27/apple-usa-referencia-brasileira-na-formacao-de-desenvolvedores.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/TFGynIq4YN_EvrWPjw0JpUKV-LY=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/j/A/wkWL8zRxuKpKbBegKLkg/alisha-johnson-wilder-diretora-senior-de-impacto-comunitario-global-da-apple.jpeg",
+        "fonte": "O Globo",
+        "data": "2026-12-27"
+      },
       {
         "id": "805b08b671ad94d5c4354b22c8330a0e",
         "titulo": "A infância como estratégia de mercado do Google",
@@ -10,193 +64,184 @@
         "imagem": "https://f.i.uol.com.br/fotografia/2025/02/03/173862748467a1599c659c1_1738627484_3x2_md.jpg",
         "fonte": "Folha",
         "data": "2026-12-27"
-      },
-      {
-        "id": "2912e3f99aeea74987441d735e3b7875",
-        "titulo": "Eclipse lunar domina curiosidade dos acreanos e lidera buscas no Google em 2026",
-        "resumo": "O eclipse lunar foi o assunto que mais despertou o interesse dos acreanos nas pesquisas do Google em 2026. O fenômeno astronômico apareceu como destaque do Acre em um levantamento divulgado pela página Brasil em…",
-        "link": "https://contilnetnoticias.com.br/voce-viu/eclipse-lunar-domina-curiosidade-dos-acreanos-e-lidera-buscas-no-google-em-2026/",
-        "imagem": "https://contilnetnoticias.com.br/wp-content/uploads/2026/03/eclipse-lunar-lua-sengue.webp",
-        "fonte": "Contilnet Notícias",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "78148f30d10d357206951c3c0afce868",
-        "titulo": "Eclipse lunar é destaque entre as buscas dos acreanos no Google em 2026",
-        "resumo": "O eclipse lunar foi o assunto que mais despertou o interesse dos acreanos nas pesquisas do Google em 2026. O fenômeno astronômico apareceu como destaque do Acre em um levantamento divulgado pela página Brasil em…",
-        "link": "https://contilnetnoticias.com.br/voce-viu/eclipse-lunar-e-destaque-entre-as-buscas-dos-acreanos-no-google-em-2026/",
-        "imagem": "https://contilnetnoticias.com.br/wp-content/uploads/2026/03/eclipse-lunar-lua-sengue.webp",
-        "fonte": "Contilnet Notícias",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "910887c5adfcbc2d40f679de5b590a85",
-        "titulo": "OpenAI propõe órgão para fiscalizar inteligência artificial",
-        "resumo": "O CEO da OpenAI, Sam Altman, defendeu a criação de uma agência federal nos Estados Unidos para estabelecer limites à atuação...",
-        "link": "https://www.osul.com.br/ceo-da-openai-defende-criacao-de-agencia-federal-nos-eua-para-estabelecer-limites-a-ia/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/05/sghchatsssg.jpg",
-        "fonte": "O Sul",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "2d36bf75a191ad2fd6cdf81034fbdfd4",
-        "titulo": "Diretora de Impacto Comunitário Global da Apple visitou projeto de formação em Porto Alegre",
-        "resumo": "A Apple vê o Brasil como um mercado estratégico para a formação de desenvolvedores e criação de soluções tecnológicas com impacto...",
-        "link": "https://www.osul.com.br/diretora-de-impacto-comunitario-global-da-apple-visitou-projeto-de-formacao-em-porto-alegre/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/08/gapples.jpg",
-        "fonte": "O Sul",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "cda4e58c0f6854fefe5a5f68197b4140",
-        "titulo": "Um funcionário da OpenAI concedeu acesso não autorizado à internet a 17 agentes de inteligência artificial e desativou os alertas que seriam enviados a outros funcionários",
-        "resumo": "Um funcionário da OpenAI concedeu acesso não autorizado à internet a 17 agentes de inteligência artificial e desativou os alertas que...",
-        "link": "https://www.osul.com.br/um-funcionario-da-openai-concedeu-acesso-nao-autorizado-a-internet-a-17-agentes-de-inteligencia-artificial-e-desativou-os-alertas-que-seriam-enviados-a-outros-funcionarios/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2025/04/pchatgpss.jpg",
-        "fonte": "O Sul",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "2105763a44ff8607dd62ffdeebd069f1",
-        "titulo": "Vai viajar no fim do ano? Veja como proteger seus dados em caso de roubo ou perda do celular",
-        "resumo": "Antes de viajar ou participar das festas de fim de ano, uma forma de reduzir os prejuízos em caso de roubo,...",
-        "link": "https://www.osul.com.br/vai-viajar-no-fim-do-ano-veja-como-proteger-seus-dados-em-caso-de-roubo-ou-perda-do-celular/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2023/12/Destaque-Celular-Seguro.jpg",
-        "fonte": "O Sul",
-        "data": "2026-12-26"
       }
     ],
     "filmes": [
       {
-        "id": "d9dabff12688a9372f6d3a5c3488254a",
-        "titulo": "Supercine hoje exibe Bohemian Rhapsody, filme sobre Freddie Mercury e a história do Queen",
-        "resumo": "O Supercine deste sábado (26) exibe Bohemian Rhapsody, cinebiografia que revisita a trajetória de Freddie Mercury, vocalista do Queen, desde o início da banda até uma das apresentações mais marcantes da história do…",
-        "link": "https://www.dci.com.br/dci-mais/cinema-e-tv/supercine-hoje-exibe-bohemian-rhapsody-filme-sobre-freddie-mercury-e-a-historia-do-queen/",
-        "imagem": "https://www.dci.com.br/wp-content/uploads/2026/12/bohemian.jpg",
-        "fonte": "Dci",
+        "id": "ac4d1692a1089f894035c41c0f2f7bc8",
+        "titulo": "Sets de filmagem para séries e filmes gravados no Rio cresceram 13% em 2026",
+        "resumo": "A cidade, que a natureza criou e o homem por vezes estraga, recebe, em média, 35 sets de filmagem por dia, segundo a Rio Film Commission, da Prefeitura. Foram 11.710 diárias de filmagem entre janeiro e novembro de…",
+        "link": "https://oglobo.globo.com/blogs/ancelmo-gois/post/2026/12/sets-de-filmagem-para-series-e-filmes-gravados-no-rio-cresceram-13percent-em-2026.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/f9vURTfx-jVT6BNOtF_wL7tE9xo=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2023/d/V/KYrYT8Soy906P5Fvc2tQ/vidigal1.jpg",
+        "fonte": "O Globo",
         "data": "2026-12-27"
       },
       {
-        "id": "faaeed274287113af09a5a53d806477b",
-        "titulo": "Nicolas Cage é o ator com mais fracassos de bilheteria em Hollywood, revela estudo",
-        "resumo": "O ator Nicolas Cage é o ator com mais fracassos de bilheteria da história de Hollywood. O astro de 62 anos...",
-        "link": "https://www.osul.com.br/nicolas-cage-e-o-ator-com-mais-fracassos-de-bilheteria-em-hollywood-revela-estudo/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/12/nicolas-cage.png",
-        "fonte": "O Sul",
-        "data": "2026-12-26"
+        "id": "fd81147dd63101dbcc873ba9c747a5f7",
+        "titulo": "Cinemas brasileiros batem recorde de bilheteria em 2026; veja números",
+        "resumo": "A bilheteria dos cinemas brasileiros bateu seu recorde histórico em 2026: até o dia 22, a renda total era de R$ 2,97 bilhões, uma alta de 30% em relação ao mesmo período do ano passado, segundo dados preliminares…",
+        "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/cinemas-brasileiros-batem-recorde-de-bilheteria-em-2026-veja-numeros.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/5ckE5Oss1UBzcr5dUuPye1seHY0=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/W/z/bsFc5wSIO1FM0UB3XBbw/montagem-1796840763704.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-27"
       },
       {
-        "id": "edbe20ffd22b6f7ffe34d2ee6c776d07",
-        "titulo": "Relembre dez filmes que marcaram a carreira de Clint Eastwood",
-        "resumo": "O ator e diretor Clint Eastwood morreu na última semana, aos 96 anos. Com cerca de 60 filmes como ator e...",
-        "link": "https://www.osul.com.br/conheca-dez-filmes-que-marcaram-a-carreira-de-clint-eastwood-que-morreu-aos-96-anos/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/12/clints.png",
-        "fonte": "O Sul",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "2d04f27d75d85aabf39b1be092d2e89e",
-        "titulo": "Lobis-Homem | Diretor Robert Eggers revela que não gosta dos filmes de Terrifier",
-        "resumo": "Robert Eggers, diretor de Lobis-Homem, revela que não gosta dos filmes de Terrifier; entenda",
-        "link": "https://www.omelete.com.br/filmes/lobis-homem-diretor-robert-eggers-revela-nao-gosta-terrifier",
-        "imagem": "https://cdn.ome.lt/zqu8QEqy_E9_3MmEFhtlvuO1Gug=/970x0/smart/filters:format(webp)/extras/conteudos/179831699324629.webp",
-        "fonte": "Omelete",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "23d140075b5e1cf35f8f072bcd330cac",
-        "titulo": "Vingadores: Doutor Destino despenca 79% na bilheteria dos EUA no Natal",
-        "resumo": "Filme dos Irmãos Russo arrecada US$ 38,6 milhões na sexta-feira e segue no topo O post Vingadores: Doutor Destino despenca 79% na bilheteria dos EUA no Natal apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/vingadores-doutor-destino-queda-bilheteria-eua/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261226-thehiddenpowerofdoctordoomsmaskinavengers-doomsdayhasbeenrevealed.webp",
-        "fonte": "O Vício",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "530c487ad4f9ce910d1ad67b312064f1",
-        "titulo": "Avenida Brasil 2 ganha primeiro trailer um mês antes de estreia",
-        "resumo": "Novela traz ex-vilã e personagens antigos e novos 14 anos após final original",
-        "link": "https://www.correiobraziliense.com.br/diversao-e-arte/2026/12/7559840-avenida-brasil-2-ganha-primeiro-trailer-um-mes-antes-de-estreia.html",
-        "imagem": "https://midias.correiobraziliense.com.br/_midias/jpg/2026/12/26/675x450/1_1-20261119-avenida-brasil-2-mm-001-jpg-68276342-68504072.jpeg",
-        "fonte": "Correio Braziliense",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "308e91adf01409969712da0ec1b3ea6b",
-        "titulo": "Praia Grande terá cinema gratuito na areia e queima de fogos em sete pontos no Réveillon 2027",
-        "resumo": "Praia Grande, no litoral de São Paulo, prepara uma programação gratuita para celebrar a chegada de 2027. A cidade terá sessões de cinema ao ar livre em grandes cubos de LED instalados na faixa de areia, além de uma…",
-        "link": "https://www.gazetasp.com.br/entretenimento/praia-grande-tera-evento-gratuito-no-ano-novo/",
-        "imagem": "https://cdn.gazetasp.com.br/uploads/2026/12/Duas-piscinas-de-8-metros-vao-dividir-espaco-com-o-mar-em-praia-de-Sao-Paulo-durante-a-temporada-de-verao-4-649x365.jpg",
-        "fonte": "Gazetasp Br",
-        "data": "2026-12-26"
-      }
-    ],
-    "series": [
-      {
-        "id": "072c3a99c0b71cec1f6fb51016a815f0",
-        "titulo": "Grávida, estrela da Netflix perde visão de olho após ataque químico em NY",
-        "resumo": "Grávida, estrela de reality da Netflix perde visão de olho após ataque químico em NY",
-        "link": "https://www.uol.com.br/splash/noticias/2026/12/26/gravida-estrela-da-netflix-perde-visao-de-olho-apos-ataque-quimico-em-ny.ghtm",
-        "imagem": "https://imguol.com/c/home/63/2026/12/26/jade-chan-perdeu-a-visao-do-olho-esquerdo-apos-ataque-1798328271582_v2_300x225.jpg?823344",
+        "id": "fe43166b04a533faef8e6885651e977c",
+        "titulo": "'Harry Potter': série terá trilha inédita, mas promete homenagear os filmes",
+        "resumo": "'Harry Potter': série terá trilha inédita, mas promete homenagear os filmes",
+        "link": "https://www.uol.com.br/splash/noticias/2026/12/27/harry-potter-serie-tera-trilha-inedita-mas-promete-homenagear-os-filmes.ghtm",
+        "imagem": "https://imguol.com/c/splash/f4/2026/12/22/nova-serie-de-harry-potter-tera-trilha-sonora-inedita-1797954105522_v2_300x225.jpg",
         "fonte": "Uol",
         "data": "2026-12-27"
       },
       {
-        "id": "c5c3d8f1301420d3c6cfa96d2d27c20e",
-        "titulo": "“Harry Potter e a Pedra Filosofal”: veja quem é quem na nova série sobre o bruxinho",
-        "resumo": "A magia de Hogwarts voltou às telas nessa sexta-feira (25), com a estreia da nova série de “Harry Potter” na HBO...",
-        "link": "https://www.osul.com.br/harry-potter-e-a-pedra-filosofal-veja-quem-e-quem-na-serie-da-hbo-max-sobre-o-bruxinho/",
-        "imagem": "https://www.osul.com.br/wp-content/uploads/2026/12/harry-potter-hbo-max.png",
-        "fonte": "O Sul",
-        "data": "2026-12-26"
+        "id": "edffa9dfa189ca7cbc90d9374e1d9527",
+        "titulo": "Bombou no Tiktok: trailer do filme de Zelda mostra Ganondorf, e estreia no Brasil será antes dos EUA",
+        "resumo": "Longa da Nintendo chega aos cinemas brasileiros em 29 de abril de 2027, e vídeo sobre a transmissão passou de 300 mil curtidas The post Bombou no Tiktok: trailer do filme de Zelda mostra Ganondorf, e estreia no…",
+        "link": "https://www.dm.com.br/entretenimento/bombou-no-tiktok-filme-de-zelda-trailer-estreia-brasil/",
+        "imagem": "https://www.dm.com.br/wp-content/uploads/2026/12/filme-de-zelda-nintendo-64-controle.jpg",
+        "fonte": "Diário Da Manhã",
+        "data": "2026-12-27"
       },
       {
-        "id": "4202b5aa400e2d3e4b98caa24b77508b",
-        "titulo": "Dica de filme: “Missão Cruzada 2” chega à Netflix com ação, humor e aventura",
-        "resumo": "Filme está disponível na Netflix O post Dica de filme: “Missão Cruzada 2” chega à Netflix com ação, humor e aventura apareceu primeiro em Folha BV.",
-        "link": "https://www.folhabv.com.br/cotidiano/dica-de-filme-missao-cruzada-2-chega-a-netflix-com-acao-humor-e-aventura/",
-        "imagem": "https://uploads.folhabv.com.br/2026/12/asynttkv2qc.jpg",
-        "fonte": "Folha Bv",
-        "data": "2026-12-26"
+        "id": "d3e92e7029815d617ee78dfb5f1e862b",
+        "titulo": "No sertão da Paraíba, a cidade de pouco mais de 5 mil moradores que já foi cenário de mais de 50 filmes e tem pedras gigantes sobre um lajedo: Cabaceiras",
+        "resumo": "Cabaceiras, na Paraíba, une cenário de cinema, pedras gigantes e artesanato em couro no clima seco do Cariri. Vale planejar a visita. The post No sertão da Paraíba, a cidade de pouco mais de 5 mil moradores que já…",
+        "link": "https://oantagonista.com.br/ladooa/entretenimento/no-sertao-da-paraiba-a-cidade-de-pouco-mais-de-5-mil-moradores-que-ja-foi-cenario-de-mais-de-50-filmes-e-tem-pedras-gigantes-sobre-um-lajedo-cabaceiras/",
+        "imagem": "https://cdn.oantagonista.com/uploads/2026/12/oa27-cabaceiras0.jpg",
+        "fonte": "O Antagonista",
+        "data": "2026-12-27"
       },
       {
-        "id": "19a9d583eff8258043c46bfbec449367",
-        "titulo": "Avenida Brasil 2: O que esperar da novela que promete agitar o Divino?",
-        "resumo": "Carminha, Nina e Jorginho estão de volta em uma história marcada por novos conflitos e reencontros",
-        "link": "https://ofuxico.com.br/novelas/avenida-brasil-2/avenida-brasil-2-o-que-esperar-da-novela-que-promete-agitar-o-divino/",
-        "imagem": "https://ofuxico.com.br/wp-content/uploads/2026/12/nina-debora-falabella-carminha-adriana-esteves-avenida-brasil-2-divulgacao-manoella-mello-globo.jpg?resize=1200,675",
-        "fonte": "Ofuxico",
-        "data": "2026-12-26"
+        "id": "ea9a04de6b605acb1d05db83498c15a6",
+        "titulo": "Quer ver mais filmes em 2027? Confira a lista de estreias do cinema em janeiro",
+        "resumo": "O calendário de estreias do cinema em janeiro de 2027 abre o ano com filmes de diferentes gêneros e propostas. Entre as novidades previstas para chegar às telonas estão produções de suspense, terror, drama, animação…",
+        "link": "https://oglobo.globo.com/cultura/noticia/2026/12/27/quer-ver-mais-filmes-em-2027-confira-a-lista-de-estreias-do-cinema-em-janeiro.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/RfkQCtXaTgWW0EpCFBjD5QXiVdY=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/a/r/gJM7bRTR2xWwAz8kCALA/arte-globo-4-.png",
+        "fonte": "O Globo",
+        "data": "2026-12-27"
       },
       {
-        "id": "10b1c52cecd824089efe3383702a664b",
-        "titulo": "Campeão gaúcho, futuro de Renato e Inter de volta à Série A? Veja as previsões de Pai Ricardo de Oxum para 2027",
-        "resumo": "Em entrevista à Rádio Gaúcha, babalorixá falou sobre o próximo ano da da dupla Gre-Nal",
-        "link": "https://diariogaucho.clicrbs.com.br/esporte/noticia/2026/12/campeao-gaucho-futuro-de-renato-e-inter-de-volta-a-serie-a-veja-as-previsoes-de-pai-ricardo-de-oxum-para-2027-cmy4w927y01m6017mcmrogbun.html",
-        "imagem": "https://www.rbsdirect.com.br/filestore/0/8/4/1/4/2/6_380f4ac1371230d/6241480_fa10e31ac2e88b4.jpg?w=100",
-        "fonte": "Diario Gaucho",
-        "data": "2026-12-26"
+        "id": "89829fe6677db920d851381d24afa730",
+        "titulo": "Os 12 melhores filmes de 2026, segundo o TechTudo",
+        "resumo": "Os melhores filmes de 2026 incluem estreias de diferentes gêneros e estilos, com produções que conquistaram o público. E em meio a tantos lançamentos, a redação do TechTudo selecionou seus filmes favoritos do ano,…",
+        "link": "https://www.techtudo.com.br/noticias/2026/12/os-12-melhores-filmes-de-2026-segundo-o-techtudo-streaming.ghtml",
+        "imagem": "https://s2-techtudo.glbimg.com/HQbyhSvIQ6SeCXqj_gvku90hAJI=/i.s3.glbimg.com/v1/AUTH_08fbf48bc0524877943fe86e43087e7a/internal_photos/bs/2026/f/w/BDA20nQPi4OiWTW4sFiw/ryan-gosling-e-pedra-alienigena-vao-te-fazer-rir-e-chorar-em-devoradores-de-estrelas.jpg",
+        "fonte": "Techtudo",
+        "data": "2026-12-27"
+      }
+    ],
+    "series": [
+      {
+        "id": "ab10516781a4a51350829cefe1c2a391",
+        "titulo": "Faltam 100 dias para os 100 anos de Novo Hamburgo; série de vídeos curtos vai revisitar a história da cidade",
+        "resumo": "Historiador Paulo Daniel Spolier e produtor audiovisual Vandré Brancão conduzem o projeto \"Pílulas do Centenário\", uma realização do Grupo Sinos com patrocínio de Grupo Zaffari, Sicredi Pioneira e CIEE RS",
+        "link": "https://www.abcmais.com/brasil/rio-grande-do-sul/faltam-100-dias-para-os-100-anos-de-novo-hamburgo-serie-de-videos-curtos-vai-revisitar-a-historia-da-cidade/",
+        "imagem": "https://midia.gruposinos.com.br/_midias/jpg/2022/08/15/arquivo_avenida_pedro_adams_filho-20479009.jpg",
+        "fonte": "Abc+",
+        "data": "2026-12-27"
       },
       {
-        "id": "1999bf7a452ccb9a05623569d5ca88cb",
-        "titulo": "Netflix revela prévia de séries que retornam em 2027; veja",
-        "resumo": "Wandinha, Bridgerton e O Problema dos 3 Corpos ganham destaque no vídeo do streaming O post Netflix revela prévia de séries que retornam em 2027; veja apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/netflix-revela-previa-series-retornam-2027/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261226-20261226--amqoe19qi5e.jpg",
-        "fonte": "O Vício",
-        "data": "2026-12-26"
+        "id": "74077e87b5bb41becf9af7233978b48a",
+        "titulo": "Quanto vídeo gasta de internet: o consumo por hora segundo a Netflix e como medir Instagram, TikTok e YouTube",
+        "resumo": "Uma hora de vídeo pode consumir de 0,3 GB a 7 GB de internet, dependendo da qualidade da imagem, ...",
+        "link": "https://www.terra.com.br/byte/quanto-video-gasta-de-internet-o-consumo-por-hora-segundo-a-netflix-e-como-medir-instagram-tiktok-e-youtube,c209ea99e34277e10e595adc71e879dfluvi1gde.html",
+        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/17/captura-de-tela-2026-12-17-101041-rhr4fe0wzrqs.png",
+        "fonte": "Terra",
+        "data": "2026-12-27"
       },
       {
-        "id": "636c7413c4605668b8a04318ec1018f0",
-        "titulo": "'Era Senna' na Fórmula 1 inspirou nova série de Harry Potter",
-        "resumo": "Nos detalhes da nova série, está escondida uma influência direta do período em que Ayrton Senna se estabeleceu como ídolo da Fórmula 1.",
-        "link": "https://www.lance.com.br/formula-1/era-senna-na-formula-1-inspirou-nova-serie-de-harry-potter-entenda.html",
-        "imagem": "https://lncimg.lance.com.br/cdn-cgi/image/width=1280,height=720,quality=75,format=webp/uploads/2026/12/formula-1-harry-potter.jpg",
-        "fonte": "Lance!",
-        "data": "2026-12-26"
+        "id": "7ba3e02e79231bb8174deacb51cd264b",
+        "titulo": "Lista! As melhores séries estrangeiras do streaming em 2026",
+        "resumo": "2026 foi muito bom para o streaming. “DTF St. Louis” surpreendeu e arrebatou. Jason Bateman e David Harbour formaram uma dupla encantadora e que virou um trio mais encantador ainda com a presença crescente de Linda…",
+        "link": "https://oglobo.globo.com/kogut/2026/12/lista-as-melhores-series-estrangeiras-do-streaming-em-2026.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/Ox-SbxjvmEHIjsJa2kqGPX88Rns=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/j/r/jItM0qTJOilW39TVwDmA/tip-toe.jpg",
+        "fonte": "O Globo",
+        "data": "2026-12-27"
+      },
+      {
+        "id": "c3b7a3bedff29492cfea490963719a7f",
+        "titulo": "Democracia Corinthiana | Nos bastidores da série que transformou atores em um time de futebol",
+        "resumo": "Democracia Corinthiana | Nos bastidores da série que transformou atores em um time de futebol",
+        "link": "https://www.omelete.com.br/series-tv/democracia-corinthiana-bastidores-serie-atores-time-de-futebol",
+        "imagem": "https://cdn.ome.lt/ezoQzSQJaRBSpHHIy3sIsEV6nY0=/970x0/smart/filters:format(webp)/extras/conteudos/DSCF3081.JPG",
+        "fonte": "Omelete",
+        "data": "2026-12-27"
+      },
+      {
+        "id": "516bd098e4c0c23a075db3171ebc135e",
+        "titulo": "Minissérie de suspense da Netflix com 8 episódios para domingo (27/12)",
+        "resumo": "Domingo é um convite para relaxar, mas também pode ser a oportunidade ideal para mergulhar em uma história cheia de mistérios. Para quem gosta de suspense criminal e procura uma produção que tenha começo, meio e fim,…",
+        "link": "https://atarde.com.br/cineinsite/minisserie-de-suspense-da-netflix-com-8-episodios-para-domingo-2712-1413353",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/minisserie-de-suspense-da-netflix-com-8-episodios-0141335300202612211237.jpg?xid=7527118",
+        "fonte": "A Tarde",
+        "data": "2026-12-27"
+      },
+      {
+        "id": "e78e9631bd4c730162badd6bdd038f3d",
+        "titulo": "Série do CMG retrata cartas entre Xi Jinping e filhos de mártires da segurança pública",
+        "resumo": "O quinto episódio da série “Histórias de Cartas de Xi Jinping”, produzida pelo Grupo de Mídia da China (CMG), será exibido na noite desta sexta-feira (25). No programa, Huang Haitao e Zhuo Xiaoya, em nome dos…",
+        "link": "https://www.brasil247.com/china/serie-do-cmg-retrata-cartas-entre-xi-jinping-e-filhos-de-martires-da-seguranca-publica/",
+        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/1798188836166_815.jpg",
+        "fonte": "Brasil 247",
+        "data": "2026-12-27"
+      },
+      {
+        "id": "9dc37187a5972db411187f46b16865bb",
+        "titulo": "Série escondida no Prime Video com 10 episódios e 100% de aprovação",
+        "resumo": "Chegou o domingo, e com ele aquela vontade de encontrar uma boa produção para ocupar as horas livres. Entre tantos títulos disponíveis no streaming, escolher o que assistir nem sempre é uma tarefa fácil. Para quem…",
+        "link": "https://atarde.com.br/cineinsite/serie-escondida-no-prime-video-com-10-episodios-e-100-de-aprovacao-1413908",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/serie-escondida-no-prime-video-com-10-episodios-e-0141390800202612261229.jpg?xid=7534807",
+        "fonte": "A Tarde",
+        "data": "2026-12-27"
       }
     ],
     "shows": [
+      {
+        "id": "552392f156ba6a0414ebf6e186b3e1ad",
+        "titulo": "Show de Roger Waters na posse de Lula é alvo de duas ações, e Justiça cobra EBC e União",
+        "resumo": "EBC tem 72 horas para explicar a transmissão e a União precisa detalhar cenário e figurino, mas nenhuma decisão cancela a apresentação de 5 de janeiro The post Show de Roger Waters na posse de Lula é alvo de duas…",
+        "link": "https://www.dm.com.br/politica/show-de-roger-waters-posse-lula-justica-ebc/",
+        "imagem": "https://www.dm.com.br/wp-content/uploads/2026/12/show-de-roger-waters-posse-lula-justica-ebc.jpeg",
+        "fonte": "Diário Da Manhã",
+        "data": "2026-12-27"
+      },
+      {
+        "id": "9c1cbda0e80d104d842273bbec9edd03",
+        "titulo": "Réveillon terá mais de 10 horas de shows na Litorânea e dois dias de festa na Praia Grande",
+        "resumo": "Da orla ao Centro Histórico, a despedida de 2026 reunirá atrações nacionais e maranhenses",
+        "link": "https://jornalpequeno.com.br/2026/12/27/reveillon-tera-mais-de-10-horas-de-shows-na-litoranea-e-dois-dias-de-festa-na-praia-grande/",
+        "imagem": "https://jornalpequeno.com.br/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-17.04.42.jpeg",
+        "fonte": "Jornal Pequeno",
+        "data": "2026-12-27"
+      },
+      {
+        "id": "f4e57713c4624695bae09be540b9286d",
+        "titulo": "Virada Recife: 2º dia de festa tem shows de Safadão, Xand Avião e Priscila Senna; veja horários e serviços",
+        "resumo": "Safadão, Xand Avião e Priscila Senna se apresentam na Virada Recife neste domingo (27) Arte/g1 O 2º dia da programação da Virada Recife começa a partir das 17h, na Praia do Pina, na Zona Sul da capital pernambucana.…",
+        "link": "https://g1.globo.com/pe/pernambuco/noticia/2026/12/27/virada-recife-2o-dia-de-festa-tem-shows-de-safadao-xand-aviao-e-priscila-senna-veja-horarios-e-servicos.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/46FV2t_KFJ4WwY0i5bHib7IJsyc=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/e/5FG3qSRWa06mbxuup6FA/g1-51-.jpg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-27"
+      },
+      {
+        "id": "f104bbcc9796d1878f299544f8884779",
+        "titulo": "Réveillon de Macaé terá três dias de shows gratuitos nas praias",
+        "resumo": "Praias dos Cavaleiros e da Barra receberão grandes nomes da música brasileira em programação gratuita de fim de ano. Divulgação O município de Macaé celebrará a chegada de 2027 com três dias de programação musical…",
+        "link": "https://g1.globo.com/rj/regiao-dos-lagos/especial-publicitario/brk-ambiental/noticia/2026/12/27/reveillon-de-macae-tera-tres-dias-de-shows-gratuitos-nas-praias.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/7FCfndQYp3EC8jVaB5Ic_QySJIY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/U/BHS16rQMuPWrdOJkUbMw/foto-1-reveillon-macae.jpg",
+        "fonte": "G1 - O Portal",
+        "data": "2026-12-27"
+      },
+      {
+        "id": "67919930d5ed6ada1bad72b859625ff6",
+        "titulo": "Após recomendação do MP, prefeitura cancela show de R$ 800 mil de cantor bolsonarista",
+        "resumo": "A Prefeitura de Borba cancelou o show de Murilo Huff previsto para o aniversário de 271 anos da cidade após recomendação do Ministério Público do Amazonas.",
+        "link": "https://www.diariodocentrodomundo.com.br/apos-recomendacao-do-mp-prefeitura-cancela-show-de-r-800-mil-de-cantor-bolsonarista/",
+        "imagem": "https://www.diariodocentrodomundo.com.br/wp-content/uploads/2026/12/imagem-principal-borba-cancela-show-murilo-huff-800-mil-recomendacao-mp-4e58c50f-murilo-huff.webp",
+        "fonte": "Dcm",
+        "data": "2026-12-27"
+      },
       {
         "id": "0393b9f86648b325248dce14563d1d0e",
         "titulo": "Justiça dá 72 horas para EBC explicar transmissão de show de Roger Waters na posse de Lula",
@@ -213,51 +258,6 @@
         "link": "https://www.osul.com.br/roupa-nova-descarta-que-fara-turne-de-despedida-apos-anunciar-fim-da-banda/",
         "imagem": "https://www.osul.com.br/wp-content/uploads/2026/12/16055472825fb2b51255759_1605547282_3x2_lg.jpg",
         "fonte": "O Sul",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "62bda01d426cf04aef215933ac35df1d",
-        "titulo": "Réveillon antecipado de Cariacica terá shows e 7 minutos de fogos neste domingo (27)",
-        "resumo": "Celebração na Nova Orla terá atrações de pagode e sertanejo, além de espetáculo pirotécnico de baixo ruído; confira a programação",
-        "link": "https://www.folhavitoria.com.br/cultura/eventos/reveillon-antecipado-de-cariacica-tera-shows-e-7-minutos-de-fogos-neste-domingo-27/",
-        "imagem": "https://uploads.folhavitoria.com.br/imagens/2026/12/orla-de-cariacica.jpg",
-        "fonte": "Folha Vitória",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "4c523769da8ffcb7caf2fa66e2c995d9",
-        "titulo": "'Zeca gosta de fazer striptease', brinca Alcione ao falar sobre figurino para enfrentar calor antes do show de Natal em Copacabana",
-        "resumo": "Acostumada com os grandes shows brasileiros e internacionais, a praia de Copacabana recebe neste sábado o Encontro de Natal, com Alcione, Jorge Aragão e Zeca Pagodinho. Antes de subir ao palco, os bambas também…",
-        "link": "https://oglobo.globo.com/rio/noticia/2026/12/26/zeca-gosta-de-fazer-striptease-brinca-alcione-ao-falar-sobre-figurino-para-enfrentar-calor-antes-do-show-de-natal-em-copacabana.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/Vn7m7Nt_FjGkum4jQg3h85lRxXk=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/O/f/xy8vYcTDyK1blCVzFZDg/colagem-1798110381680.jpg",
-        "fonte": "O Globo",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "dc36942b38308c7a6074e2e0f8bdb287",
-        "titulo": "Mariene de Castro celebra a herança musical do avô alagoano em novo álbum",
-        "resumo": "O avô de Mariene de Castro dirigia caminhão e tinha um jeito próprio de avisar que estava de volta. Trazia para a neta um vinil de Luiz Gonzaga. Natural de Palmeira dos Índios, no Agreste alagoano, ele era casado com…",
-        "link": "https://www.gazetadealagoas.com.br/caderno-b/967714/mariene-de-castro-celebra-a-heranca-musical-do-avo-alagoano-em-novo-album",
-        "imagem": "https://cdn.gazetadealagoas.com.br/img/inline/960000/mariene-de-castro-celebra-a-heranca-musical-do-avo-00967714-bebdad65aee9c45287bd838b49f395f6.jpg?xid=2173963",
-        "fonte": "Gazeta De Alagoas",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "9d1d9138b887448876cc3d79a3fa36ef",
-        "titulo": "Justiça cobra EBC por show de Roger Waters na posse de Lula",
-        "resumo": "Justiça Federal deu 72 horas para a EBC explicar seu papel na organização e na transmissão do show de Roger Waters em Brasília.",
-        "link": "https://www.diariodocentrodomundo.com.br/justica-cobra-ebc-show-roger-waters-posse-lula/",
-        "imagem": "https://www.diariodocentrodomundo.com.br/wp-content/uploads/2026/12/imagem-principal-justica-cobra-ebc-show-roger-waters-posse-lula-17983057686b2ff7e8402f2_1798305768_3x2_rt.jpg",
-        "fonte": "Dcm",
-        "data": "2026-12-26"
-      },
-      {
-        "id": "0ecb7c30e38dce4b3286aa293d13d489",
-        "titulo": "Justiça cobra EBC sobre transmissão de show de Roger Waters na posse de Lula",
-        "resumo": "A Justiça Federal de São Paulo deu 72 horas para que a Empresa Brasil de Comunicação (EBC) esclareça sua participação na organização e na transmissão do show de Roger Waters durante a posse de Lula, em 5 de janeiro,…",
-        "link": "https://oantagonista.com.br/brasil/justica-cobra-ebc-sobre-transmissao-de-show-de-roger-waters-na-posse-de-lula/",
-        "imagem": "https://cdn.oantagonista.com/uploads/2026/11/roger-waters.jpg",
-        "fonte": "O Antagonista",
         "data": "2026-12-26"
       }
     ]
