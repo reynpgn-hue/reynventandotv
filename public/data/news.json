@@ -1,5 +1,85 @@
 [
   {
+    "id": "9c1e0185-28fb-44aa-a4f3-3f487e930c4a",
+    "titulo": "As melhores ofertas de hoje: Metroid Ravenous, Konosuba – 3ª temporada em Blu-ray, Control Resonant e muito mais",
+    "resumo": "",
+    "tituloOriginal": "The Best Deals Today: Metroid Ravenous, Konosuba Season 3 Blu-ray, Control Resonant, and More",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-27",
+    "link": "https://www.ign.com/articles/best-deals-for-december-27-2026",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/27/daily-deals-12-27-26-1798394969600.png",
+    "destaque": true,
+    "sigla": "TB",
+    "tema": "tema-a"
+  },
+  {
+    "id": "d26f073d-289d-403d-8c38-6747594e89ac",
+    "titulo": "Robert Downey Jr. publica a lista de presentes de Natal do Doutor Destino, e agora os fãs acham que sabem quem faz parte do elenco de Vingadores: Guerras Secretas",
+    "resumo": "Robert Downey Jr. causou um alvoroço na internet depois de publicar a lista de presentes de Natal do Doutor Destino, dando a entender que ele está de olho em personagens como Miles Morales, Blade, Mefisto, Thanos e outros antes de Vingadores: Guerra Secreta.",
+    "tituloOriginal": "Robert Downey Jr. Posts Doctor Doom's Christmas List, and Now Fans Think They Know Avengers: Secret Wars' Cast",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-27",
+    "link": "https://www.ign.com/articles/robert-downey-jr-posts-doctor-dooms-christmas-list-and-now-fans-think-they-know-avengers-secret-wars-cast",
+    "imagem": "https://assets-prd.ignimgs.com/2026/08/15/doomthumb-1786767136045.png",
+    "destaque": false,
+    "sigla": "RD",
+    "tema": "tema-b"
+  },
+  {
+    "id": "9f97b0f6-c60b-4c30-b256-9e3a8d23baed",
+    "titulo": "O que esperar do Xbox em 2027",
+    "resumo": "Fable, Project Helix, Fallout 3 Remaster e The Elder Scrolls 6: Sentinel. Veja o que esperar do Xbox em 2027.",
+    "tituloOriginal": "What to Expect From Xbox in 2027",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-27",
+    "link": "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/18/whattoexpect-xbox-2027-blogroll-1797581652763.jpg",
+    "destaque": false,
+    "sigla": "WE",
+    "tema": "tema-c"
+  },
+  {
+    "id": "22273b0b-34ae-4e9a-bcd8-d4c45942f116",
+    "titulo": "Como diabos \"O Mau Policial\" se tornou uma franquia de 34 anos e por que estou tão empolgado com o novo filme?",
+    "resumo": "O Tenente Corrupto: Tóquio chega em 2027, do lendário diretor Takashi Miike (Ichi, o Assassino, Audition). Claro que sim.",
+    "tituloOriginal": "How the Heck Did Bad Lieutenant Become a 34-Year-Old Franchise and Why Am I So Excited for the New One?",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-27",
+    "link": "https://www.ign.com/articles/how-did-bad-lieutenant-tokyo-become-a-34-year-old-franchise-and-why-am-i-so-excited",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/21/lookback-lookforward-bad-lieutenant-tokyo-blogroll-1797897280102.jpg",
+    "destaque": false,
+    "sigla": "HT",
+    "tema": "tema-d"
+  },
+  {
+    "id": "2002634",
+    "titulo": "2026 foi o ano da montagem",
+    "resumo": "Esta história faz parte da celebração do Melhor de 2026 da GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nDesde os primórdios dos jogos 3D e o surgimento do CD-ROM, houve desenvolvedores",
+    "tituloOriginal": "2026 Was The Year Of The Montage",
+    "traduzido": true,
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
+    "data": "2026-12-27",
+    "link": "https://www.gamespot.com/articles/2026-was-the-year-of-the-montage/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Montage.jpg?w=300",
+    "destaque": false,
+    "sigla": "2W",
+    "tema": "tema-a"
+  },
+  {
     "id": "2007941",
     "titulo": "007 First Light reafirma que a IO Interactive é a melhor do setor em uma coisa muito específica",
     "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nNos últimos 60 anos, o James Bond das telas tem sido conhecido pelos martínis (batidos, não",
@@ -11,9 +91,9 @@
     "data": "2026-12-27",
     "link": "https://www.gamespot.com/articles/007-first-light-reaffirms-io-interactive-is-the-best-in-the-business-at-one-very-particular-thing/",
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/007-First-Light.jpg?w=300",
-    "destaque": true,
+    "destaque": false,
     "sigla": "0F",
-    "tema": "tema-f"
+    "tema": "tema-b"
   },
   {
     "id": "19414293-8554-4439-98ce-683898114b62",
@@ -29,39 +109,7 @@
     "imagem": "https://assets-prd.ignimgs.com/2022/09/06/splatoon-3-1662492917051.jpg",
     "destaque": false,
     "sigla": "TB",
-    "tema": "tema-a"
-  },
-  {
-    "id": "3278ffb8-62a6-4e3d-8d92-5fbd5182fb79",
-    "titulo": "O que esperar da Nintendo em 2027",
-    "resumo": "De Metroid Ravenous e um jogo de mundo aberto do Kirby a The Duskbloods e a possibilidade de um novo Mario Party, 2027 será mais um grande ano para a Nintendo.",
-    "tituloOriginal": "What to Expect From Nintendo in 2027",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-26",
-    "link": "https://www.ign.com/articles/what-to-expect-from-nintendo-in-2027",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/18/whattoexpect-nintendo-2027-blogroll-1797581383831.jpg",
-    "destaque": false,
-    "sigla": "WE",
-    "tema": "tema-b"
-  },
-  {
-    "id": "e1a17218-ca29-482d-b98e-2168d1b08f9b",
-    "titulo": "O novo filme do Jason não pode usar o Lago Crystal, mas ainda pode oferecer o que há de melhor em Sexta-feira 13?",
-    "resumo": "O novo filme do Jason não pode usar o Lago Crystal, mas será que ainda pode oferecer a essência de Sexta-feira 13 em 2027?",
-    "tituloOriginal": "The New Jason Movie Can’t Use Crystal Lake, But Can It Still Deliver the Friday the 13th Goods?",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-26",
-    "link": "https://www.ign.com/articles/the-new-jason-movie-cant-use-crystal-lake-but-can-it-still-deliver-the-friday-the-13th-goods",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/21/lookback-lookforward-jason-blogroll-1797885477725.jpg",
-    "destaque": false,
-    "sigla": "TN",
-    "tema": "tema-c"
+    "tema": "tema-e"
   },
   {
     "id": "2001130",
@@ -77,7 +125,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Big-Walk_6d2d00.jpg?w=300",
     "destaque": false,
     "sigla": "FG",
-    "tema": "tema-a"
+    "tema": "tema-c"
   },
   {
     "id": "2011966",
@@ -93,55 +141,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/LM_Chapter4_v2.jpg?w=300",
     "destaque": false,
     "sigla": "JG",
-    "tema": "tema-b"
-  },
-  {
-    "id": "2004006",
-    "titulo": "O melhor do GTA 6 é que ele parece familiar",
-    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\n\"Temos o El Alfa no GTA 6\", mandei uma mensagem para meu irmão mais velho. \"Ai, meu Deus, e o Elvis Crespo.\"",
-    "tituloOriginal": "The Best Thing About GTA 6 Is That It Sounds Like Home",
-    "traduzido": true,
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-26",
-    "link": "https://www.gamespot.com/articles/the-best-thing-about-gta-6-is-that-it-sounds-like-home/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Best-Of.jpg?w=300",
-    "destaque": false,
-    "sigla": "TB",
-    "tema": "tema-c"
-  },
-  {
-    "id": "7940e599-7f1f-4a1f-bb64-830f554cd221",
-    "titulo": "Daniel Rigby, estrela de Harry Potter da HBO, implorou para cair da escada como Vernon",
-    "resumo": "Daniel Rigby, que interpreta Vernon Dursley na série Harry Potter da HBO, disse ao IGN que implorou para fazer sua própria cena de queda da escada. A série estreia no dia 25 de dezembro.",
-    "tituloOriginal": "HBO's Harry Potter Star Daniel Rigby Begged To Fall Down the Stairs as Vernon",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-25",
-    "link": "https://www.ign.com/articles/hbos-harry-potter-star-daniel-rigby-begged-to-fall-down-the-stairs-as-vernon",
-    "imagem": "https://assets-prd.ignimgs.com/2025/06/12/vernond-1749723110888.jpg",
-    "destaque": false,
-    "sigla": "HH",
     "tema": "tema-d"
-  },
-  {
-    "id": "029e566e-7096-47fb-a96f-c547a50a3ecb",
-    "titulo": "A estreia de Harry Potter na HBO inclui uma cena não canônica, e o diretor explica o motivo",
-    "resumo": "Mark Mylod, diretor da série Harry Potter da HBO, explica por que a estreia mostra Harry procurando pelos Potters em listas telefônicas e o que isso diz sobre a série.",
-    "tituloOriginal": "Harry Potter HBO Premiere Adds a Non-Canon Scene, Director Explains Why",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-25",
-    "link": "https://www.ign.com/articles/harry-potter-hbo-premiere-adds-a-non-canon-scene-director-explains-why",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/01/dominic-mclaughlin-1796136078521.jpg",
-    "destaque": false,
-    "sigla": "HP",
-    "tema": "tema-e"
   },
   {
     "id": "1518834",
@@ -157,6 +157,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
     "destaque": false,
     "sigla": "EG",
-    "tema": "tema-d"
+    "tema": "tema-f"
   }
 ]
