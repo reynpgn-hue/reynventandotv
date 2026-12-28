@@ -1,26 +1,58 @@
 [
   {
+    "id": "e650e5f0-74e1-42d3-96b6-163a06dc9ea0",
+    "titulo": "A PlayStation diz aos fãs que não há problema em jogar fora as caixas do PS5, mas logo em seguida informa que sua própria política de devolução sugere o contrário",
+    "resumo": "O PlayStation está sendo ridicularizado publicamente mais uma vez depois que uma de suas contas oficiais disse aos jogadores que não há problema em jogar fora a caixa do console PS5, apesar de a própria política de devolução da Sony sugerir o contrário.",
+    "tituloOriginal": "PlayStation Tells Fans It's OK to Throw Away PS5 Boxes, Immediately Told Its Own Return Policy Suggests the Opposite",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-28",
+    "link": "https://www.ign.com/articles/playstation-tells-fans-its-ok-to-throw-away-ps5-boxes-immediately-told-its-own-return-policy-suggests-the-opposite",
+    "imagem": "https://assets-prd.ignimgs.com/2025/02/26/ps5console-1740609475402.jpeg",
+    "destaque": true,
+    "sigla": "PT",
+    "tema": "tema-a"
+  },
+  {
+    "id": "2002816",
+    "titulo": "Os melhores jogos de 2026 mostraram a IA como a vilã que ela realmente é",
+    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nSpoilers de 007 First Light, Pragmata, Denshattack, Virtue and a Sledgehammer, Metal",
+    "tituloOriginal": "2026’s Best Games Showed AI For The Villain It Truly Is",
+    "traduzido": true,
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
+    "data": "2026-12-28",
+    "link": "https://www.gamespot.com/articles/2026s-best-games-showed-ai-for-the-villain-it-truly-is/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/AI-Villain.jpg?w=300",
+    "destaque": false,
+    "sigla": "2B",
+    "tema": "tema-f"
+  },
+  {
     "id": "69b2afd8-9b06-4fb6-8431-6cc2f49f4772",
-    "titulo": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
-    "resumo": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\"",
+    "titulo": "Médicos de emergência dizem que querem que as missões violentas em hospitais sejam removidas do GTA 6 em carta à Rockstar",
+    "resumo": "O American College of Emergency Physicians (ACEP) pediu à Rockstar Games que removesse do GTA 6 as missões violentas que envolvem profissionais de saúde e que designasse os hospitais de Vice City como \"ambientes protegidos\".",
     "tituloOriginal": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
-    "traduzido": false,
+    "traduzido": true,
     "categoria": "lancamento",
     "categoriaLabel": "Lançamento",
     "fonte": "IGN",
     "data": "2026-12-27",
     "link": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
     "imagem": "https://assets-prd.ignimgs.com/2026/11/27/gta-6-jason-and-lucia-1795799950723.jpg",
-    "destaque": true,
+    "destaque": false,
     "sigla": "ED",
-    "tema": "tema-a"
+    "tema": "tema-b"
   },
   {
     "id": "398c9723-1eb7-4b03-9eea-54ecc0ce64c6",
-    "titulo": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
-    "resumo": "Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company \"pathetic\" and \"embarrassing,\" only to realize she \"got phished by a phony\" link.",
+    "titulo": "Doja Cat pede desculpas à Square Enix depois de fazer uma série de publicações chamando o estúdio de \"patético\"",
+    "resumo": "Doja Cat pediu desculpas à Square Enix depois de ter feito uma série de publicações chamando a empresa de jogos de \"patética\" e \"constrangedora\", apenas para depois perceber que havia \"caído em um golpe de phishing por causa de um link falso\".",
     "tituloOriginal": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
-    "traduzido": false,
+    "traduzido": true,
     "categoria": "lancamento",
     "categoriaLabel": "Lançamento",
     "fonte": "IGN",
@@ -29,14 +61,14 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/12/27/doja-cat-1798407491035.png",
     "destaque": false,
     "sigla": "DC",
-    "tema": "tema-b"
+    "tema": "tema-c"
   },
   {
     "id": "3de06392-e6d2-45fa-b912-781b65e2892b",
-    "titulo": "Avengers: Doomsday Keeps Top Spot in Theaters at $1.5 Billion Total but Falls Behind Spider-Man in Weekend 2 at the Box Office",
-    "resumo": "Avengers: Doomsday kept its top spot in theaters after reaching an estimated $1.5 billion worldwide in its second weekend but has fallen behind the pace set by Spider-Man: Brand New Day earlier this year.",
+    "titulo": "Vingadores: Doomsday continua em primeiro lugar nos cinemas, com um total de US$ 1,5 bilhão, mas fica atrás do Homem-Aranha no segundo fim de semana nas bilheterias",
+    "resumo": "Vingadores: Dia do Juízo Final manteve o primeiro lugar nos cinemas depois de atingir cerca de US$ 1,5 bilhão em todo o mundo em seu segundo fim de semana, mas ficou para trás em relação ao ritmo estabelecido por Homem-Aranha: Um Novo Dia no início deste ano.",
     "tituloOriginal": "Avengers: Doomsday Keeps Top Spot in Theaters at $1.5 Billion Total but Falls Behind Spider-Man in Weekend 2 at the Box Office",
-    "traduzido": false,
+    "traduzido": true,
     "categoria": "lancamento",
     "categoriaLabel": "Lançamento",
     "fonte": "IGN",
@@ -45,7 +77,7 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/12/21/avengersdoomsday-blogroll-01-1797877057845.jpg",
     "destaque": false,
     "sigla": "AD",
-    "tema": "tema-c"
+    "tema": "tema-d"
   },
   {
     "id": "9c1e0185-28fb-44aa-a4f3-3f487e930c4a",
@@ -61,30 +93,14 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/12/27/daily-deals-12-27-26-1798394969600.png",
     "destaque": false,
     "sigla": "TB",
-    "tema": "tema-d"
-  },
-  {
-    "id": "d26f073d-289d-403d-8c38-6747594e89ac",
-    "titulo": "Robert Downey Jr. publica a lista de presentes de Natal do Doutor Destino, e agora os fãs acham que sabem quem faz parte do elenco de Vingadores: Guerras Secretas",
-    "resumo": "Robert Downey Jr. causou um alvoroço na internet depois de publicar a lista de presentes de Natal do Doutor Destino, dando a entender que ele está de olho em personagens como Miles Morales, Blade, Mefisto, Thanos e outros antes de Vingadores: Guerra Secreta.",
-    "tituloOriginal": "Robert Downey Jr. Posts Doctor Doom's Christmas List, and Now Fans Think They Know Avengers: Secret Wars' Cast",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-27",
-    "link": "https://www.ign.com/articles/robert-downey-jr-posts-doctor-dooms-christmas-list-and-now-fans-think-they-know-avengers-secret-wars-cast",
-    "imagem": "https://assets-prd.ignimgs.com/2026/08/15/doomthumb-1786767136045.png",
-    "destaque": false,
-    "sigla": "RD",
     "tema": "tema-e"
   },
   {
     "id": "1978495",
-    "titulo": "The Scariest Part Of Control Resonant Is A Man",
-    "resumo": "This story is part of GameSpot’s Best Of 2026 celebration, in which we look back on our favorite games, moments, characters, and more.\nRemedy Entertainment have been making horror games, and things adjacent to horror, fo",
+    "titulo": "A parte mais assustadora do Control Resonant é um homem",
+    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nA Remedy Entertainment tem feito jogos de terror e coisas relacionadas ao terror há",
     "tituloOriginal": "The Scariest Part Of Control Resonant Is A Man",
-    "traduzido": false,
+    "traduzido": true,
     "categoria": "atualizacao",
     "categoriaLabel": "Atualização",
     "fonte": "GameSpot",
@@ -93,7 +109,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Control-Resonant.jpg?w=300",
     "destaque": false,
     "sigla": "TS",
-    "tema": "tema-f"
+    "tema": "tema-a"
   },
   {
     "id": "2002634",
@@ -109,7 +125,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Montage.jpg?w=300",
     "destaque": false,
     "sigla": "2W",
-    "tema": "tema-b"
+    "tema": "tema-c"
   },
   {
     "id": "2007941",
@@ -125,22 +141,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/007-First-Light.jpg?w=300",
     "destaque": false,
     "sigla": "0F",
-    "tema": "tema-c"
-  },
-  {
-    "id": "2001130",
-    "titulo": "Minha aventura de jogo favorita do ano é uma que você nunca vai experimentar",
-    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nCada pessoa terá uma experiência diferente com o Big Walk. Apesar de se passar em cenários idênticos,",
-    "tituloOriginal": "My Favorite Gaming Adventure Of The Year Is One You’ll Never Experience",
-    "traduzido": true,
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-26",
-    "link": "https://www.gamespot.com/articles/my-favorite-gaming-adventure-of-the-year-is-one-youll-never-experience/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Big-Walk_6d2d00.jpg?w=300",
-    "destaque": false,
-    "sigla": "FG",
     "tema": "tema-d"
   },
   {
@@ -157,6 +157,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
     "destaque": false,
     "sigla": "EG",
-    "tema": "tema-a"
+    "tema": "tema-b"
   }
 ]
