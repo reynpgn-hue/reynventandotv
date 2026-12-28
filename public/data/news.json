@@ -1,5 +1,53 @@
 [
   {
+    "id": "69b2afd8-9b06-4fb6-8431-6cc2f49f4772",
+    "titulo": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+    "resumo": "The American College of Emergency Physicians (ACEP) has called on Rockstar Games to remove violent missions featuring health care workers from GTA 6 and designate hospitals in Vice City as \"protected environments.\"",
+    "tituloOriginal": "Emergency Doctors Say They Want Violent Hospital Missions Removed From GTA 6 in Letter to Rockstar",
+    "traduzido": false,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-27",
+    "link": "https://www.ign.com/articles/emergency-doctors-say-they-want-violent-hospital-missions-removed-from-gta-6-in-letter-to-rockstar",
+    "imagem": "https://assets-prd.ignimgs.com/2026/11/27/gta-6-jason-and-lucia-1795799950723.jpg",
+    "destaque": true,
+    "sigla": "ED",
+    "tema": "tema-a"
+  },
+  {
+    "id": "398c9723-1eb7-4b03-9eea-54ecc0ce64c6",
+    "titulo": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
+    "resumo": "Doja Cat has apologized to Square Enix after she unleashed a string of posts calling the game company \"pathetic\" and \"embarrassing,\" only to realize she \"got phished by a phony\" link.",
+    "tituloOriginal": "Doja Cat Apologizes to Square Enix After Unleashing String of Posts Calling Studio 'Pathetic'",
+    "traduzido": false,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-27",
+    "link": "https://www.ign.com/articles/doja-cat-apologizes-to-square-enix-after-unleashing-string-of-posts-calling-studio-pathetic",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/27/doja-cat-1798407491035.png",
+    "destaque": false,
+    "sigla": "DC",
+    "tema": "tema-b"
+  },
+  {
+    "id": "3de06392-e6d2-45fa-b912-781b65e2892b",
+    "titulo": "Avengers: Doomsday Keeps Top Spot in Theaters at $1.5 Billion Total but Falls Behind Spider-Man in Weekend 2 at the Box Office",
+    "resumo": "Avengers: Doomsday kept its top spot in theaters after reaching an estimated $1.5 billion worldwide in its second weekend but has fallen behind the pace set by Spider-Man: Brand New Day earlier this year.",
+    "tituloOriginal": "Avengers: Doomsday Keeps Top Spot in Theaters at $1.5 Billion Total but Falls Behind Spider-Man in Weekend 2 at the Box Office",
+    "traduzido": false,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-27",
+    "link": "https://www.ign.com/articles/avengers-doomsday-keeps-top-spot-in-theaters-at-15-billion-total-but-falls-behind-spider-man-in-weekend-2-at-the-box-office",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/21/avengersdoomsday-blogroll-01-1797877057845.jpg",
+    "destaque": false,
+    "sigla": "AD",
+    "tema": "tema-c"
+  },
+  {
     "id": "9c1e0185-28fb-44aa-a4f3-3f487e930c4a",
     "titulo": "As melhores ofertas de hoje: Metroid Ravenous, Konosuba – 3ª temporada em Blu-ray, Control Resonant e muito mais",
     "resumo": "",
@@ -11,9 +59,9 @@
     "data": "2026-12-27",
     "link": "https://www.ign.com/articles/best-deals-for-december-27-2026",
     "imagem": "https://assets-prd.ignimgs.com/2026/12/27/daily-deals-12-27-26-1798394969600.png",
-    "destaque": true,
+    "destaque": false,
     "sigla": "TB",
-    "tema": "tema-a"
+    "tema": "tema-d"
   },
   {
     "id": "d26f073d-289d-403d-8c38-6747594e89ac",
@@ -29,39 +77,23 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/08/15/doomthumb-1786767136045.png",
     "destaque": false,
     "sigla": "RD",
-    "tema": "tema-b"
+    "tema": "tema-e"
   },
   {
-    "id": "9f97b0f6-c60b-4c30-b256-9e3a8d23baed",
-    "titulo": "O que esperar do Xbox em 2027",
-    "resumo": "Fable, Project Helix, Fallout 3 Remaster e The Elder Scrolls 6: Sentinel. Veja o que esperar do Xbox em 2027.",
-    "tituloOriginal": "What to Expect From Xbox in 2027",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
+    "id": "1978495",
+    "titulo": "The Scariest Part Of Control Resonant Is A Man",
+    "resumo": "This story is part of GameSpot’s Best Of 2026 celebration, in which we look back on our favorite games, moments, characters, and more.\nRemedy Entertainment have been making horror games, and things adjacent to horror, fo",
+    "tituloOriginal": "The Scariest Part Of Control Resonant Is A Man",
+    "traduzido": false,
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
     "data": "2026-12-27",
-    "link": "https://www.ign.com/articles/what-to-expect-from-xbox-in-2027",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/18/whattoexpect-xbox-2027-blogroll-1797581652763.jpg",
+    "link": "https://www.gamespot.com/articles/the-scariest-part-of-control-resonant-is-a-man/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Control-Resonant.jpg?w=300",
     "destaque": false,
-    "sigla": "WE",
-    "tema": "tema-c"
-  },
-  {
-    "id": "22273b0b-34ae-4e9a-bcd8-d4c45942f116",
-    "titulo": "Como diabos \"O Mau Policial\" se tornou uma franquia de 34 anos e por que estou tão empolgado com o novo filme?",
-    "resumo": "O Tenente Corrupto: Tóquio chega em 2027, do lendário diretor Takashi Miike (Ichi, o Assassino, Audition). Claro que sim.",
-    "tituloOriginal": "How the Heck Did Bad Lieutenant Become a 34-Year-Old Franchise and Why Am I So Excited for the New One?",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-27",
-    "link": "https://www.ign.com/articles/how-did-bad-lieutenant-tokyo-become-a-34-year-old-franchise-and-why-am-i-so-excited",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/21/lookback-lookforward-bad-lieutenant-tokyo-blogroll-1797897280102.jpg",
-    "destaque": false,
-    "sigla": "HT",
-    "tema": "tema-d"
+    "sigla": "TS",
+    "tema": "tema-f"
   },
   {
     "id": "2002634",
@@ -77,7 +109,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/GTA-6-Montage.jpg?w=300",
     "destaque": false,
     "sigla": "2W",
-    "tema": "tema-a"
+    "tema": "tema-b"
   },
   {
     "id": "2007941",
@@ -93,23 +125,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/007-First-Light.jpg?w=300",
     "destaque": false,
     "sigla": "0F",
-    "tema": "tema-b"
-  },
-  {
-    "id": "19414293-8554-4439-98ce-683898114b62",
-    "titulo": "As melhores ofertas de hoje: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3 e muito mais",
-    "resumo": "",
-    "tituloOriginal": "The Best Deals Today: Metroid Ravenous, Dragon Quest XI S, The Art of Splatoon 3, and More",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-26",
-    "link": "https://www.ign.com/articles/best-deals-for-december-26-2026",
-    "imagem": "https://assets-prd.ignimgs.com/2022/09/06/splatoon-3-1662492917051.jpg",
-    "destaque": false,
-    "sigla": "TB",
-    "tema": "tema-e"
+    "tema": "tema-c"
   },
   {
     "id": "2001130",
@@ -125,22 +141,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Big-Walk_6d2d00.jpg?w=300",
     "destaque": false,
     "sigla": "FG",
-    "tema": "tema-c"
-  },
-  {
-    "id": "2011966",
-    "titulo": "Jason faz uma maratona de compras (roubos) no GTA 6 – Leonida Man: Episódio 4",
-    "resumo": "O Leonida Man está de volta, e finalmente chegou a hora de definir o visual dele. Junte-se a Jake, Rob e Jason enquanto eles roubam os cidadãos trabalhadores de Vice City em busca do guarda-roupa perfeito.",
-    "tituloOriginal": "Jason Goes On A Shopping (Robbing) Spree in GTA 6 – Leonida Man: Episode 4",
-    "traduzido": true,
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-26",
-    "link": "https://www.gamespot.com/videos/jason-goes-on-a-shopping-robbing-spree-in-gta-6-leonida-man-episode-4/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/LM_Chapter4_v2.jpg?w=300",
-    "destaque": false,
-    "sigla": "JG",
     "tema": "tema-d"
   },
   {
@@ -157,6 +157,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
     "destaque": false,
     "sigla": "EG",
-    "tema": "tema-f"
+    "tema": "tema-a"
   }
 ]
