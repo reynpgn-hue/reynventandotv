@@ -1,5 +1,69 @@
 [
   {
+    "id": "4a4a6ada-dfc0-4d71-a8c4-d99018d0fbcb",
+    "titulo": "Ator processa a Rockstar Games, alegando que os desenvolvedores usaram sua imagem para o personagem Boobie do GTA 6",
+    "resumo": "O ator George Anthony Richardson processou a Rockstar Games, alegando que a desenvolvedora usou sua imagem no GTA 6 para o personagem Boobie.",
+    "tituloOriginal": "Actor Sues Rockstar Games, Alleges Dev Used His Likeness for GTA 6 Character Boobie",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-29",
+    "link": "https://www.ign.com/articles/actor-sues-rockstar-games-alleges-dev-used-his-likeness-for-gta-6-character-boobie",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/28/boobie-1798502014225.png",
+    "destaque": true,
+    "sigla": "AS",
+    "tema": "tema-a"
+  },
+  {
+    "id": "2000950",
+    "titulo": "Um dos maiores sustos do ano vem de um jogo que você nunca imaginaria",
+    "resumo": "Esta história faz parte da celebração do GameSpot Best Of 2026, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nMina, a Escavadora, não é particularmente assustadora. As ruas de Ossex, seu centro c",
+    "tituloOriginal": "One Of The Year’s Best Scares Comes From A Game You Would Never Expect",
+    "traduzido": true,
+    "categoria": "atualizacao",
+    "categoriaLabel": "Atualização",
+    "fonte": "GameSpot",
+    "data": "2026-12-29",
+    "link": "https://www.gamespot.com/articles/one-of-the-years-best-scares-comes-from-a-game-you-would-never-expect/",
+    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Mina-the-Hollower.jpg?w=300",
+    "destaque": false,
+    "sigla": "OT",
+    "tema": "tema-f"
+  },
+  {
+    "id": "6ef27302-da6d-4ed9-8cf1-4fcf4aaffec1",
+    "titulo": "A Sony retira do ar o filme de Demon Slayer gerado por IA, e o criador responde",
+    "resumo": "O criador de um popular filme de Demon Slayer feito com IA se manifestou depois que a Sony Pictures interveio para que o vídeo completo de 103 minutos fosse retirado do ar.",
+    "tituloOriginal": "Sony Takes Down AI-Generated Demon Slayer Movie, Creator Responds",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-28",
+    "link": "https://www.ign.com/articles/sony-takes-down-ai-generated-demon-slayer-movie-creator-responds",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/28/demon-slayer-ai-movie-1798498023011.png",
+    "destaque": false,
+    "sigla": "ST",
+    "tema": "tema-b"
+  },
+  {
+    "id": "4fb88eef-61aa-4dfe-83a8-c48a7ced736d",
+    "titulo": "Robert Eggers não tem interesse em um filme de Dark Souls ou Bloodborne, apesar de os fãs quererem que ele dirija um",
+    "resumo": "Robert Eggers sabe que você quer que ele faça um filme de Dark Souls ou Bloodborne, mas ele não está particularmente interessado.",
+    "tituloOriginal": "Robert Eggers Has No Interest in a Dark Souls or Bloodborne Movie, Despite Fans Wanting Him to Direct One",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-28",
+    "link": "https://www.ign.com/articles/robert-eggers-has-no-interest-in-a-dark-souls-or-bloodborne-movie-despite-fans-wanting-him-to-direct-one",
+    "imagem": "https://assets-prd.ignimgs.com/2021/07/08/1280x720-6e3-1441008848228jpg-9b3dfc-1625749927174.jpg",
+    "destaque": false,
+    "sigla": "RE",
+    "tema": "tema-c"
+  },
+  {
     "id": "aff3cbff-f299-47ba-b08f-ae3a7e2a5df5",
     "titulo": "A estreia da série Harry Potter atrai 46,8 milhões de espectadores nos primeiros 3 dias, quebrando os recordes da HBO",
     "resumo": "A estreia da série Harry Potter da HBO atraiu um número inacreditável de 46,8 milhões de espectadores em seus primeiros três dias, superando os recordes anteriores da emissora.",
@@ -11,9 +75,9 @@
     "data": "2026-12-28",
     "link": "https://www.ign.com/articles/harry-potter-series-premiere-conjures-468-million-viewers-in-first-3-days-destroying-hbo-records",
     "imagem": "https://assets-prd.ignimgs.com/2026/12/28/harry-potter-series-1798492565951.png",
-    "destaque": true,
+    "destaque": false,
     "sigla": "HP",
-    "tema": "tema-a"
+    "tema": "tema-d"
   },
   {
     "id": "08072718-8564-405a-9587-4b7cccc884a9",
@@ -29,54 +93,6 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/12/01/paramountfall-1796157162087.jpg",
     "destaque": false,
     "sigla": "S5",
-    "tema": "tema-b"
-  },
-  {
-    "id": "ea0ef327-f2c3-49e7-94ad-662a7f0750ee",
-    "titulo": "Economize 50% no headset gamer sem fio ASUS ROG Pelta com drivers de 50 mm e conectividade de três modos",
-    "resumo": "O melhor headset gamer sem fio por menos de US$ 100.",
-    "tituloOriginal": "Save 50% Off the ASUS ROG Pelta Wireless Gaming Headset With 50mm Drivers and Tri-Mode Connectivity",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-28",
-    "link": "https://www.ign.com/articles/asus-rog-pelta-wireless-gaming-headset-deal-december-2026",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/28/asusrogpelta-1798488813451.jpg",
-    "destaque": false,
-    "sigla": "S5",
-    "tema": "tema-c"
-  },
-  {
-    "id": "e8fb9aba-81bc-48f8-9f35-b77ab4631c8f",
-    "titulo": "Melhor do que a Black Friday: a promoção de fim de ano do Audible agora oferece 4 meses de assinatura paga por US$ 0,99/mês",
-    "resumo": "Você também ganha US$ 20 em créditos bônus do Audible para usar na sua próxima compra de audiolivro.",
-    "tituloOriginal": "Better Than Black Friday: The Audible Holiday Sale Now Gives You 4 Months of Paid Membership for $0.99/mo",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-28",
-    "link": "https://www.ign.com/articles/audible-holiday-sale-2026",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/07/amazonaudible-1796687421540.jpg",
-    "destaque": false,
-    "sigla": "BT",
-    "tema": "tema-d"
-  },
-  {
-    "id": "7ec7134f-68b9-4ce6-8860-4bd07a04b213",
-    "titulo": "O ator de Dexter, Michael C. Hall, diz que o final da 4ª temporada teria sido um desfecho perfeito para a série",
-    "resumo": "O ator de Dexter, Michael C. Hall, acredita que o final da 4ª temporada teria sido um encerramento perfeito para toda a série.",
-    "tituloOriginal": "Dexter Actor Michael C. Hall Says Season 4 Finale Would've Been a Perfect Ending for the Series",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-28",
-    "link": "https://www.ign.com/articles/dexter-actor-michael-c-hall-says-season-4-finale-wouldve-been-a-perfect-ending-for-the-series",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/28/323-4-135078-02-1920x1080-23013-1920x1080-1-1798483947301.jpg",
-    "destaque": false,
-    "sigla": "DA",
     "tema": "tema-e"
   },
   {
@@ -93,7 +109,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Rhythm-Heaven-Groove-Letter-A.jpg?w=300",
     "destaque": false,
     "sigla": "RH",
-    "tema": "tema-a"
+    "tema": "tema-b"
   },
   {
     "id": "2002935",
@@ -109,22 +125,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/superlative_favorite_side_character_SITE.jpg?w=300",
     "destaque": false,
     "sigla": "GB",
-    "tema": "tema-c"
-  },
-  {
-    "id": "2002678",
-    "titulo": "Call of Duty: Modern Warfare 4 é o melhor jogo Far Cry que a Ubisoft nunca fez",
-    "resumo": "Esta história faz parte da celebração do Melhor de 2026 do GameSpot, na qual relembramos nossos jogos, momentos, personagens favoritos e muito mais.\nQuando Far Cry 3 foi lançado pela primeira vez em 2012, no final da sétima geração de consoles",
-    "tituloOriginal": "Call Of Duty: Modern Warfare 4 Is The Best Far Cry Game Ubisoft Never Made",
-    "traduzido": true,
-    "categoria": "atualizacao",
-    "categoriaLabel": "Atualização",
-    "fonte": "GameSpot",
-    "data": "2026-12-28",
-    "link": "https://www.gamespot.com/articles/call-of-duty-modern-warfare-4-is-the-best-far-cry-game-ubisoft-never-made/",
-    "imagem": "https://www.gamespot.com/wp-content/uploads/2026/12/Call-of-Dutt-MW4.jpg?w=300",
-    "destaque": false,
-    "sigla": "CD",
     "tema": "tema-d"
   },
   {
@@ -141,7 +141,7 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/11/PoGo-Tropical-Paradise.jpg?w=300",
     "destaque": false,
     "sigla": "PD",
-    "tema": "tema-f"
+    "tema": "tema-a"
   },
   {
     "id": "1518834",
@@ -157,6 +157,6 @@
     "imagem": "https://www.gamespot.com/wp-content/uploads/2026/09/Epic-Games.jpg?w=300",
     "destaque": false,
     "sigla": "EG",
-    "tema": "tema-b"
+    "tema": "tema-c"
   }
 ]
