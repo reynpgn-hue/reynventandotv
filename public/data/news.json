@@ -1,5 +1,37 @@
 [
   {
+    "id": "4413c730-f8db-4336-a2b0-a11e0360ddda",
+    "titulo": "Michael C. Hall teve que parar de assistir a \"Dexter: Pecado Original\" porque era \"estranho\" ver alguém o imitando",
+    "resumo": "O ator de Dexter, Michael C. Hall, revelou que parou de assistir à série prequel Dexter: Pecado Original porque era muito \"estranho\" ver outra pessoa imitando-o.",
+    "tituloOriginal": "Michael C. Hall Had to Stop Watching Dexter: Original Sin Because It Was 'Weird' to See Someone Imitating Him",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-29",
+    "link": "https://www.ign.com/articles/michael-c-hall-had-to-stop-watching-dexter-original-sin-because-it-was-weird-to-see-someone-imitating-him",
+    "imagem": "https://assets-prd.ignimgs.com/2024/12/10/g5sv25jfupxg-1733862042450.jpg",
+    "destaque": true,
+    "sigla": "MH",
+    "tema": "tema-a"
+  },
+  {
+    "id": "a420afcb-6718-4874-9172-c4dd555e6e15",
+    "titulo": "Documentos do processo do GTA 6 revelam e-mails da Rockstar para o ator que está processando a empresa por causa da semelhança com Boobie Ike",
+    "resumo": "Documentos judiciais trouxeram novas informações sobre o processo do ator George Anthony Richardson contra a Rockstar Games em relação ao personagem Boobie Ike no GTA 6.",
+    "tituloOriginal": "GTA 6 Lawsuit Documents Reveal Rockstar Emails to Actor Suing Over Boobie Ike Likeness",
+    "traduzido": true,
+    "categoria": "lancamento",
+    "categoriaLabel": "Lançamento",
+    "fonte": "IGN",
+    "data": "2026-12-29",
+    "link": "https://www.ign.com/articles/gta-6-lawsuit-documents-reveal-rockstar-emails-to-actor-suing-over-boobie-ike-likeness",
+    "imagem": "https://assets-prd.ignimgs.com/2026/12/29/officialscreenshots-gtavi-promotionalwebsite-boobieike-ss2-1798583538406.jpg",
+    "destaque": false,
+    "sigla": "GL",
+    "tema": "tema-b"
+  },
+  {
     "id": "62909b8b-b28f-45f2-893a-a051f9302de2",
     "titulo": "Dave Filoni insiste que o retorno dos personagens de The Clone Wars e Star Wars Rebels não significa que Star Wars esteja sendo cauteloso",
     "resumo": "O chefe de Star Wars, Dave Filoni, não concorda com os críticos que acham que a franquia depende demais de personagens e histórias antigas.",
@@ -11,9 +43,9 @@
     "data": "2026-12-29",
     "link": "https://www.ign.com/articles/dave-filoni-insists-returning-to-clone-wars-and-rebels-characters-doesnt-mean-star-wars-is-playing-it-safe",
     "imagem": "https://assets-prd.ignimgs.com/2023/10/13/ahsokafinale-blogroll-1697155213632.jpg",
-    "destaque": true,
+    "destaque": false,
     "sigla": "DF",
-    "tema": "tema-a"
+    "tema": "tema-c"
   },
   {
     "id": "6b41f36a-4caa-4b00-a531-3ff4e505c409",
@@ -29,7 +61,7 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/12/18/avengersdoomsday-blogroll-04-1797629431665.jpg",
     "destaque": false,
     "sigla": "ME",
-    "tema": "tema-b"
+    "tema": "tema-d"
   },
   {
     "id": "f2dbe908-fbe0-48c2-923a-09811762826c",
@@ -45,38 +77,6 @@
     "imagem": "https://assets-prd.ignimgs.com/2026/11/12/tlg-vod5-oo-1794514532896.png",
     "destaque": false,
     "sigla": "ZO",
-    "tema": "tema-c"
-  },
-  {
-    "id": "7e6d20f2-e2df-4795-843e-0f12a9859d3d",
-    "titulo": "Economize 56% na enorme TV TCL QM8L 4K de 98\" de 2026 com tecnologia Super Quantum Dot",
-    "resumo": "Se você está buscando uma tela com tamanho próximo de 100\", esta é uma das melhores TVs que você pode comprar.",
-    "tituloOriginal": "Save 56% Off the Massive 2026 98\" TCL QM8L 4K TV With Super Quantum Dot Technology",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-29",
-    "link": "https://www.ign.com/articles/tcl-qm8l-sqd-mini-led-tv-deal-december-2026",
-    "imagem": "https://assets-prd.ignimgs.com/2026/12/29/tclqm8l-1798569150917.jpg",
-    "destaque": false,
-    "sigla": "S5",
-    "tema": "tema-d"
-  },
-  {
-    "id": "57a29648-7b56-493a-8ed1-1e92a303a3d5",
-    "titulo": "Ganhe US$ 100 de desconto no Apple Watch Series 12 antes do Ano Novo",
-    "resumo": "Mantenha o foco nas suas resoluções para 2027 com o smartwatch mais recente da Apple.",
-    "tituloOriginal": "Score $100 Off the Apple Watch Series 12 Ahead of the New Year",
-    "traduzido": true,
-    "categoria": "lancamento",
-    "categoriaLabel": "Lançamento",
-    "fonte": "IGN",
-    "data": "2026-12-29",
-    "link": "https://www.ign.com/articles/apple-watch-deal-december-2026",
-    "imagem": "https://assets-prd.ignimgs.com/2026/11/23/applewatch12brown-1795470997597.jpg",
-    "destaque": false,
-    "sigla": "S$",
     "tema": "tema-e"
   },
   {
