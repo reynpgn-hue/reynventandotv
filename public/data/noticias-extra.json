@@ -1,263 +1,263 @@
 {
-  "atualizadoEm": "2026-12-30T07:17:14.324Z",
+  "atualizadoEm": "2026-12-30T19:54:06.642Z",
   "categorias": {
     "tecnologia": [
       {
-        "id": "e6bd7b90a3fb0c56898f16689d739337",
-        "titulo": "Notificações de multas de trânsito chegarão pelo celular a partir de 1º de janeiro; entenda",
-        "resumo": "Mudança vale para infrações registradas a partir de 1º de janeiro de 2027 e altera a forma de comunicação com proprietários e condutores",
-        "link": "https://www.abcmais.com/pais/notificacoes-de-multas-de-transito-chegarao-pelo-celular-a-partir-de-1o-de-janeiro-entenda/",
-        "imagem": "https://midia.gruposinos.com.br/_midias/jpg/2014/10/20/tr__nsito-441731.jpg",
-        "fonte": "Abc+",
-        "data": "2026-12-29"
-      },
-      {
-        "id": "9c354b5d5a845e91ef82171fd52073d2",
-        "titulo": "Motoristas cadastrados no app CNH do Brasil receberão multas pelo celular a partir de 2027",
-        "resumo": "A partir de 1º de janeiro, os avisos sobre infrações passarão a ser disponibilizados exclusivamente em formato digital para quem tem o aplicativo",
-        "link": "https://diariogaucho.clicrbs.com.br/dia-a-dia/noticia/2026/12/motoristas-cadastrados-no-app-cnh-do-brasil-receberao-multas-pelo-celular-a-partir-de-2027-cmy91meit00kw017uohithssv.html",
-        "imagem": "https://www.rbsdirect.com.br/filestore/9/1/3/2/4/2/6_172610c037c3ff1/6242319_6b23cc364066566.jpg?w=100",
-        "fonte": "Diario Gaucho",
-        "data": "2026-12-29"
-      },
-      {
-        "id": "01418ac9eec84c7b58172f6f6a70ebc2",
-        "titulo": "LG anuncia notebook gamer de 17\" mais leve do mundo com RTX 5060",
-        "resumo": "O mercado de notebooks tem recebido modelos incrivelmente leves já há alguns anos; o ASUS Zenbook A14 chegou pesando menos de 1 kg em 2025, por exemplo. Agora, até mesmo modelos com tela consideravelmente maiores,…",
-        "link": "https://canaltech.com.br/notebook/lg-anuncia-notebook-gamer-de-17-mais-leve-do-mundo-com-rtx-5060/",
-        "imagem": "https://tl.ctcdn.com.br/uqv09Nr88DI9GYs_u2L30Lh4aBY=/1200x675/smart/filters:format(webp):quality(85)/0d6cda13-2127-403b-8a09-e5bb6e0c6207.jpg",
-        "fonte": "Canaltech",
-        "data": "2026-12-29"
-      },
-      {
-        "id": "4ff765ff89de262a18431f35a8e21226",
-        "titulo": "Google confirma roubo de códigos de dois modelos de inteligência artificial do Gemini",
-        "resumo": "Invasor explorou vulnerabilidade associada às credenciais de um funcionário; extensão do vazamento ainda não foi divulgada pela empresa",
-        "link": "https://veja.abril.com.br/tecnologia/google-confirma-roubo-de-codigos-de-dois-modelos-de-inteligencia-artificial-do-gemini/",
-        "imagem": "https://veja.abril.com.br/wp-content/uploads/2026/04/GettyImages-2264430614.jpg",
-        "fonte": "Veja",
-        "data": "2026-12-29"
-      },
-      {
-        "id": "887ce1cd6902bb0eb0692da05ad98b4d",
-        "titulo": "Brinquedos com inteligência artificial ganham popularidade na China, apesar dos riscos à segurança",
-        "resumo": "Ann Ye mora na cidade chinesa de Hangzhou e comprou para o filho de cinco anos um bichinho de pelúcia verde equipado com inteligência artificial (IA), na esperança de que o brinquedo oferecesse respostas úteis ao…",
-        "link": "https://oglobo.globo.com/cultura/noticia/2026/12/29/brinquedos-com-inteligencia-artificial-ganham-popularidade-na-china-apesar-dos-riscos-a-seguranca.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/uZpCBqRGjc5syhO80QwylenwjxI=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/p/z/wBAw63SNWjA82dOI7djQ/afp-20261223-e38f7t4-v1-midres-chinatechnologyaitoys.jpg",
+        "id": "aaadffbc22bb25c6071b585b85413a03",
+        "titulo": "Google aposta em laboratório para criar próximo sucesso de IA",
+        "resumo": "Simon Tokumine, executivo sênior de produtos do Google, costumava enviar e-mails para si mesmo todo fim de noite com lembretes e pensamentos dispersos. As mensagens se acumulavam na caixa de entrada e muitas vezes…",
+        "link": "https://oglobo.globo.com/economia/tecnologia/noticia/2026/12/30/google-aposta-em-laboratorio-para-criar-proximo-sucesso-de-ia.ghtml",
+        "imagem": "https://s2-oglobo.glbimg.com/vm2kxSU0IPiLyZPPcRQxKdANqMc=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2026/C/S/da1AUWQeKvaRzzo4r28Q/469691013.jpg",
         "fonte": "O Globo",
+        "data": "2026-12-30"
+      },
+      {
+        "id": "e410d99563641b19bf6425d1215b0c0f",
+        "titulo": "Hackers roubam códigos de dois dos modelos de inteligência artificial mais poderosos do Google",
+        "resumo": "Alphabet confirma invasão no Natal que copiou códigos do Gemini 4 Hydrogen e Carbon em testes, sem afetar dados de usuários!",
+        "link": "https://www.mundoconectado.com.br/google/hackers-roubam-codigos-de-dois-dos-modelos-de-inteligencia-artificial-mais-poderosos-do-google/",
+        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/hackers-roubam-codigos-de-dois-dos-modelos-de-inteligencia-artificial-mais-poderosos-do-google-cover-640x400.jpg",
+        "fonte": "Mundo Conectado",
+        "data": "2026-12-30"
+      },
+      {
+        "id": "f85718c2760463c7490586b9cd42b32c",
+        "titulo": "iPhone mais barato da Apple poderá ganhar recurso de câmera dos modelos premium",
+        "resumo": "Rumor aponta que o iPhone 18e pode ganhar botão Controle da Câmera, Dynamic Island, tela de 6,3 polegadas e chassi redesenhado!",
+        "link": "https://www.mundoconectado.com.br/apple/iphone-mais-barato-da-apple-podera-ganhar-recurso-de-camera-dos-modelos-premium/",
+        "imagem": "https://www.mundoconectado.com.br/wp-content/uploads/2026/12/01-iphone-mais-barato-da-apple-podera-ganhar-recurso-de-camera-dos-modelos-premium-cover-640x400.jpg",
+        "fonte": "Mundo Conectado",
+        "data": "2026-12-30"
+      },
+      {
+        "id": "ecd4d0ba3e7a3242137b3f760f191bf9",
+        "titulo": "Google impediu intrusão cibernética em ambiente de teste de IA durante o Natal; FBI investiga",
+        "resumo": "Google impediu intrusão cibernética em ambiente de teste de IA durante o Natal; FBI investiga",
+        "link": "https://www.dgabc.com.br/Noticia/4376954/google-impediu-intrusao-cibernetica-em-ambiente-de-teste-de-ia-durante-o-natal-fbi-investiga",
+        "imagem": "https://www.dgabc.com.br/img/ImagemPadrao.jpg",
+        "fonte": "Diário Do Grande Abc",
         "data": "2026-12-29"
       },
       {
-        "id": "f1f1429142d6dc1b37ca15f6f0b59e74",
-        "titulo": "Produtor rural controla 1.720 hectares de lavouras pelo celular no ES",
-        "resumo": "Com a Internet das Coisas, produtor aciona irrigação a distância e recebe alertas de falhas em cinco municípios capixabas",
-        "link": "https://tribunaonline.com.br/economia/tribunaagro/internet-das-coisas-irrigacao-es/",
-        "imagem": "https://media.tribunaonline.com.br/wp-content/uploads/2026/12/NOVO-PADRAO-SITE-1200-x-745-px-2026-12-29T145246.792.jpg",
-        "fonte": "Tribuna Online",
+        "id": "9bf75252b9ab29db147cda930b89fee0",
+        "titulo": "Transcat anuncia saída de diretor de tecnologia e acordo de rescisão",
+        "resumo": "",
+        "link": "https://br.investing.com/news/sec-filings/transcat-anuncia-saida-de-diretor-de-tecnologia-e-acordo-de-rescisao-93CH-2162479",
+        "imagem": "https://content-media.investing.com/news/moved_LYNXMPEM4416N_1200_L.jpg",
+        "fonte": "Investing Brasil",
         "data": "2026-12-29"
       },
       {
-        "id": "929f39d80114dba0d0e2683e523aea1a",
-        "titulo": "Congresso dos EUA convoca Zuckerberg, Musk e Altman para audiência sobre inteligência artificial",
-        "resumo": "Líderes de gigantes da tecnologia prestarão depoimento em 9 de fevereiro diante da nova maioria democrata na Câmara dos Representantes",
-        "link": "https://www.brasil247.com/tecnologia-e-ia/congresso-dos-eua-convoca-zuckerberg-musk-e-altman-para-audiencia-sobre-inteligencia-artificial/",
-        "imagem": "https://www.brasil247.com/wp-content/uploads/2026/12/20260427190440_a0b29756805055aeb8cda836e05ade132ac3a6d51336ea580ee09a69a049e8cc-pauta.jpg",
-        "fonte": "Brasil 247",
+        "id": "7f81e1353664aaadf45d91e2392b8df3",
+        "titulo": "Celular poderá detectar mosquito-da-dengue pelo som das asas",
+        "resumo": "Imagine identificar a presença do mosquito-da-dengue utilizando apenas o microfone do celular. A possibilidade, que até pouco tempo poderia parecer coisa de ficção científica, está sendo desenvolvida...",
+        "link": "https://correiodoestado.com.br/cidades/2026/12/29/celular-podera-detectar-mosquito-da-dengue-pelo-som-das-asas.html",
+        "imagem": "https://cdn1.correiodoestado.com.br/Folder/2026/12/18233c50-97e7-46de-ae66-ed07cfdc0430/conversions/capa-mosquito-dengue-1200x675-large.webp",
+        "fonte": "Correiodoestado Br",
+        "data": "2026-12-29"
+      },
+      {
+        "id": "400e0fc2da9d1ebee30560267a800bcb",
+        "titulo": "Hacker copia código de modelos de IA de ponta do Google em ataque cibernético",
+        "resumo": "O FBI está investigando um ataque cibernético contra o Google, no qual um hacker roubou códigos de dois dos modelos de inteligência artificial mais avançados da empresa. A situação expõe a vulnerabilidade das maiores…",
+        "link": "https://redir.folha.com.br/redir/online/tec/rss091/*https://c-level.folha.uol.com.br/ia/2026/12/hacker-copia-codigo-de-modelos-de-ia-de-ponta-do-google-em-ataque-cibernetico.shtml",
+        "imagem": "https://f.i.uol.com.br/fotografia/2026/12/29/17985804586b3428ea603c4_1798580458_3x2_rt.jpg",
+        "fonte": "Folha",
         "data": "2026-12-29"
       }
     ],
     "filmes": [
       {
-        "id": "b118e6ff77a0ddc81888f6b790990ba9",
-        "titulo": "Vingadores: Doutor Destino supera Homem-Aranha e mantém desempenho expressivo em bilheteria",
-        "resumo": "O filme continua desafiando as avaliações ruins da crítica O post Vingadores: Doutor Destino supera Homem-Aranha e mantém desempenho expressivo em bilheteria apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/vingadores-doutor-destino-supera-homem-aranha-e-mantem-desempenho-expressivo-em-bilheteria/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261223-versao-estendida-de-vingadores-doutor-destino.jpg",
-        "fonte": "O Vício",
-        "data": "2026-12-29"
+        "id": "48253153fcca0a1555b03c55dcf41cd8",
+        "titulo": "FILMES Nova regra da Cota de Tela exclui exibições nacionais em sessões antes das 13h",
+        "resumo": "O presidente Luiz Inácio Lula da Silva assinou um decreto que altera as regras da Cota de Tela para 2027, mecanismo que obriga cinemas comerciais a reservar parte de sua programação para filmes brasileiros. A medida…",
+        "link": "https://www.diariodecuiaba.com.br/ilustrado/filmes-nova-regra-da-cota-de-tela-exclui-exibicoes-nacionais-em-sessoes-antes-das-13h/769786",
+        "imagem": "http://www.diariodecuiaba.com.br/images/logo-sharer.png",
+        "fonte": "Diariodecuiaba",
+        "data": "2026-12-30"
       },
       {
-        "id": "1deb7992b4990afb119301b19360367a",
-        "titulo": "Willem Dafoe exalta Homem-Aranha e comenta sobre sua trajetória em filmes de super-heróis",
-        "resumo": "Ator ficou marcado como Duende Verde na franquia de Sam Raimi O post Willem Dafoe exalta Homem-Aranha e comenta sobre sua trajetória em filmes de super-heróis apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/willem-dafoe-exalta-homem-aranha-e-comenta-sobre-sua-trajetoria-em-filmes-de-super-herois/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261229-ovicio-dafoe-aranha.jpg",
-        "fonte": "O Vício",
-        "data": "2026-12-29"
+        "id": "a14484ce212226313d056c05d617229f",
+        "titulo": "Sessão da Tarde hoje: que filme passa na TV Globo quarta, 30/12/2026",
+        "resumo": "Um filme de comédia vai passar na Sessão da Tarde hoje, quarta, 30 de dezembro de 2026, (30/12/2026) às 15h30 (horário de Brasília), na TV Globo",
+        "link": "https://www.opovo.com.br/vidaearte/2026/12/30/sessao-da-tarde-hoje-que-filme-passa-na-tv-globo-quarta-30-12-2026.html",
+        "imagem": "https://www.opovo.com.br/_midias/jpg/2026/12/27/materias__30_-43415057.jpg",
+        "fonte": "O Povo",
+        "data": "2026-12-30"
       },
       {
-        "id": "11f18782a8c4f291fd926cef8229c554",
-        "titulo": "‘As Novas Desventuras de Cliff Booth’: Netflix ALTERA cena criticada por suposto uso de IA em filme de David Fincher",
-        "resumo": "Dois caubóis simplesmente desapareceram do novo filme de David Fincher na Netflix. ‘As Novas Desventuras de Cliff Booth’ (The Further Mis-Adventures of Cliff Booth) chegou ao catálogo da plataforma em 23 de dezembro,…",
-        "link": "https://cinepop.com.br/as-novas-desventuras-de-cliff-booth-netflix-altera-cena-criticada-por-suposto-uso-de-ia-em-filme-de-david-fincher-780733/",
-        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/09/cliff-booth-1.jpg",
+        "id": "d77171a4e2fd2c23edf3934f3a61b694",
+        "titulo": "Os 10 Piores Filmes de 2026",
+        "resumo": "Nem só de bons filmes vive o cinema – e 2026 trouxe uma quantidade considerável de produções que falharam em conquistar o público e/ou a crítica. Desde as promessas de ‘Vingadores: Doutor Destino’ até a risível…",
+        "link": "https://cinepop.com.br/os-10-piores-filmes-de-2026-780114/",
+        "imagem": "https://cinepop.com.br/wp-content/uploads/2026/10/vingadores-doutor-destino-150x79.jpg",
         "fonte": "Cinepop",
-        "data": "2026-12-29"
+        "data": "2026-12-30"
       },
       {
-        "id": "aa9b6301214b808c90ca2026f20716ff",
-        "titulo": "É assim que Richard Gere e a esposa, Alejandra, decoraram sua casa de madeira: um refúgio que parece ter saído de um filme de Natal, com duas árvores de Natal naturais, luzes aconchegantes e o vermelho clássico",
-        "resumo": "Richard Gere, aos 77 anos, prova cada vez mais que seus talentos ultrapassam a atuação. O astro ...",
-        "link": "https://www.terra.com.br/diversao/gente/e-assim-que-richard-gere-e-a-esposa-alejandra-decoraram-sua-casa-de-madeira-um-refugio-que-parece-ter-saido-de-um-filme-de-natal-com-duas-arvores-de-natal-naturais-luzes-aconchegantes-e-o-vermelho-classico,6abae96ce7ab18532a4a961b6dbf9fdff5cdfrmb.html",
-        "imagem": "https://p2.trrsf.com/image/fget/cf/1200/900/middle/images.terra.com/2026/12/29/173593208-1c2ca9279f3f1c85-1400x823-2.jpg",
-        "fonte": "Terra",
-        "data": "2026-12-29"
+        "id": "39c3b0c4c88e856db3bb41805d938ec7",
+        "titulo": "'Sócrates Brasileiro' ganha novo trailer e revisita trajetória do ídolo do Corinthians no Globoplay",
+        "resumo": "A série documental ''Sócrates Brasileiro'', dirigida por Walter Salles (“Ainda Estou Aqui”), acaba de ganhar um novo trailer. Disponível no Globoplay, a produção revisita a vida e o legado de um dos personagens mais…",
+        "link": "https://www.ouniversodatv.com/2026/12/socrates-brasileiro-ganha-novo-trailer.html",
+        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhOR-nYzXCee2Etr_PfCRvFIkDV4GR52hkl2lUAslDLw2ia4ee449Zc8ya6jBrMd7WoTORFeecAZZwcqdbUKP0K_hMaHejTG1FhTXlVygvYFwhbdboaOUul-6BDBT0kynGkMD3AeqQN-Pfzn7Me3XYvWxZVb67vfBedYnIL9Gqk_KyDX6HczW_FMg_FMvtC/s72-w640-h430-c/Jorge%20Arau%CC%81jo_Folhapress.jpg",
+        "fonte": "O Universo Da Tv",
+        "data": "2026-12-30"
       },
       {
-        "id": "68c1b538e54bb08ff44ba78fd84cb833",
-        "titulo": "Filme sobre Dona Ivone Lara tem Glória Pires e Seu Jorge, mas segue sem patrocinadores",
-        "resumo": "Com Glória Pires, Seu Jorge, Tony Tornado e Isabel Fillardis no elenco, a cinebiografia “Dona Ivone Lara: O Prazer da Serrinha” ainda não conseguiu viabilizar sua produção por falta de patrocínio. Matéria exclusiva…",
-        "link": "https://oglobo.globo.com/blogs/lauro-jardim/post/2026/12/filme-sobre-dona-ivone-lara-tem-gloria-pires-e-seu-jorge-mas-segue-sem-patrocinadores.ghtml",
-        "imagem": "https://s2-oglobo.glbimg.com/mnNF_NpfKNOhXdeuglt31S-pAuY=/i.s3.glbimg.com/v1/AUTH_da025474c0c44edd99332dddb09cabe8/internal_photos/bs/2023/R/r/eqZxvjRsa4Wp8kX1eHNA/donaivonelara.jpg",
-        "fonte": "O Globo",
-        "data": "2026-12-29"
+        "id": "b92fe4ff978a4447864695df7fb33287",
+        "titulo": "RECORD - Programação de Filmes de 30 de dezembro a 03 de janeiro",
+        "resumo": "Confira a programação de filmes da RECORD de 30 de dezembro a 03 de janeiro de 2027.CINE RECORD ESPECIAL - Quarta, 30/12 - 22h45 \"Os Mercenários 4''HD com audiodescrição Título Original: Expend4blesElenco: Jason…",
+        "link": "https://www.ouniversodatv.com/2026/12/record-programacao-de-filmes-de-30-de.html",
+        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEj8w-kRDGAA0wcoXIbW4w05nrE-aW3z6wfi2raeoQuVABpQ3qz9bBLjfcj_cjp18MKRdAQidSK2bXXfVZn6Yt3FttXKUiTWfbZplUW83wQjVPhBedWNoj9GiNegMG4FrR9IIr826SVFws3GA5IL3DPA0gF8CHLKWlGKxvKPsjJkqUE5uc-OuWsNvUy6OTBo/s72-w640-h426-c/Os%20Mercen%C3%A1rios%204.jpg",
+        "fonte": "O Universo Da Tv",
+        "data": "2026-12-30"
       },
       {
-        "id": "0e507f662d9d74d684e10dd64e117275",
-        "titulo": "Lemmy vira máquina de ler a sorte no Rainbow, inspirada no filme \"Quero Ser Grande\"",
-        "resumo": "Bar favorito do líder do Motörhead ganhou uma versão personalizada da máquina Zoltar. \"Sei que ele me daria seu sorrisinho de aprovação\", diz o dono.",
-        "link": "https://whiplash.net/materias/news_664/386320-motorhead.html",
-        "imagem": "https://whiplash.net/imagens_promo_22/_big_rainbow_zoltar_lemmy.jpg",
-        "fonte": "Whiplash",
-        "data": "2026-12-29"
+        "id": "651faf7ae05259832e6fa938e71405b6",
+        "titulo": "Governo Federal altera regras da Cota de Tela para filmes nacionais nos cinemas",
+        "resumo": "Novo decreto federal altera regras da Cota de Tela nos cinemas brasileiros para garantir que filmes nacionais ocupem horários de maior público.",
+        "link": "https://www.bahianoticias.com.br/holofote/noticia/86669-governo-federal-altera-regras-da-cota-de-tela-para-filmes-nacionais-nos-cinemas",
+        "imagem": "https://www.bahianoticias.com.br/fotos/holofote_noticias/86669/IMAGEM_NOTICIA_original.jpg",
+        "fonte": "Bahia Notícias",
+        "data": "2026-12-30"
       },
       {
-        "id": "24a5a9ccea223072a7ff7a522ce250b0",
-        "titulo": "Antes da fama, Steven Spielberg e a irmã batiam de porta em porta num calor de 46 graus para vender ingresso das sessões de cinema em casa",
-        "resumo": "Muito antes de dirigir sucessos de bilheteria, Steven Spielberg já cuidava de sessão de cinema com ingresso, pipoca e plateia, tudo dentro de casa, em Phoenix, no Arizona. Quem conta é a irmã, Anne Spielberg: os dois…",
-        "link": "https://www.tupi.fm/entretenimento/antes-fama-steven-spielberg-irma-batiam-porta-porta/",
-        "imagem": "https://www.tupi.fm/wp-content/uploads/2026/12/antes-fama-steven-spielberg-irma-batiam-porta-porta-capa-r1.jpg",
-        "fonte": "Super Rádio Tupi",
-        "data": "2026-12-29"
+        "id": "d357d775531115076a3dd43cc0b5933a",
+        "titulo": "Stripes | Misterioso filme de King Kong ganha primeiro teaser trailer",
+        "resumo": "Stripes | Misterioso filme de King Kong ganha primeiro teaser trailer",
+        "link": "https://www.omelete.com.br/filmes/stripes-misterioso-filme-de-king-kong-ganha-primeiro-teaser-trailer",
+        "imagem": "https://cdn.ome.lt/zA9pQ0oAGvpWc0ZLyjGhTgYVfs8=/970x0/smart/filters:format(webp)/extras/conteudos/STRIPES_KING_KONG_MOVIE_OFFICIAL_TEASER_TRAILER_-_0-1-20.png",
+        "fonte": "Omelete",
+        "data": "2026-12-30"
       }
     ],
     "series": [
       {
-        "id": "47fd6c943b4225c5912ff38f68fdb15b",
-        "titulo": "Fraude bilionária vira novela e documentário ótimos no streaming",
-        "resumo": "Recomendo a experiência de assistir em sequência a \"Os Altruístas\", na Netflix, e a \"O Garoto que Roubou Bilhões?\", no Prime Video. Ambos foram lançados em novembro e contam a mesma história, mas com resultados muito…",
-        "link": "https://redir.folha.com.br/redir/online/emcimadahora/rss091/*https://www1.folha.uol.com.br/colunas/mauriciostycer/2026/12/fraude-bilionaria-vira-novela-e-documentario-otimos-no-streaming.shtml",
-        "imagem": "https://f.i.uol.com.br/fotografia/2026/11/26/17957255936b0899191eb8a_1795725593_3x2_md.jpg",
-        "fonte": "Folha",
-        "data": "2026-12-29"
+        "id": "c9487af7b650e785e67e31afacd3bb08",
+        "titulo": "Série pouco conhecida do Prime Video com 6 episódios para sua maratona",
+        "resumo": "Uma atriz interpretando duas personagens, uma relação familiar levada ao extremo e um projeto médico que desafia os limites da ética. Esses são alguns dos elementos que fazem de Gêmeas: Mórbida Semelhança uma das…",
+        "link": "https://atarde.com.br/cineinsite/serie-pouco-conhecida-do-prime-video-com-6-episodios-para-sua-maratona-1414018",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/serie-pouco-conhecida-do-prime-video-com-6-episodi0141401800202612271704.jpg?xid=7535873",
+        "fonte": "A Tarde",
+        "data": "2026-12-30"
       },
       {
-        "id": "0339118a045024c7e93f2df55e37596a",
-        "titulo": "Agarradinha com Jon Vlogs, Ana Castela vive novela com briga e reconciliação",
-        "resumo": "Cantora publicou foto abraçada ao influenciador após meses de rumores, pedido de namoro frustrado e novas aparições juntos",
-        "link": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/agarradinha-com-jon-vlogs-ana-castela-vive-novela-com-briga-e-reconciliacao/",
-        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/29154145/WhatsApp-Image-2026-12-29-at-15.09.32.jpeg",
-        "fonte": "Jornal De Brasília",
-        "data": "2026-12-29"
+        "id": "7c4c93bc3dd5fc438d4ed5e5bf15c039",
+        "titulo": "Série da Netflix com 8 episódios é ótima opção para maratonar hoje",
+        "resumo": "Entre tantas estreias que chegam aos serviços de streaming, algumas produções acabam passando despercebidas por quem procura uma boa história para acompanhar no tempo livre. Com a chegada dos últimos dias do ano,…",
+        "link": "https://atarde.com.br/cineinsite/serie-da-netflix-com-8-episodios-e-otima-opcao-para-maratonar-hoje-1414016",
+        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/serie-da-netflix-com-8-episodios-e-otima-opcao-par0141401600202612271644.jpg?xid=7535854",
+        "fonte": "A Tarde",
+        "data": "2026-12-30"
       },
       {
-        "id": "458e9538376b4560da769420b30132d8",
-        "titulo": "Harry Potter: Série da HBO é a produção mais popular da semana no IMDb",
-        "resumo": "Superou Vingadores: Doutor Destino O post Harry Potter: Série da HBO é a produção mais popular da semana no IMDb apareceu primeiro em O Vício.",
-        "link": "https://ovicio.com.br/harry-potter-serie-da-hbo-e-a-producao-mais-popular-da-semana-no-imdb/",
-        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261229-image-6.png",
+        "id": "5c33d9bc0f33ce5638e4de2e54c2a10a",
+        "titulo": "Como será a série da HBO sobre a Democracia Corinthiana, que tem Alessandra Negrini",
+        "resumo": "Marco Ricca é palmeirense roxo, mas sabe muito bem como torcer para o Corinthians. Nas gravações de seu projeto mais recente, o ator se contorceu todo no sofá enquanto assistia ao time perder uma partida qualquer.…",
+        "link": "https://www.diariodecuiaba.com.br/ilustrado/como-sera-a-serie-da-hbo-sobre-a-democracia-corinthiana-que-tem-alessandra-negrini/769782",
+        "imagem": "http://www.diariodecuiaba.com.br/images/logo-sharer.png",
+        "fonte": "Diariodecuiaba",
+        "data": "2026-12-30"
+      },
+      {
+        "id": "625e2f14f70576946dd40777d41da6a9",
+        "titulo": "'You Deserve Each Other' e 'Código: Vingança' estão entre as estreias de janeiro no Prime Video",
+        "resumo": "You Deserve Each Other - Foto: Divulgação/Prime VideoO Prime Video prepara uma programação diversificada para janeiro de 2027, com estreias de filmes e séries, além de novidades disponíveis para aluguel e compra e…",
+        "link": "https://www.ouniversodatv.com/2026/12/you-deserve-each-other-e-codigo.html",
+        "imagem": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg0rdgVRPqqOn0D94uHzXUOFuvcqqrxk5H7PjV0d6U_NctcHnSeuctNeq2fDcAkoiHtmzK0KA2zvT4NFQmXZO8BIBDFKMakr-lI27TiI99Kqxbhue1rbUuMzcA0Lq1_MweEzPlD1dURoWXocdR0X9213rSt0PS3hoitYz_Zod6LVrcD4SHTTVysOkIFViTT/s72-w640-h426-c/YDEO_2026_UT_250715_PARJEO_04774RC_3000.jpg",
+        "fonte": "O Universo Da Tv",
+        "data": "2026-12-30"
+      },
+      {
+        "id": "93a8fc1f23129c12d17a777bbc95c0b1",
+        "titulo": "A Hora do Mal chegará à Netflix no Brasil; saiba quando",
+        "resumo": "Terror cômico de Zach Cregger ganha data para estrear no streaming em janeiro O post A Hora do Mal chegará à Netflix no Brasil; saiba quando apareceu primeiro em O Vício.",
+        "link": "https://ovicio.com.br/hora-mal-netflix-data-estreia/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261229-20260127-amy-madigan-as-aunt-gladys-glaring-to-the-side-in-weapons.webp",
         "fonte": "O Vício",
-        "data": "2026-12-29"
+        "data": "2026-12-30"
       },
       {
-        "id": "a0bbf612d2083004b8531f7fea66509c",
-        "titulo": "Série de “Harry Potter” bate recordes de audiência com mais de 46,8 milhões de espectadores",
-        "resumo": "Os números combinam as medições da plataforma com as do instituto Nielsen para o canal HBO na televisão a cabo americana, informou a empresa",
-        "link": "https://jornaldebrasilia.com.br/entretenimento/tvstreaming/serie-de-harry-potter-bate-recordes-de-audiencia-com-mais-de-468-milhoes-de-espectadores/",
-        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/28135951/WhatsApp-Image-2026-12-28-at-13.57.11-1.jpeg",
-        "fonte": "Jornal De Brasília",
-        "data": "2026-12-29"
+        "id": "33c0ec5e97907f1c78ec72c900a57386",
+        "titulo": "CEO da Skydance comemora estreia recorde da série de Harry Potter na HBO",
+        "resumo": "Produção alcançou 46,8 milhões de espectadores globais nos três dias iniciais O post CEO da Skydance comemora estreia recorde da série de Harry Potter na HBO apareceu primeiro em O Vício.",
+        "link": "https://ovicio.com.br/harry-potter-ceo-skydance-estreia-recorde/",
+        "imagem": "https://ovicio.com.br/wp-content/uploads/2026/12/20261229-daniel-radcliffe-conhece-dominic-mclaughlin-novo-harry-potter-da-hbo-featured.webp",
+        "fonte": "O Vício",
+        "data": "2026-12-30"
       },
       {
-        "id": "e458110ebcbba05022fcd687778eb7c9",
-        "titulo": "Baywatch, Nossa Culpa: Londres e mais! O que estreia no Prime Video em janeiro de 2027",
-        "resumo": "Baywatch, Nossa Culpa: Londres e mais! O que estreia no Prime Video em janeiro de 2027",
-        "link": "https://www.omelete.com.br/series-tv/baywatch-nossa-culpa-londres-e-mais-o-que-estreia-no-prime-video-em-janeiro-de-2027",
-        "imagem": "https://cdn.ome.lt/2_Ool17vfJ6Y_nuFIq-1Y4QojOM=/970x0/smart/filters:format(webp)/extras/conteudos/prime_video_janeiro_2027.png",
-        "fonte": "Omelete",
-        "data": "2026-12-29"
-      },
-      {
-        "id": "07d906bd8c0f0a5460014ab4e93b00a6",
-        "titulo": "Tony Ramos surpreende colega de novela e deixa ator aos prantos ao vivo",
-        "resumo": "Rodrigo Fagundes recebeu mensagem do veterano no Encontro e se emocionou ao falar da amizade nos bastidores",
-        "link": "https://jornaldebrasilia.com.br/entretenimento/katia-flavia/tony-ramos-surpreende-colega-de-novela-e-deixa-ator-aos-prantos-ao-vivo/",
-        "imagem": "https://cdn.jornaldebrasilia.com.br/wp-content/uploads/2026/12/29143234/WhatsApp-Image-2026-12-29-at-14.22.53.jpeg",
-        "fonte": "Jornal De Brasília",
-        "data": "2026-12-29"
-      },
-      {
-        "id": "9b188b94182872d231853a86b7f7f6d5",
-        "titulo": "Disney+ bloqueia contas no Natal e revolta assinantes com trava fora de casa",
-        "resumo": "Um assinante do Disney+ identificado como CriticCat compartilhou sua frustração no X ao tentar assistir O Conto de Natal dos Muppets na casa da mãe na véspera de Natal e ser bloqueado pelo serviço de streaming por…",
-        "link": "https://canaltech.com.br/entretenimento/disney-bloqueia-contas-no-natal-e-revolta-assinantes-com-trava-fora-de-casa/",
-        "imagem": "https://tl.ctcdn.com.br/y6hRT_zaNFCccV4TTsstmIErw40=/1200x675/smart/filters:format(webp):quality(85)/eecd303f-8528-4c8b-9d49-81e3016f98e2.png",
-        "fonte": "Canaltech",
+        "id": "b2e8fc1b63a052ff0bdb1c1a149f3529",
+        "titulo": "Cade recomenda liga única e saída de sócio da Cazé TV da venda da Série A",
+        "resumo": "Cade recomenda liga única e saída de sócio da Cazé TV da venda da Série A do Brasileiro",
+        "link": "https://www.uol.com.br/esporte/futebol/colunas/rodrigo-mattos/2026/12/29/cade-recomenda-liga-unica-e-saida-de-socio-da-caze-tv-da-venda-da-serie-a.htm",
+        "imagem": "https://imguol.com/c/parceiros/fe/2024/12/07/quem-tera-os-direitos-de-transmissao-do-campeonato-brasileiro-em-2025-1733569443640_v2_300x225.jpg",
+        "fonte": "Uol",
         "data": "2026-12-29"
       }
     ],
     "shows": [
       {
-        "id": "38fdccb0d6972951e8a1d6995108f55b",
-        "titulo": "Pedro Sampaio, Pablo, Tony Salles e mais: confira atrações do 1º dia do Festival Virada Salvador 2027",
-        "resumo": "Atrações Festival Virada 2027 Reprodução/Instagram/pablo_oficial ; Leo Franco/AgNews; Zain Zamec/Ag.FPontes Tony Salles, Pablo e Pedro Sampaio são alguns dos artistas que vão abrir a programação do Festival Virada…",
-        "link": "https://g1.globo.com/ba/bahia/o-que-fazer-em-salvador/noticia/2026/12/29/atracoes-festival-virada-salvador-2027.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/tyEQnejVGa15_w94mIvx742DYDM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/B/Y/psZHySR2ml7hjQMxxSaw/foto-1-golpista-31-.png",
+        "id": "5ba1391624b0b28992f464c5f62dd986",
+        "titulo": "Réveillon 2027: veja a programação de shows e festas gratuitas pelo Brasil",
+        "resumo": "Fogos marcam a chegada do Ano Novo em Copacabana, no Rio de Janeiro. AP /Leo Correa Fogos de artifício, shows gratuitos e festas vão marcar as comemorações pela chegada de 2027 em cidades de diferentes regiões do…",
+        "link": "https://g1.globo.com/turismo-e-viagem/noticia/2026/12/30/reveillon-2027-veja-a-programacao-de-shows-e-festas-gratuitas-pelo-brasil.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/HOkOTuH-EvMsM07D1Se040TcCG0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2019/z/h/mQcOlxRHKi94v2XFufCA/ap19001106402267.jpg",
         "fonte": "G1 - O Portal",
-        "data": "2026-12-29"
+        "data": "2026-12-30"
       },
       {
-        "id": "48691288b81ee0b7b90174b1b4faee5b",
-        "titulo": "Réveillon 2027 de Campina Grande terá shows gratuitos e queima de fogos; veja a programação",
-        "resumo": "Réveillon em Campina Grande Divulgação/Pref. de Campina Grande V A programação do Réveillon 2027 de Campina Grande, no Agreste da Paraíba, foi divulgada nesta terça-feira (29), e terá shows gratuitos em dois palcos…",
-        "link": "https://g1.globo.com/pb/paraiba/noticia/2026/12/29/reveillon-2027-de-campina-grande-tera-shows-gratuitos-e-queima-de-fogos-veja-a-programacao.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/WMHA6gq5XbpV2r0PeS7qP_CuSLQ=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/O/5/SRZpYMTHCuizl19BmpZA/reveillon-campina-grande.jpg",
+        "id": "83472153f8b2fab5a6f09831cfeb7502",
+        "titulo": "Festival Pôr do Sol celebra 10 anos com Réveillon inédito em Piratininga",
+        "resumo": "Praia da Região Oceânica de Niterói recebe quatro dias de shows gratuitos entre 31 de dezembro e 3 de janeiro para comemorar a chegada de 2027",
+        "link": "https://odia.ig.com.br/niteroi/2026/12/7335368-festival-por-do-sol-celebra-10-anos-com-reveillon-inedito-em-piratininga.html",
+        "imagem": "https://odia.ig.com.br/_midias/jpg/2026/12/28/brasilia-39899694.jpg",
+        "fonte": "Odia Ig Br",
+        "data": "2026-12-30"
+      },
+      {
+        "id": "e798193d1a9b52215dc9b3fa95b4c383",
+        "titulo": "Réveillon 2027 em Porto Alegre terá Projota, Os Travessos e show de fogos; confira programação gratuita",
+        "resumo": "Réveillon 2026 em Porto Alegre Bruno Todeschini/Agencia RBS A chegada de 2027 em Porto Alegre será celebrada com música, gastronomia e um espetáculo de fogos de artifício no Parque Maurício Sirotsky Sobrinho. A…",
+        "link": "https://g1.globo.com/rs/rio-grande-do-sul/noticia/2026/12/30/reveillon-2027-porto-alegre-show-de-fogos-confira-programacao-gratuita.ghtml",
+        "imagem": "https://s2-g1.glbimg.com/JJWYleYmOb3kK7_U5tBJfknL8sE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/r/B/jxgxlESyOt5DIjXjtAJA/16196305-img-7449.jpg-01-01-2026-01.423.jpg",
         "fonte": "G1 - O Portal",
-        "data": "2026-12-29"
+        "data": "2026-12-30"
       },
       {
-        "id": "cd1e5f6c4297b5f0835c8299a769e16d",
-        "titulo": "De Anitta a Jota Quest: veja as 23 atrações confirmadas no Festival Coolritiba 2027",
-        "resumo": "O Festival Coolritiba vai comemorar uma década de história com uma edição especial em 2027. Pela primeira vez, o evento... O post De Anitta a Jota Quest: veja as 23 atrações confirmadas no Festival Coolritiba 2027…",
-        "link": "https://www.bemparana.com.br/cultura/de-anitta-a-jota-quest-veja-as-23-atracoes-confirmadas-no-festival-coolritiba-2027/",
-        "imagem": "https://www.bemparana.com.br/wp-content/uploads/2026/05/17052025-Coolritiba-viniciusgrosbelli-283.JPG.jpg",
-        "fonte": "Bemparana Br",
-        "data": "2026-12-29"
+        "id": "d364a878573679f69ae8953943788bac",
+        "titulo": "Betinho e Renata Menezes comandam transmissão na Tv Band no Festival Virada Salvador",
+        "resumo": "A Band estará presente no Festival Virada Salvador, com uma cobertura nacional nos dias 30 e 31 de dezembro, a partir das 22h30, levando ao público os principais momentos de uma das maiores festas de Réveillon do país.",
+        "link": "https://folhadonortejornal.com.br/noticia/betinho-e-renata-menezes-comandam-transmissao-na-tv-band-no-festival-virada-salvador",
+        "imagem": "https://folhadonortejornal.com.br/midia/noticias/hp4KEoCCmddYLvDd91PbtAwS643yql1m6IIikApt.jpg",
+        "fonte": "Folha Do Norte",
+        "data": "2026-12-30"
       },
       {
-        "id": "335b7709be7914849db0a53d1e07c88f",
-        "titulo": "São Bernardo terá shows grátis de Paralamas e Demônios da Garoa na Virada",
-        "resumo": "Palco central das festividades municipais desde 18 de dezembro — e com calendário estendido entre os dias 28 e 30 devido à alta procura —, o espaço oferece ainda praça de alimentação, decoração temática e mais",
-        "link": "https://www.dgabc.com.br/Noticia/4376908/sao-bernardo-tera-shows-gratis-de-paralamas-e-demonios-da-garoa-na-virada",
-        "imagem": "https://www.dgabc.com.br/Imagens/Home/Index/20261229155443.jpg?altura=100",
-        "fonte": "Diário Do Grande Abc",
-        "data": "2026-12-29"
+        "id": "dc6440927bdbcb9d2b9886a71d3b02d7",
+        "titulo": "O clássico dos Rolling Stones que Mick Jagger considerava perigoso cantar no início dos shows",
+        "resumo": "O vocalista explicou como a adrenalina provocada pelo contato com o público poderia comprometer seu desempenho durante o restante de uma apresentação.",
+        "link": "https://whiplash.net/materias/news_664/386334-rollingstones.html",
+        "imagem": "https://whiplash.net/imagens_promo_22/depositphotos_241926050_ds_rolling_stones_mick_jagger_2_por_ic_photo.jpg",
+        "fonte": "Whiplash",
+        "data": "2026-12-30"
       },
       {
-        "id": "7dfc1b7a0e070976f7d61df8852ff57c",
-        "titulo": "Réveillon em Copacabana terá show de drones e 12 minutos de fogos",
-        "resumo": "A festa de Ano Novo na Praia de Copacabana, no Rio de Janeiro, terá 12 minutos de queima de fogos, um balé de 2.027 drones e shows de Djavan, Simone Mendes, Xande de Pilares, Revelação com Ferrugem, Pedro Sampaio e…",
-        "link": "https://tribunadepetropolis.com.br/noticias/reveillon-em-copacabana-tera-show-de-drones-e-12-minutos-de-fogos/",
-        "imagem": "https://arquivos.tribunadepetropolis.com.br/media/2026/12/29085842/reveillon-copacabana-foto-fernando-maia-riotur-900x538.webp",
-        "fonte": "Tribuna De Petr",
-        "data": "2026-12-29"
+        "id": "d34bbd0d5edb63f323a2909aaa488c82",
+        "titulo": "O motivo pelo qual Ozzy Osbourne achava muito mais emocionante ir a shows nos anos 70",
+        "resumo": "Vocalista do Black Sabbath sentia falta de duas características dos concertos de rock de sua juventude que acabaram se perdendo com o passar das décadas.",
+        "link": "https://whiplash.net/materias/news_664/386330-ozzyosbourne.html",
+        "imagem": "https://whiplash.net/imagens_promo_22/blacksabbath_war_pigs_live_oficial.jpg",
+        "fonte": "Whiplash",
+        "data": "2026-12-30"
       },
       {
-        "id": "6325ff73c2a8a3cb44cd9e6a76f5824e",
-        "titulo": "Estrutura para show de Shakira começa a ser montada na Arena Castelão, em Fortaleza; veja imagens",
-        "resumo": "Estrutura para show de Shakira começa a ser montada na Arena Castelão, em Fortaleza (CE) A estrutura para o show da cantora colombiana Shakira já começou a ser montada na Arena Castelão, em Fortaleza. Marcado para o…",
-        "link": "https://g1.globo.com/ce/ceara/noticia/2026/12/29/estrutura-show-shakira-arena-castelao-fortaleza-imagens.ghtml",
-        "imagem": "https://s2-g1.glbimg.com/4kNEspTJkQR9OIHqCiHnaEugpdA=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/N/0/HVr30wQ66A6zLb4H5KJw/copia-de-dsc04297.jpg",
-        "fonte": "G1 - O Portal",
-        "data": "2026-12-29"
-      },
-      {
-        "id": "35e7c9a63cf9e358cbd5624f11d44d83",
-        "titulo": "Vai pro Festival Virada Salvador 2027? Veja o que é proibido levar",
-        "resumo": "A prefeitura de Salvador divulgou as regras de acesso para o Festival Virada Salvador, que ocorre entre os dias 30 de dezembro de 2026 e 3 de janeiro de 2027, na Arena O Canto da Cidade, na Boca do Rio. A abertura…",
-        "link": "https://atarde.com.br/verao/vai-pro-festival-virada-salvador-2027-veja-o-que-e-proibido-levar-1414282",
-        "imagem": "https://cdn.atarde.com.br/img/Artigo-Destaque/1410000/vai-pro-festival-virada-salvador-2027-veja-o-que-e0141428200202612291447.jpg?xid=7538722",
-        "fonte": "A Tarde",
+        "id": "acbfc12c8526a020041ce5aa56118c99",
+        "titulo": "A menos de duas semanas do show de Shakira, estrutura começa a ser montada na Arena Fonte Nova",
+        "resumo": "A montagem reúne profissionais e fornecedores com experiência em grandes eventos, como o Lollapalooza e Rock in Rio.",
+        "link": "https://www.bahianoticias.com.br/holofote/noticia/86667-a-menos-de-duas-semanas-do-show-de-shakira-estrutura-comeca-a-ser-montada-na-arena-fonte-nova",
+        "imagem": "https://www.bahianoticias.com.br/fotos/holofote_noticias/86667/IMAGEM_NOTICIA_original.jpg",
+        "fonte": "Bahia Notícias",
         "data": "2026-12-29"
       }
     ]
